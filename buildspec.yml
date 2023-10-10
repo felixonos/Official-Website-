@@ -1,0 +1,39 @@
+version: 0.2
+
+env:
+  variables:
+    CACHE_CONTROL: "86400"
+    S3_BUCKET: "s3-penaid-customer-website"
+    BUILD_FOLDER: "out"
+    REGION: "eu-west-2"
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - echo "Installing source NPM dependencies..."
+      - npm install
+
+  build:
+    commands:
+      - echo "Build started on $(date)"
+      - npm run build
+
+  post_build:
+    commands:
+      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-dev-pipeline" ]; then
+          DEPLOY_ENV="staging";
+          echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
+        fi
+      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-prod-pipeline" ]; then
+          DEPLOY_ENV="production";
+          echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
+        fi
+      - aws s3 sync $BUILD_FOLDER "s3://$S3_BUCKET-$DEPLOY_ENV" --delete --cache-control "max-age=$CACHE_CONTROL" --region $REGION
+
+artifacts:
+  files:
+    - "**/*"
+  base-directory: $BUILD_FOLDER
+  discard-paths: no

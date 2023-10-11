@@ -32,7 +32,8 @@ phases:
           echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
         fi
       # - serverless deploy --stage $DEPLOY_ENV --region "eu-west-2"
-      - aws s3 sync out "s3://s3-penaid-customer-website-dev" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
+      # - aws s3 sync out "s3://s3-penaid-customer-website-dev" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
+      - aws s3 sync out "s3://$S3_BUCKET-$DEPLOY_ENV" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
 
 artifacts:
   files:

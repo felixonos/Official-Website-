@@ -27,14 +27,11 @@ phases:
 
   post_build:
     commands:
-      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-dev-pipeline" ]; then
-          export env="dev";
-          echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
-        fi
-      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-prod-pipeline" ]; then
-          export env="production";
-          echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
-        fi
+      - echo '$CODEBUILD_WEBHOOK_HEAD_REF ==> ' + $CODEBUILD_WEBHOOK_HEAD_REF
+      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-dev-pipeline" ]; then env="dev"; fi
+      - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-prod-pipeline" ]; then env="prod"; fi
+      - echo "Deploying to $env"
+      - echo "Deploying to s3://$S3_BUCKET-$env"
       # - serverless deploy --stage $DEPLOY_ENV --region "eu-west-2"
       # - aws s3 sync out "s3://s3-penaid-customer-website-dev" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
       # - aws s3 sync out "s3://$S3_BUCKET-$DEPLOY_ENV" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"

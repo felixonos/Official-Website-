@@ -6,6 +6,10 @@ env:
     S3_BUCKET: "s3-penaid-customer-website"
     BUILD_FOLDER: "out"
     REGION: "eu-west-2"
+custom:
+  - env="dev"
+  - product="penaid-studentloan-website"
+  - region="eu-west-2"
 
 phases:
   install:
@@ -24,16 +28,17 @@ phases:
   post_build:
     commands:
       - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-dev-pipeline" ]; then
-          DEPLOY_ENV="dev";
+          export env="dev";
           echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
         fi
       - if [ "$CODEBUILD_WEBHOOK_HEAD_REF" = "refs/heads/london-prod-pipeline" ]; then
-          DEPLOY_ENV="production";
+          export env="production";
           echo "Deploying to s3://$S3_BUCKET-$DEPLOY_ENV";
         fi
       # - serverless deploy --stage $DEPLOY_ENV --region "eu-west-2"
       # - aws s3 sync out "s3://s3-penaid-customer-website-dev" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
-      - aws s3 sync out "s3://$S3_BUCKET-$DEPLOY_ENV" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
+      # - aws s3 sync out "s3://$S3_BUCKET-$DEPLOY_ENV" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
+      - aws s3 sync out "s3://$S3_BUCKET-$env" --delete --cache-control "max-age=$CACHE_CONTROL" --region "eu-west-2"
 
 artifacts:
   files:

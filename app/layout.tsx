@@ -24,9 +24,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <Header/>
-        <div className="childMargin">
           {children}
-        </div>
         <Footer/>
       </body>
     </html>

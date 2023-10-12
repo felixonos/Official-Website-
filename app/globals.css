@@ -2,26 +2,170 @@
 @tailwind components;
 @tailwind utilities;
 
+
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  --background-color: #fff;
+  --primary-color: #007bff; 
+  --secondary-color: #6c757d;
+  --success-color: #28a745; 
+  --warning-color: #ffc107; 
+  --error-color: #dc3545;
+
+  --penaid-grey-g-0:  #FFF
+
+
+  --background-light-color-1: #BFBFBF;
+  --background-light-color-2: #CCCCCB;
+  --background-light-color-3: #F7F7F7;
+
+
+  /* naming is obtained from figma */
+  --penaid-grey-g-700: #494846;
+  ---penaid-grey-g-900: #32312F;
+  --penaid-grey-g-600: #575654;
+  --penaid-grey-g-800: #3C3B39;
+  --dark-text-color-5: #1E1E1E;
+  --dark-text-color-6: #61605F;
+  --dark-text-color-6: #90908F;
+
+
+  --light-text-color-1: #90908F;
+  --light-text-color-2: #EFEFEE;
+
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
     --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+
+
+
+html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+ body {
+  background-color: var(--background-color);
+  height: 100vh;
+  display: grid;
+  grid-template-rows: 79px 1fr 491px;
+  grid-template-areas:
+    "header"
+    "content"
+    "footer";
+}
+
+
+button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+header, footer{
+  background-color: #333;
+  color: #fff;
+  /* text-align: center;
+  padding: 1em; */
+}
+
+main {
+  background: var(----warning-color);
+}
+
+section {
+  background: var(--success-color)
+}
+
+
+section, nav {
+   margin: 0 2.5rem
+}
+
+
+.font-14-400,
+.font-32-500,
+.btn-font-16-700 {
+  font-style: normal;
+  line-height: normal;
+}
+
+.font-14-400 {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.font-32-500 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 44px;
+}
+
+.btn-font-16-700 {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 576px) {  /* XS - Extra small devices */
+  .font-14-400 {
+     font-size: 12px;
+     }
+  .font-32-500 { 
+    font-size: 28px; 
+    line-height: 40px;
+   }
+  .btn-font-16-700 {
+     font-size: 14px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {  /* SM - Small devices */
+  .font-14-400 {
+    font-size: 13px;
+   }
+  .font-32-500 { 
+    font-size: 30px; 
+    line-height: 42px; 
+  }
+  .btn-font-16-700 {
+     font-size: 15px; 
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {  /* MD - Medium devices */
+  
+}
+
+@media (min-width: 993px) and (max-width: 1200px) {  /* LG - Large devices */
+  
+}
+
+@media (min-width: 1201px) {  /* XL - Extra large devices */
+  
+}
+
+

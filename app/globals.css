@@ -12,10 +12,10 @@
   --penaid-orange-o-300: #FFA500;
   --background-color: #fff;
   --background-color: #fff;
-  --primary-color: #007bff; 
+  --primary-color: #007bff;
   --secondary-color: #6c757d;
-  --success-color: #28a745; 
-  --warning-color: #ffc107; 
+  --success-color: #28a745;
+  --warning-color: #ffc107;
   --error-color: #dc3545;
 
   --penaid-grey-g-0:  #FFF
@@ -97,9 +97,7 @@ main {
   background: var(----warning-color);
 }
 
-section {
-  background: var(--success-color)
-}
+
 
 
 section, nav {
@@ -138,8 +136,8 @@ section, nav {
   .font-14-400 {
      font-size: 12px;
      }
-  .font-32-500 { 
-    font-size: 28px; 
+  .font-32-500 {
+    font-size: 28px;
     line-height: 40px;
    }
   .btn-font-16-700 {
@@ -151,25 +149,25 @@ section, nav {
   .font-14-400 {
     font-size: 13px;
    }
-  .font-32-500 { 
-    font-size: 30px; 
-    line-height: 42px; 
+  .font-32-500 {
+    font-size: 30px;
+    line-height: 42px;
   }
   .btn-font-16-700 {
-     font-size: 15px; 
+     font-size: 15px;
     }
 }
 
 @media (min-width: 769px) and (max-width: 992px) {  /* MD - Medium devices */
-  
+
 }
 
 @media (min-width: 993px) and (max-width: 1200px) {  /* LG - Large devices */
-  
+
 }
 
 @media (min-width: 1201px) {  /* XL - Extra large devices */
-  
+
 }
 
 

@@ -1,6 +1,4 @@
 import React from 'react'
-import "./PensionVideo.module.css"
-// import images from "../../../../public/assets/images/common/Frame.svg"
 import style  from './PensionVideo.module.css';
 
 

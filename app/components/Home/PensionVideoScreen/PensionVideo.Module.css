@@ -16,11 +16,13 @@
 display: flex;
 height: 737.665px;
 padding: 44px 24px 44.665px 48px;
-background-color: #F7F7F7;
+/* background-color: #F7F7F7; */
 flex-direction: row;
 /* justify-content: flex-end; */
 align-items: center;
 /* border: solid 1px red; */
+border-radius: 32px;
+background: var(--penaid-grey-g-20, #F7F7F7);
 gap: 42px;
 margin-top: 44px;
 }

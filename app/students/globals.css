@@ -1,9 +1,16 @@
+/* # styles/globals.css */
+@import "~bootstrap/dist/css/bootstrap.min.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 
+
 :root {
+  --penaid-orange-o-50: #FFF6E6;
+  --penaid-orange-o-300: #FFA500;
+  --background-color: #fff;
   --background-color: #fff;
   --primary-color: #007bff; 
   --secondary-color: #6c757d;
@@ -20,6 +27,7 @@
 
 
   /* naming is obtained from figma */
+  --penaid-textlink-color: #1E1E1E;
   --penaid-grey-g-700: #494846;
   ---penaid-grey-g-900: #32312F;
   --penaid-grey-g-600: #575654;
@@ -64,12 +72,13 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   background-color: var(--background-color);
   height: 100vh;
   display: grid;
-  grid-template-rows: 79px 1fr 491px;
+  grid-template-rows: 109px 1fr 491px;
   grid-template-areas:
     "header"
     "content"
     "footer";
 }
+
 
 
 button {
@@ -83,12 +92,6 @@ button {
 
 
 
-header, footer{
-  background-color: #333;
-  color: #fff;
-  /* text-align: center;
-  padding: 1em; */
-}
 
 main {
   background: var(----warning-color);
@@ -102,6 +105,7 @@ section {
 section, nav {
    margin: 0 2.5rem
 }
+
 
 
 .font-14-400,

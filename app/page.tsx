@@ -1,4 +1,4 @@
-import Image from 'next/image'
+
 import Articles from './components/Home/Articles/Articles'
 import Calculator from './components/Home/Calculator/Calculator'
 import FAQ from './components/Home/FAQ/FAQ'

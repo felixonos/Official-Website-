@@ -1,42 +1,156 @@
-.navBlock {
-    /* margin-top: 46.04px; */
-    display: flex;
-    justify-content: space-between;
-    color: var(--penaid-textlink-color)
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding-top: 46px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.list {
+  list-style: none;
+  padding-left: 40px;
+  position: relative;
+}
+
+.link {
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s ease-in-out;
+}
+
+.link:hover,
+link.active {
+  color: var(--penaid-orange-o-300);
 }
 
 
-.navLink{
-    list-style-type: none;
-    display: flex;
-    align-items: center;
-    gap: 48px;
+.mobile {
+  display: none;
 }
-
 
 .loginBtn{
-    padding: 12px 32px;
-    background: var(--penaid-orange-o-50);
-    color: var(--penaid-orange-o-300);
-    border-radius: 12px;
+  background: var(--penaid-orange-o-50);
+  color: var(--penaid-orange-o-300);
+  padding: 12px 32px;
+  border: none;
+  border-radius: 12px;
 }
 
-.link:hover {
-    color: var(--penaid-orange-o-300);
+@media screen and (max-width: 769px) {
+
 }
 
-.header{
-    padding-top: 32px;
-    position: sticky;
+
+/* 
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: black;
+  position: relative;
+}
+
+.menu {
+   position: fixed;
     top: 0;
-    z-index: 100;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  transition: right 0.3s ease;
+  z-index: 1000;
+  border-left: 1px solid #f0e5e5
+  
+}
+
+.menu.active {
+  right: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .menu {
+    position: static;
+    background: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 3rem;
+    width: 100%;
+    border: none
+  }
+
+  .hamburger {
+    display: none;
+  }
+} */
+
+
+/* Extra large */
+@media (max-width: 1200px) {
+}
+
+/* Small screens, laptops (769px - 1024px) */
+@media (max-width: 1024px) {
+  .list {
+    padding: 0 20px;
+  }
+}
+
+/* iPads, Tablets (481px - 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: fixed;
+    top: 95px;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background: #fff;
+    box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+    padding-top: 40px;
+    transition: 0.3s ease-in-out;
+  }
+
+  .navbar.active {
+    right: 0px;
+  }
+
+  .list {
+    margin-bottom: 25px;
+  }
+
+  .loginBtn{
+    padding: 10px 20px;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .icon {
+    height: 24px;
+    cursor: pointer;
+  }
+
 
 }
 
-
-.nav{
-font-size: 14px;
-font-style: normal;
-font-weight: 400;
-line-height: 22.4px;
+/* Larger Mobile devices (321px - 480px) */
+@media (max-width: 480px) {
 }
+
+
+

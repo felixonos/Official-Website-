@@ -1,40 +1,74 @@
-import React from 'react'
-import Image from 'next/image'
-import logo from '../../../public/assets/logo/logo.svg'
-import styles from './Header.module.css'
-import Link from 'next/link'
+'use client'
 
-const {navBlock, navLink, loginBtn, header, nav, link} = styles
+import React, { useState } from 'react'
+import styles from './Header.module.css'
+import Image from 'next/image'
+import logo from '../../../public/assets/images/common/logo.svg'
+import cancel from '../../../public/assets/images/common/cancel.svg'
+import hamburger from '../../../public/assets/images/common/harmburger.svg'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import './Header.css'
+const {loginBtn,  active, icon, mobile, list, nav, link, navbar} = styles
+
+
 const Header = () => {
+  const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const toggleMenu = () => {
+    setMenuOpen(!menuOpen);
+  };
+
+  const redirect = () => {
+    console.log('hello');
+  };
+
+  const navbarClass = menuOpen ? `${navbar} ${active}` : navbar;
+  console.log(navbarClass, 'navbarClass');
+
+  const links = [
+    { path: '/students', label: 'Students' },
+    { path: '/pensioners', label: 'Pensioners' },
+    { path: '/about', label: 'About Us' },
+    { path: '/faq', label: 'FAQ' },
+    { path: '/contact', label: 'Contact' },
+  ];
+
   return (
-    <header className={header}>
+    <header>
       <nav className={nav}>
-         <div className={navBlock}>
-          <Image src={logo} alt="Penaid logo"/>
-          <ul className={navLink}>
-              <li className={link}>
-                <Link href="/">Students</Link>
+        <Image src={logo} alt="Penaid logo" />
+        <div>
+          <ul className={navbarClass}>
+            {links.map(({ path, label }) => (
+              <li className={list} key={path}>
+                <Link
+                  className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
+                  href={path}
+                >
+                  {label}
+                </Link>
               </li>
-              <li className={link}>
-               <Link href="/pensioners">Pensioners</Link>
-              </li>
-              <li className={link}>
-                <Link href="/about">About Us</Link>
-              </li>
-              <li className={link}>
-                <Link href="/faq">FAQ</Link>
-              </li>
-              <li className={link}>
-                  <Link href="/contact">Contact Us</Link>
-              </li>
-              <li>
-                <button className={loginBtn}>Login</button>
-              </li>
-            </ul>
-          </div>
-        </nav>
+            ))}
+            <li className={list}>
+              <button className={loginBtn} onClick={redirect}>
+                Login
+              </button>
+            </li>
+          </ul>
+        </div>
+        <div className={mobile} onClick={toggleMenu}>
+          {menuOpen ? (
+            <Image className={icon} src={cancel} alt="Cancel" />
+          ) : (
+            <Image className={icon} src={hamburger} alt="Menu" />
+          )}
+        </div>
+      </nav>
     </header>
-  )
-}
+  );
+};
+
 
 export default Header

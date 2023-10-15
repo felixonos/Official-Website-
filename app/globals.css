@@ -1,10 +1,9 @@
 /* # styles/globals.css */
 @import "~bootstrap/dist/css/bootstrap.min.css";
 
-@tailwind base;
+/* @tailwind base;
 @tailwind components;
-@tailwind utilities;
-
+@tailwind utilities; */
 
 
 :root {
@@ -69,107 +68,53 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 }
 
  body {
-  background-color: var(--background-color);
+  /* background-color: var(--background-color);
   height: 100vh;
   display: grid;
   grid-template-rows: 109px 1fr 491px;
   grid-template-areas:
     "header"
     "content"
-    "footer";
+    "footer"; */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-
-
-button {
-  background-color: blue;
-  color: white;
-  border: none;
-  padding: 10px;
-  border-radius: 4px;
-  cursor: pointer;
+.main-content {
+  flex: 1; 
 }
 
-
-
-
-main {
-  background: var(----warning-color);
+.header, .footer {
+  flex-shrink: 0;
 }
 
-section {
-  background: var(--success-color)
-}
-
-
-section, nav {
+section, header {
    margin: 0 2.5rem
 }
 
-
-
-.font-14-400,
-.font-32-500,
-.btn-font-16-700 {
-  font-style: normal;
-  line-height: normal;
-}
-
-.font-14-400 {
-  font-size: 14px;
-  font-weight: 400;
-}
-
-.font-32-500 {
-  font-size: 32px;
-  font-weight: 500;
-  line-height: 44px;
-}
-
-.btn-font-16-700 {
-  text-align: center;
-  font-size: 16px;
-  font-weight: 700;
+header {
+  padding-bottom: 20px;
 }
 
 
-/* Responsive Styles */
-@media (max-width: 576px) {  /* XS - Extra small devices */
-  .font-14-400 {
-     font-size: 12px;
-     }
-  .font-32-500 { 
-    font-size: 28px; 
-    line-height: 40px;
-   }
-  .btn-font-16-700 {
-     font-size: 14px;
-    }
-}
-
-@media (min-width: 577px) and (max-width: 768px) {  /* SM - Small devices */
-  .font-14-400 {
-    font-size: 13px;
-   }
-  .font-32-500 { 
-    font-size: 30px; 
-    line-height: 42px; 
+/* iPads, Tablets (481px - 768px) */
+@media (max-width: 768px) {
+  body{
+    grid-template-rows: 95px 1fr 868px;
   }
-  .btn-font-16-700 {
-     font-size: 15px; 
-    }
+  
+ section, header{
+   margin: 0 15px
+ }
+
+ /* header {
+  padding-top: 51px;
+ } */
 }
 
-@media (min-width: 769px) and (max-width: 992px) {  /* MD - Medium devices */
-  
-}
-
-@media (min-width: 993px) and (max-width: 1200px) {  /* LG - Large devices */
-  
-}
-
-@media (min-width: 1201px) {  /* XL - Extra large devices */
-  
+/* Larger Mobile devices (321px - 480px) */
+@media (max-width: 480px) {
 }
 
 

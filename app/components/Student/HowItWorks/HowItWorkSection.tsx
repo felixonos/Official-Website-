@@ -1,3 +1,4 @@
+"use client";
 import React from 'react'
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
@@ -8,9 +9,20 @@ import Step12con from "../../../../public/assets/images/students/studentStep2.sv
 import Step13con from "../../../../public/assets/images/students/studentStep3.svg";
 import Step14con from "../../../../public/assets/images/students/studentStep4.svg";
 import styles from "./HowItWorks.module.css";
+import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
+
 import Image from "next/image";
 
 function HowItWorkSection() {
+
+
+
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById('LonCalculator');
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
   return (
     <>
     <section className={styles.howItWorks}>
@@ -113,6 +125,10 @@ function HowItWorkSection() {
                 <button className={styles.getLoanBtn}>
                   Get a Loan in less than 5 minutes
                 </button>
+                <a  onClick={scrollToLoanCalculator} className={styles.learnMore}>
+                  Learn more
+                  <Image className={styles.learnMoreIcon} src={arrowIcon} alt="" />
+                </a>
               </div>
             </div>
           </div>

@@ -17,6 +17,12 @@
         flex-direction: column;
         margin-top: 64px;
 }
+.headerIcon{
+    display: flex;
+    position: absolute;
+    right: 5rem;
+}
+
 .chooseUsHeader{
     display: inline-flex;
     flex-direction: column;

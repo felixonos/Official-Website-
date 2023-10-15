@@ -1,37 +1,38 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
 import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
-import pichart from "../../../../public/assets/images/students/hero-pie-chart.svg";
 import Image from "next/image";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
-  const [svgContent, setSvgContent] = useState(pichart);
+  const svgRef = useRef<any>(null);
+  const [inputAmount, setInputAmount] = useState(0);
+
   
+  useEffect(() => {
+    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');    
+    if (amountTextElement) {
+      const amount = inputAmount.toLocaleString();
+      amountTextElement.textContent = `₦${amount}`;
+    }
+  }, [inputAmount]);
 
   const onAmountChange = (value: any) => {
+    setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
     if (!isNaN(loanAmount)) {
       const formattedValue: any = loanAmount.toLocaleString();
       setCalculateValue(formattedValue);
+
     } else {
       setCalculateValue(value);
     }
   };
-  useEffect(() => {
-     if (typeof svgContent === "string") {
-      console.log("inside use effect",calculateValue);
-    const updatedSvgContent = svgContent.replace("₦50000", `₦${calculateValue}`);
-    console.log("updatedSvgContent",updatedSvgContent);
-    
-    setSvgContent(updatedSvgContent);
-  }
-  }, [calculateValue]);
   return (
     <>
-      <div className={styles.loanCalculatorSection}>
+      <div id="LonCalculator" className={styles.loanCalculatorSection}>
         <div className={styles.loanCalculator}>
           <div className={styles.details}>
             <button className={styles.btnDetails}>Calculator</button>
@@ -112,9 +113,12 @@ function LoanCalculator() {
                   </div>
                 </div>
                   <div className={styles.svgIcon}>
-                      <Image 
-                      className={styles.svgIconImg} src={svgContent}  alt="" />
-                      
+                      <object
+                      data="/assets/images/students/hero-pie-chart.svg"
+                      type="image/svg+xml"
+                      ref={svgRef}
+                    >
+                    </object>
                 </div>
               </div>
             </div>

@@ -1,19 +1,22 @@
 import React from 'react'
+import LoanCalculator from '../components/Student/Calculator/Calculator'
+import Eligibility from '../components/Student/Eligibility/Eligibility'
+import FundDreams from '../components/Student/FundDream/FundDreams'
+import PartnerSection from '../components/Student/Partners/Partners'
+import WhyChooseUs from '../components/Student/WhyChooseUs/WhyChooseUs'
+import HowItWorkSection from '../components/Student/HowItWorks/HowItWorkSection'
+import Subscription from '../components/Student/Subscribe/Subscription'
 
 const Students = () => {
   return (
    <main>
-        STUDENT
-      NOTE: <strong>MAIN TAG</strong> wrapper is full width. THE WHITE BACKGROUND I AM ON.
-      
-      <section>
-        <div> <strong>SECTION TAG</strong> Wrapper  has a constant margin throughout the application.
-          If you need to add the constant side margin inside a page  use <strong>SECTION TAG</strong> JUST LIKE YOU SEE THE GREEN COVER</div>
-      </section>
-
-      <div> If inside a page you have a mix of full width and no full width, you can use any other block tags aside header, section, and footer to get full width</div>
-
-      <p>SATOSHI FONT IS APPLIED GLOBALLY</p>
+      <FundDreams/>
+      <PartnerSection/>
+      <LoanCalculator/>
+      <HowItWorkSection/>
+      <WhyChooseUs/>
+      <Eligibility/>
+      <Subscription/>  
     </main>
   )
 }

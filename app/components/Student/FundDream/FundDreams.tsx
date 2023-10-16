@@ -1,0 +1,54 @@
+"use client";
+import React from "react";
+import fundDreamImg from "../../../../public/assets/images/students/student_fimg.svg";
+import fundDreamSVG from "../../../../public/assets/images/students/K9.svg";
+import styles from "./FundDreams.module.css";
+import Image from "next/image";
+
+export const FundDreams = () => {
+
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById('LonCalculator');
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+  return (
+    <>
+      <section className={styles.dreams}>
+        <div className={styles.fdSection}>
+          <div className={styles.fdSsvgFile1}>
+            <Image src={fundDreamSVG} className={styles.ftxtSvg} alt="" />
+          </div>
+          <div className={styles.fdsSection2}>
+          <div className={styles.fdSleftSmSection}>
+            <button className={styles.fdSLfBtn}>
+              Get affordable loans like never before!
+            </button>
+            <div className={styles.fdStxt}>
+              <h1 className={styles.fdsBgTxt}>
+                Fund your dreams, build your future
+              </h1>
+              <span className={styles.fdsSmTxt}>
+                We are committed to make settling tuition fees easy and
+                affordable to students in underserved communities.
+              </span>
+            </div>
+            <button onClick={scrollToLoanCalculator} className={styles.fdSGtLoanBtn}>
+              Get loan in less than 5 minutes
+            </button>
+          </div>
+          </div>
+          <div className={styles.fdSImgContainer}>
+            <Image
+              src={fundDreamImg}
+              alt="image here"
+              className={styles.fdSImg}
+            />
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+export default FundDreams;

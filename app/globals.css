@@ -9,6 +9,8 @@
 :root {
   --penaid-orange-o-50: #FFF6E6;
   --penaid-orange-o-300: #FFA500;
+  --penaid-grey-g-20: #F7F7F7;
+  --penaid-green-g-50: #EEF9F1;
   --background-color: #fff;
   --background-color: #fff;
   --primary-color: #007bff; 
@@ -16,6 +18,7 @@
   --success-color: #28a745; 
   --warning-color: #ffc107; 
   --error-color: #dc3545;
+
 
   --penaid-grey-g-0:  #FFF
 

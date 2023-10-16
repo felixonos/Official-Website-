@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'Satoshi medium';
+    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Satoshi light';
+    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+.ourJourneySection{
+   display: flex;
+   flex-direction: column;
+   position: relative;
+   top: 157px; 
+}
+@media (max-width:794px) {
+    .imgPart{
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 24px !important;
+      }
+    .Img{
+        width: 100% !important;
+        margin: 0 40px 0 0px;
+        height: auto !important;  
+    }
+}
+.ourJourneyTxtPart{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 80px;
+}
+.btnLeft{
+    display: flex;
+    padding: 12px 20px;
+    align-items: flex-start;
+    gap: 8px;
+    border-radius: 20px;
+    background: var(--penaid-orange-o-50, #FFF6E6);
+    color: var(--penaid-orange-o-300, #FFA500);
+    text-align: center;
+    font-family: "Satoshi light";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 3.36px;
+}
+.bgTxt{
+    color: var(--penaid-grey-g-700, #494846);
+    font-family: "Satoshi medium";
+    font-size: 56px;
+    font-style: normal;
+    width: 1238px;
+    font-weight: 700;
+    line-height: 80px; /* 142.857% */
+}
+.smTxt{
+    color: var(--penaid-grey-g-700, #494846);
+    font-family: "Satoshi light";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    width: 815px;
+    line-height: 44px; /* 183.333% */
+}
+.imgPart{
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+.Img{
+    width: 738.726px;
+    height: auto;
+    border-radius: 2rem;
+    background:  lightgray 50% / cover no-repeat;  
+    
+}
+.leftIcon{
+  position: relative;
+  top: 51px;
+  margin: 0 280px;  
+}
+.rightIcon{
+  position: absolute;
+  right: 139px;
+  margin-top: 96px;
+  
+}

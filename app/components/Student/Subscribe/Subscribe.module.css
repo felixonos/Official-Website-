@@ -1,0 +1,78 @@
+.neverMissUpdateSection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+.subHeaders{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+.sectionHeader{   
+    color: var(--penaid-grey-g-900, #32312F);
+    text-align: center;
+    font-family: 'Satoshi medium';
+    font-size: 64px;
+    width: 567px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 80px; /* 125% */
+    letter-spacing: -1.92px;
+}
+.sectionSmTx{
+    color: var(--penaid-grey-g-700, #494846);
+    text-align: center;
+    font-family: 'Satoshi light';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    width: 401px;
+    line-height: 32px; /* 160% */
+}
+.formSection{
+  display: flex;  
+}
+.subscribeSection{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center; 
+   margin-top: 132px;
+}
+.formGroup{
+    display: flex;
+    position: relative;
+    top: 40px;
+    position: relative;
+    right: 3.5rem;
+}
+.formControls{
+    display: flex;
+    padding: 12px 12px 12px 32px;
+    align-items: center;
+    gap: 20px;
+    width: 30rem;
+    border-radius: 50px;
+    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
+    align-self: stretch;
+    color: var(--penaid-grey-g-60, #BFBFBF);
+    font-family: 'Satoshi light';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px; /* 160% */  
+}
+.subscribeBtn{
+    display: flex;
+    padding: 16px 40px;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 -9.5rem;
+    position: relative;
+    border-radius: 40px;
+    background: linear-gradient(102deg, #FFA500 -12.32%, rgba(83, 194, 115, 0.94) 121.74%);
+}

@@ -11,6 +11,19 @@
     font-weight: normal;
     font-style: normal;
   }
+  .learnMore{
+    display: flex;
+    position: relative;
+    left: 22rem;
+    cursor: pointer;
+    top: 1rem;
+    border-bottom: 1px solid;
+    width: fit-content;
+   } 
+  .learnMoreIcon{
+    position: relative;
+    left: .5rem;
+   }
 .howItWorksBtn {
     display: flex;
     padding: 12px 20px;
@@ -99,7 +112,6 @@
     transform: scale(1.1);
 }
 .getLoanStepsBtn{
-  display: flex;
   margin: 0 3.5rem;   
 }
 .leftImg{

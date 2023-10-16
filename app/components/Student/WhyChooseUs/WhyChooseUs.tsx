@@ -9,6 +9,8 @@ import studenCard2 from "../../../../public/assets/images/students/StudentCard2.
 import studenCard3 from "../../../../public/assets/images/students/StudentCard3.svg";
 import studenCard4 from "../../../../public/assets/images/students/StudentCard4.svg";
 import studenCard5 from "../../../../public/assets/images/students/StudentCard5.svg";
+import waveIcon from "../../../../public/assets/images/students/studentWYCUWave.svg";
+
 import Image from "next/image";
 import styles from "./WhyChooseUs.module.css";
 
@@ -21,6 +23,7 @@ function WhyChooseUs() {
             <Image className={styles.fsIcon} src={shape} alt="" />
           </div>
           <div className={styles.chooseUsHeader}>
+          <div className={styles.headerIcon}><Image className={styles.waveIconSvg} src={waveIcon} alt="" /></div>
             <button className={styles.chooseUsBtn}>WHY CHOOSE US?</button>
             <span className={styles.chooseuUsTxt}>
             Here’s why we are the ultimate choice for <span className={styles.affordableStyle}>affordable</span> pension loans

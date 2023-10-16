@@ -6,6 +6,13 @@ import styles from "./FundDreams.module.css";
 import Image from "next/image";
 
 export const FundDreams = () => {
+
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById('LonCalculator');
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
   return (
     <>
       <section className={styles.dreams}>
@@ -16,7 +23,7 @@ export const FundDreams = () => {
           <div className={styles.fdsSection2}>
           <div className={styles.fdSleftSmSection}>
             <button className={styles.fdSLfBtn}>
-              Get affordable loans like never before!{" "}
+              Get affordable loans like never before!
             </button>
             <div className={styles.fdStxt}>
               <h1 className={styles.fdsBgTxt}>
@@ -27,7 +34,7 @@ export const FundDreams = () => {
                 affordable to students in underserved communities.
               </span>
             </div>
-            <button className={styles.fdSGtLoanBtn}>
+            <button onClick={scrollToLoanCalculator} className={styles.fdSGtLoanBtn}>
               Get loan in less than 5 minutes
             </button>
           </div>

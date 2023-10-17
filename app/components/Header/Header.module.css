@@ -102,7 +102,7 @@ link.active {
 /* Small screens, laptops (769px - 1024px) */
 @media (max-width: 1024px) {
   .list {
-    padding: 0 20px;
+    /* padding: 0 20px; */
   }
 }
 

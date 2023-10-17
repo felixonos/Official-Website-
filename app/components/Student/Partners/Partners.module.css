@@ -24,10 +24,10 @@
 }
 .ourPartnerHeaderTxt {
     font-size: 50px;
-    width: 70rem;
     line-height: 4rem;
     margin-bottom: 60px;
     text-align: center;
+    width: 989px;
 }
 
 .ourPartnerBtn{
@@ -36,6 +36,7 @@
     font-size: 12px;
     font-size: 14px;
     padding: 15px;
+    margin-bottom: 12px;
     color: #FFA500;
     font-family: 'Satoshi light';
     border-radius: 1rem;
@@ -119,5 +120,13 @@ line-height: 72px;
     border: none;
     cursor: pointer;
     font-family: 'Satoshi light';
-    margin-top: 4rem;
+    position: relative;
+    margin-bottom: 82px;
+    top: 52px;
+}
+.formInput{
+  position: relative;
+  display: flex; 
+  justify-content: center;
+  margin-bottom: 88px;
 }

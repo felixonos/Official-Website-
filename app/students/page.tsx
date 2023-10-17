@@ -10,12 +10,12 @@ const Students = () => {
   return (
    <main>
       <FundDreams/>
-      {/* <PartnerSection/>
-      <LoanCalculator/>
-      <HowItWorkSection/>
-      <WhyChooseUs/>
-      <Eligibility/>
-      <Subscription/>   */}
+      <PartnerSection/>
+      {/* <LoanCalculator/> */}
+      {/* <HowItWorkSection/> */}
+      {/* <WhyChooseUs/> */}
+      {/* <Eligibility/> */}
+      {/* <Subscription/>   */}
     </main>
   )
 }

@@ -28,7 +28,7 @@ export const FundDreams = () => {
                     Get affordable loans like never before!
                   </button>
                   <div className={styles.fdStxt}>
-                    <h1 className={styles.fdsBgTxt}>
+                    <h1 className={`${styles.fdsBgTxt}`}>
                       Fund your dreams, build your future
                     </h1>
                     <span className={styles.fdsSmTxt}>
@@ -46,7 +46,6 @@ export const FundDreams = () => {
                   </div>
                 </div>
             </Col>
-
             <Col xs={12} md={6} className="align-item-center">
               <div className={styles.fdSImgContainer}>
                 <Image

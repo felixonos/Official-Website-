@@ -10,10 +10,10 @@ const PensionVideo = () => {
   return (
     // <h1 className={style.set}>I love you</h1>
     <>
-    <section>
-      {/* <Container fluid> */}
+
+      <Container >
       <Row className={style.sectionVideo}>
-        <Col xs={12} md={6} className={style.textSection}>
+        <Col xs={12} md={6}  className="text-md-left mb-3 mb-md-0">
           <div className={style.afford}>
             <div className={style.affordText}>
               <p className={style.note}>
@@ -53,15 +53,15 @@ const PensionVideo = () => {
           </div>
         </Col>
 
-        <Col xs={12} md={6} className={style.videoSec}>
+        <Col xs={12} md={6} className="text-center">
           <div className={style.videoSec2}>
             <div className={style.videoSec3}>image here</div>
           </div>
         </Col>
       </Row>
 
-      {/* </Container> */}
-    </section>
+      </Container>
+
 
 
 

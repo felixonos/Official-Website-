@@ -22,6 +22,7 @@ const Pensioners = () => {
         <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
       </div>
     </Col>
+    </Row>
 
 
     {/* container to text and image */}
@@ -113,7 +114,7 @@ const Pensioners = () => {
     </Col>
     </Row>
 
-  </Row>
+
   {/* </div> */}
     </Container>
   )

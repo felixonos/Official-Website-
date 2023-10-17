@@ -55,9 +55,10 @@
 	/* display: flex;
 	flex-direction: column; */
 	align-items: center;
-	position: relative;
+	/* position: relative; */
 	/* background: white; */
 	/* padding: 0 46px; */
+	margin-top: 64px;
 }
 
 .d6 {

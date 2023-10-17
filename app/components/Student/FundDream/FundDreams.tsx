@@ -17,13 +17,12 @@ export const FundDreams = () => {
   };
   return (
     <>
-      <section className={styles.dreams}>
-        <Container  fluid>
+        <Container>
           <div className={styles.fdSsvgFile1}>
             <Image src={fundDreamSVG} className={styles.ftxtSvg} alt="" />
           </div>
-          <Row>
-            <Col xs={12} md={6}>
+          <Row className="align-item-center">
+            <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <div className={styles.fdSleftSmSection}>
                   <button className={styles.fdSLfBtn}>
                     Get affordable loans like never before!
@@ -48,7 +47,7 @@ export const FundDreams = () => {
                 </div>
             </Col>
 
-            <Col xs={12} md={6}>
+            <Col xs={12} md={6} className="align-item-center">
               <div className={styles.fdSImgContainer}>
                 <Image
                   src={fundDreamImg}
@@ -59,7 +58,6 @@ export const FundDreams = () => {
             </Col>
           </Row>
         </Container>
-      </section>
     </>
   );
 };

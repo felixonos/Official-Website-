@@ -78,10 +78,7 @@
     background: var(--penaid-grey-g-20, #F7F7F7); 
       
 }
-.fdSImgContainer{
-  position: relative;
-  object-fit: cover;  
-}
+
 .fdSGtLoanBtn {
     display: flex;
     padding: 16px 48px;

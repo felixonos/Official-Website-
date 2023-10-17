@@ -15,8 +15,9 @@ import Testimonials from './components/Home/Testimonials/Testimonials'
 export default function Home() {
   return (
     <main>
-      <PensionVideo></PensionVideo>
-      <Calculator></Calculator>
+      <PensionVideo />
+      <Pensioners />
+      {/* <Calculator></Calculator>
       <Pensioners></Pensioners>
       <PentionerEligibility></PentionerEligibility>
       <Students></Students>
@@ -25,7 +26,7 @@ export default function Home() {
       <Articles></Articles>
       <Testimonials></Testimonials>
       <FAQ></FAQ>
-      <Subscribe></Subscribe>
+      <Subscribe></Subscribe> */}
     </main>
 
   )

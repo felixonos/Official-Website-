@@ -117,6 +117,7 @@ function LoanCalculator() {
                       data="/assets/images/students/hero-pie-chart.svg"
                       type="image/svg+xml"
                       ref={svgRef}
+                      className={styles.objectSvgIcon}
                     >
                     </object>
                 </div>

@@ -9,38 +9,12 @@
     src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
     font-weight: normal;
     font-style: normal;
-  }
+  } 
 .fdSection{
     display: flex;
     position: relative; 
     flex-direction: row; 
     margin-top: 100px;
- }
- @media (max-width: 794px) {
-    .fdSection{
-        display: flex;
-        position: relative; 
-        flex-direction: column; 
-        height: 699px;
-        margin-top: 193px;
-     }
-     .fdsSection2{
-        align-items: center !important;
-     }
-     .fdSImgContainer{
-        display: flex;
-        justify-content: center;
-        position: relative;
-        margin-top: 33px;
-      }
-      .fdSGtLoanBtn{
-        width: 100% !important;
-        justify-content: center;
-      }
-      .fdSImg{
-        width: 100%;
-        object-fit: cover;  
-      }
  }
  .ftxtSvg{
         display: flex;
@@ -54,13 +28,7 @@
     align-items: flex-start;
     gap: 32px;
  }
- .fdSleftSmSection {
-    display: flex;
-    position: relative;
-    flex-direction: column;
-    gap: 2rem;
-    width: 602px;
-}
+
 
 .fdStxt {
     display: flex;

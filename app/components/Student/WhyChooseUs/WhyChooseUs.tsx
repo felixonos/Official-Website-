@@ -56,11 +56,10 @@ function WhyChooseUs() {
                 </div>
               </Col>
             </Row>
-            <Row className={styles.whyChooseUsRow}>
-                
-              <Col md={{ span: 6, offset: 3 }} className={styles.whyChooseUsCol}>
+            <Row className={styles.whyChooseRow}>
+              <Col md={{ span: 6, offset: 3 }} className={styles.whyChooseCol}>
                 <div className={styles.whyColItems}>
-                  <Image className={styles.cardImg} src={studenCard5} alt="" />
+                  <Image className={styles.cardImgSingle} src={studenCard5} alt="" />
                 </div>
               </Col>
             </Row>

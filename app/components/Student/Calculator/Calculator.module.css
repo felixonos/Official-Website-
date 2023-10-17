@@ -12,7 +12,7 @@
   }
 
 .loanCalculatorSection{
-    width: 1440px;
+    width: 100%;
     padding: 172px 40px 149px 40px;
     left: 0;
     position: relative;
@@ -26,49 +26,7 @@
   gap: 200px;
   flex-direction: row;  
 }
-@media (max-width: 768px) {
-    .loanCalculator{
-        flex-direction: column;  
-      }
-      .loanCalculatorSection{
-       width: -webkit-fill-available;
-       margin-top: 40rem;
-    }
-    .calculatorContent {
-        display: flex !important; 
-        flex-direction: column !important;
-        gap: 10rem !important;
-        margin-top: 2rem;
-        position: relative;
-    }
-    .calculatorCard {
-    width: 100% !important;
-    }
-    .earningOptions {
-        width: 246px;
-        gap: 16px;
-    }
-    .btnGetStarted{
-        padding: 16px 20rem !important;
-        position: relative;
-        top: 30rem;
 
-    }
-    .getStartedBtn{
-      display: flex;
-      justify-content: center;  
-    }
-    .svgIcon{
-        display: flex !important;
-        justify-content: center; 
-    }
-    .svgIconImg{
-      position: relative; 
-      width: 50%; 
-      top: -15rem;
-    }
-  
-}
 .btnDetails {
     display: flex;
     padding: 12px 20px;

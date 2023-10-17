@@ -36,12 +36,12 @@
     font-style: normal;
     font-weight: 500;
     line-height: normal;
-    color: var(--penaid-orange-o-300, #FFA500);
+    color:  #FFA500;
     letter-spacing: 3.36px;
-    background: var(--penaid-orange-o-50, #FFF6E6);
+    background:  #FFF6E6;
 }
 .howItWorksTxt {
-    color: var(--penaid-grey-g-800, #3C3B39);
+    color:  #3C3B39;
     text-align: center;
     font-size: 48px;
     font-style: normal;
@@ -63,7 +63,7 @@
     margin-top: 10rem;
 }
 .stepTxtLg {
-    color: var(--penaid-grey-g-900, #32312F);
+    color:  #32312F;
     font-family: 'Satoshi medium';
     font-size: 16px;
     font-style: normal;
@@ -71,7 +71,7 @@
     line-height: 24px;
 }
 .stepTxtSm {
-    color: var(--penaid-grey-g-200, #848382);
+    color: #848382;
     font-family: 'Satoshi light';
     font-size: 14px;
     width: 255px;
@@ -84,7 +84,7 @@
     gap: 0.5rem;
 }
 .stepsOne {
-    color: var(--penaid-grey-g-60, #BFBFBF);
+    color:  #BFBFBF;
     font-family: 'Satoshi';
     font-size: 16px;
     font-style: normal;

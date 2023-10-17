@@ -1,5 +1,5 @@
 "use client";
-import React from 'react'
+import React from "react";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
@@ -14,30 +14,35 @@ import arrowIcon from "../../../../public/assets/images/students/studentArrow-fo
 import Image from "next/image";
 
 function HowItWorkSection() {
-
-
-
   const scrollToLoanCalculator = () => {
-    const loanCalculatorElement = document.getElementById('LonCalculator');
+    const loanCalculatorElement = document.getElementById("LonCalculator");
     if (loanCalculatorElement) {
-      loanCalculatorElement.scrollIntoView({ behavior: 'smooth' });
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
     }
   };
   return (
     <>
-    <section className={styles.howItWorks}>
+      <Container className={styles.howItWorks}>
         <div className={styles.howItWorksSection}>
-          <div className={styles.btnTextSection}>
-            <button className={styles.howItWorksBtn}>HOW IT WORKS</button>
-            <span className={styles.howItWorksTxt}>
-              Get a loan in 4 simple steps
-            </span>
-          </div>
-          <div className={styles.hwItWkMainSection}>
-            <div className={styles.leftImgsc}>
-              <Image className={styles.leftImg} src={StudentLadypix} alt="" />
+          <Row>
+            <div className={styles.btnTextSection}>
+              <button className={styles.howItWorksBtn}>HOW IT WORKS</button>
+              <span className={styles.howItWorksTxt}>
+                Get a loan in 4 simple steps
+              </span>
             </div>
-            <div className={styles.loanSteps}>
+          </Row>
+
+         
+          {/* <div className={styles.hwItWkMainSection}> */}
+          <Row>
+             <Col xs={12} md={6}>
+                <div className={styles.leftImgsc}>
+                  <Image className={styles.leftImg} src={StudentLadypix} alt="" />
+                </div>
+             </Col> 
+             <Col xs={12} md={6}>
+             <div className={styles.loanSteps}>
               <div className={styles.steps}>
                 <Container className={styles.stepsContainer}>
                   <Row className={styles.stepsRow}>
@@ -125,16 +130,25 @@ function HowItWorkSection() {
                 <button className={styles.getLoanBtn}>
                   Get a Loan in less than 5 minutes
                 </button>
-                <a  onClick={scrollToLoanCalculator} className={styles.learnMore}>
+                <a
+                  onClick={scrollToLoanCalculator}
+                  className={styles.learnMore}
+                >
                   Learn more
-                  <Image className={styles.learnMoreIcon} src={arrowIcon} alt="" />
+                  <Image
+                    className={styles.learnMoreIcon}
+                    src={arrowIcon}
+                    alt=""
+                  />
                 </a>
               </div>
             </div>
-          </div>
+             </Col>
+          </Row>  
+          {/* </div> */}
         </div>
-      </section>
+      </Container>
     </>
-  )
+  );
 }
-export default HowItWorkSection
+export default HowItWorkSection;

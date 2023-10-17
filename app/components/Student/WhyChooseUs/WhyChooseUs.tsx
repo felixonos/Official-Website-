@@ -17,7 +17,7 @@ import styles from "./WhyChooseUs.module.css";
 function WhyChooseUs() {
   return (
     <>
-     <section className={styles.whyChooseUs}>
+     <Container className={styles.whyChooseUs}>
         <div className={styles.whyChooseUsSection}>
           <div className={styles.fsIcons}>
             <Image className={styles.fsIcon} src={shape} alt="" />
@@ -30,43 +30,41 @@ function WhyChooseUs() {
             <Image  className={styles.strokeIcon} src={stroke} alt="" />
             </span>
           </div>
-          <Container>  
           <div className={styles.whyChooseConatiner}>
             <Row className={styles.whyChooseUsRow}>
-              <Col className={styles.whyChooseUsCol}>
+              <Col xs={12} md={6} className={styles.whyChooseUsCol}>
                 <div className={styles.whyColItems}>
                   <Image className={styles.cardImg} src={studenCard1} alt="" />
                 </div>
               </Col>
-              <Col className={styles.whyChooseUsCol}>
+              <Col xs={12} md={6}  className={styles.whyChooseUsCol}>
                 <div className={styles.whyColItems}>
                   <Image className={styles.cardImg} src={studenCard2} alt="" />
                 </div>
               </Col>
             </Row>
             <Row className={styles.whyChooseUsRow}>
-              <Col className={styles.whyChooseUsCol}>
+              <Col xs={12} md={6}  className={styles.whyChooseUsCol}>
                 <div className={styles.whyColItems}>
                   <Image className={styles.cardImg} src={studenCard3} alt="" />
                 </div>
               </Col>
-              <Col className={styles.whyChooseUsCol}>
+              <Col xs={12} md={6}  className={styles.whyChooseUsCol}>
                 <div className={styles.whyColItems}>
                   <Image className={styles.cardImg} src={studenCard4} alt="" />
                 </div>
               </Col>
             </Row>
             <Row className={styles.whyChooseRow}>
-              <Col md={{ span: 6, offset: 3 }} className={styles.whyChooseCol}>
+              <Col xs={12} md={12}  className={styles.whyChooseCol}>
                 <div className={styles.whyColItems}>
                   <Image className={styles.cardImgSingle} src={studenCard5} alt="" />
                 </div>
               </Col>
             </Row>
            </div>
-          </Container>
         </div>  
-      </section>
+      </Container>
     </>
   )
 }

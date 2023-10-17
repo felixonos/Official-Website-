@@ -37,8 +37,8 @@
     align-items: flex-start;
     gap: 8px;
     border-radius: 20px;
-    background: var(--penaid-green-g-50, #EEF9F1);
-    color: var(--penaid-green-g-300, #54C174);
+    background: #EEF9F1;
+    color: #54C174;
     text-align: center;
     font-family: "Satoshi light";
     font-size: 14px;
@@ -49,7 +49,7 @@
   
 }
 .chooseuUsTxt{
-    color: var(--penaid-grey-g-800, #3C3B39);
+    color:  #3C3B39;
     text-align: center;
     font-size: 48px;
     font-style: normal;

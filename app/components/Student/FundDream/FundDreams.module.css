@@ -43,7 +43,7 @@
     vertical-align: baseline;
 }
 .fdsSmTxt{
-    color: var(--penaid-grey-g-700, #494846);
+    color:  #494846;
     font-size: 20px;
     font-style: normal;
     font-family: 'Satoshi light';
@@ -68,14 +68,14 @@
     align-items: center;
     gap: 12px;
     width: 20rem;
-    color: var(--penaid-grey-g-900, #32312F);
+    color:  #32312F;
     font-size: 14px;
     font-style: normal;
     font-family: 'Satoshi light';
     font-weight: 400;
     line-height: normal;
     border-radius: 32px;
-    background: var(--penaid-grey-g-20, #F7F7F7); 
+    background: #F7F7F7; 
       
 }
 
@@ -86,7 +86,7 @@
     gap: 8px;
     width: 21rem;
     border-radius: 40px;
-    color: var(--penaid-grey-g-0, #FFF);
+    color:  #FFF;
     text-align: center;
     font-size: 16px;
     font-style: normal;

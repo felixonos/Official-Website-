@@ -1,21 +1,10 @@
-@font-face {
-    font-family: 'Satoshi medium';
-    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
+
 
 .ourJourneySection{
    display: flex;
    flex-direction: column;
    position: relative;
-   top: 157px; 
+   top: 157px;
 }
 @media (max-width:794px) {
     .imgPart{
@@ -26,7 +15,7 @@
     .Img{
         width: 100% !important;
         margin: 0 40px 0 0px;
-        height: auto !important;  
+        height: auto !important;
     }
 }
 .ourJourneyTxtPart{
@@ -79,17 +68,17 @@
     width: 738.726px;
     height: auto;
     border-radius: 2rem;
-    background:  lightgray 50% / cover no-repeat;  
-    
+    background:  lightgray 50% / cover no-repeat;
+
 }
 .leftIcon{
   position: relative;
   top: 51px;
-  margin: 0 280px;  
+  margin: 0 280px;
 }
 .rightIcon{
   position: absolute;
   right: 139px;
   margin-top: 96px;
-  
+
 }

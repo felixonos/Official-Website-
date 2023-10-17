@@ -1,5 +1,6 @@
 /* # styles/globals.css */
 @import "~bootstrap/dist/css/bootstrap.min.css";
+@import "./custom.css";
 
 /* @tailwind base;
 @tailwind components;
@@ -85,7 +86,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 }
 
 .main-content {
-  flex: 1; 
+  flex: 1;
 }
 
 .header, .footer {
@@ -106,7 +107,7 @@ header {
   body{
     grid-template-rows: 95px 1fr 868px;
   }
-  
+
  section, header{
    margin: 0 15px
  }

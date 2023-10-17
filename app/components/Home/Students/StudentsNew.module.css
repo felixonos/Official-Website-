@@ -1,4 +1,37 @@
+@font-face {
 
+  font-family: 'Satoshi medium';
+
+  src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+
+@font-face {
+
+  font-family: 'Satoshi';
+
+  src: url('../../../fonts/Satoshi-Bold.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+@font-face {
+
+  font-family: 'Satoshi light';
+
+  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
 * .root{
 	padding: 0;
 	margin: 0;
@@ -94,7 +127,7 @@ flex-shrink: 0;
 .pen_bigtext {
 	color: #3c3b39;
 	font-size: 48px;
-	font-family: Satoshi;
+	font-family: Satoshi medium;
 	font-weight: 700;
 	line-height: 72px;
 	word-wrap: break-word;
@@ -109,14 +142,9 @@ flex-shrink: 0;
 }
 
 .pen_bigtext2{
-	position: absolute;
-  top: -5px;
-  left: 5px;
-	content: "";
-	width: 170.01px;
-	height: 10.99px;
-	/* bottom: -10px;
-	right: 4px; */
+	position: relative;
+	top: -7.2rem;
+	left: 13rem;
 }
 
 
@@ -160,7 +188,7 @@ flex-shrink: 0;
 	width: 466px;
 	color: #3c3b39;
 	font-size: 32px;
-	font-family: Satoshi;
+	font-family: Satoshi medium;
 	font-weight: 500;
 	line-height: 44px;
 	word-wrap: break-word;
@@ -193,7 +221,7 @@ flex-shrink: 0;
 .p {
 	color: #32312f;
 	font-size: 16px;
-	font-family: Satoshi;
+	font-family: Satoshi light;
 	font-weight: 400;
 	word-wrap: break-word;
 }
@@ -226,7 +254,7 @@ flex-shrink: 0;
 	text-align: center;
 	color: white;
 	font-size: 16px;
-	font-family: Satoshi;
+	font-family: Satoshi light;
 	font-weight: 700;
 	word-wrap: break-word;
 }
@@ -234,7 +262,7 @@ flex-shrink: 0;
 .pen_bottom_right_bottom_container a {
 	color: #32312f;
 	font-size: 16px;
-	font-family: Satoshi;
+	font-family: Satoshi light;
 	font-weight: 400;
 	text-decoration: underline;
 	word-wrap: break-word;

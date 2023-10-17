@@ -10,7 +10,8 @@ const StudentEligibility = () => {
         <p className={style.pensioners_text}>ELIGIBILITY</p>
       </div>
       <h1 className={style.pen_bigtext}>
-        All you need to have to qualify for a loan. No <span className={style.pen_bigtext2}>hidden</span> fees.
+        All you need to have to qualify for a loan. <br /> No
+        <span className={style.hiddeStyle}>   {" "}  hidden</span> fees.
         <span className={style.pen_bigtext2}> <img src="/assets/images/common/colorSignature.svg" alt="" /></span>
       </h1>
       <div className={style.threeIcons}>

@@ -1,29 +1,32 @@
 import React from 'react'
+import { Col, Container, Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
 
 
 const Pensioners = () => {
   return (
 
-    <div className={style.pensionlayout}>
-    <div className={style.pensioners}>
+    <Container>
+    {/* <div className={style.pensionlayout}> */}
+    <Row className={style.pensioners}>
     <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
     <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} />
-    <div className={style.pen_topdiv}>
+    <Col xs={12} className={style.pen_topdiv}>
       <div className={style.pensioners_text_container}>
         <p className={style.pensioners_text}>PENSIONERS</p>
       </div>
-      <h1 className={style.pen_bigtext}>
-        Experience retirement on your terms. Get <span className={style.pen_bigtext2}>pension</span> loans
+
+      <div className={style.pen_bigtext}>
+        Experience retirement on your terms. Get <span className={style.y}>pension</span> loans
         that empower you.
         <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
-      </h1>
-    </div>
+      </div>
+    </Col>
 
 
     {/* container to text and image */}
-    <div className={style.container}>
-    <div className={style.pensionList}>
+    <Row className={style.container}>
+    <Col xs={12} md={6} className={style.pensionList}>
 
       <div className={style.pen_bottom_right}>
         <div className={style.pen_bottom_right_content}>
@@ -87,31 +90,32 @@ const Pensioners = () => {
           </div>
         </div>
       </div>
-    </div>
+    </Col>
 
-    <div className={style.pensionList2}>
-    <div className={style.pensionBigImage}>
-    {/* <p>big image</p> */}
+    <Col xs={12} md={6} className={style.pensionList2}>
+    {/* <div className={style.pensionBigImage}>
+    <p>big image</p>
     <img src="/assets/images/common/pensionAward.svg" alt="pensionAward" className={style.pensionAward}/>
     </div>
 
     <div className={style.container}>
       <div className={style.img1}>
-        {/* <p> image 1</p> */}
+        <p> image 1</p>
         <img src="/assets/images/common/loanDisbursed.svg" alt="loan-disbursed" />
       </div>
 
       <div className={style.img2}>
-        {/* <p>image 2</p> */}
+        <p>image 2</p>
         <img src="/assets/images/common/HappyBeneficiary.svg" alt="beneficiary" />
       </div>
-    </div>
+    </div> */}
 
-    </div>
-    </div>
+    </Col>
+    </Row>
 
-  </div>
-  </div>
+  </Row>
+  {/* </div> */}
+    </Container>
   )
 }
 

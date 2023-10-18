@@ -38,7 +38,7 @@ const Header = () => {
 
   return (
     <>
- <Container>
+ <Container className="p-0">
       <header>
             <nav className={nav}>
               <Image src={logo} alt="Penaid logo" />

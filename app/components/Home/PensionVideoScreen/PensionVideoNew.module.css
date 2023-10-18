@@ -1,30 +1,53 @@
+/* @font-face {
+
+  font-family: 'Satoshi medium';
+
+  src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+
+@font-face {
+
+  font-family: 'Satoshi';
+
+  src: url('../../../fonts/Satoshi-Bold.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+@font-face {
+
+  font-family: 'Satoshi light';
+
+  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+} */
+
+
 
 .sectionVideo{
-  /* width: 100%;
-  height: 737.67px;
-
-  margin-top: 44px; */
-  /* margin: 0 2.5rem; */
-  /* display: flex;
-  position: relative;
+  display: flex;
   flex-direction: row;
-  background-color: #F7F7F7;
-  padding: 44px, 24px, 44.67px, 48px;
+  position: relative;
+  height: 737.665px;
+  width: 100%;
+  padding: 44px 24px 44.665px 48px;
+  align-items: center;
   border-radius: 32px;
-  border: solid 1px red; */
+  background: var(--penaid-grey-g-20, #F7F7F7);
+  gap: 42px;
+  margin-top: 44px;
 
-display: flex;
-height: 737.665px;
-padding: 44px 24px 44.665px 48px;
-/* background-color: #F7F7F7; */
-flex-direction: row;
-/* justify-content: flex-end; */
-align-items: center;
-/* border: solid 1px red; */
-border-radius: 32px;
-background: var(--penaid-grey-g-20, #F7F7F7);
-gap: 42px;
-margin-top: 44px;
 }
 
 .textSection {
@@ -81,13 +104,21 @@ flex-shrink: 0;
 }
 
 .pensionText{
+
+
+
+
   width: 698px;
   color: var(--penaid-grey-g-800, #3C3B39);
 font-family: "Satoshi";
 font-size: 56px;
 font-style: normal;
 font-weight: 900;
-line-height: 72px; /* 128.571% */
+line-height: 72px;
+/* 128.571% */
+
+
+
 
 }
 .pensionStyle{

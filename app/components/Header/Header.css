@@ -1,0 +1,15 @@
+
+
+
+
+.headerNavLink {
+    text-decoration: none;
+    color: #000;
+    transition: 0.3s ease-in-out;
+  }
+  
+  .headerNavLink:hover,
+  .headerNavLink.active {
+    color: var(--penaid-orange-o-300);
+  }
+  

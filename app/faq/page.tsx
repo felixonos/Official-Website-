@@ -1,19 +1,16 @@
 import React from 'react'
+import FaqBlock from '../components/Faq/Faq'
+import FaqHeading from '../components/Faq/FaqHeading'
+import { Container, Row, Col, Button } from 'react-bootstrap';
+
 
 const Faq = () => {
   return (
     <main>
-        FAQ
-      NOTE: <strong>MAIN TAG</strong> wrapper is full width. THE WHITE BACKGROUND I AM ON.
-      
       <section>
-        <div> <strong>SECTION TAG</strong> Wrapper  has a constant margin throughout the application.
-          If you need to add the constant side margin inside a page  use <strong>SECTION TAG</strong> JUST LIKE YOU SEE THE GREEN COVER</div>
+        <FaqHeading />
+        <FaqBlock/>
       </section>
-
-      <div> If inside a page you have a mix of full width and no full width, you can use any other block tags aside header, section, and footer to get full width</div>
-
-      <p>SATOSHI FONT IS APPLIED GLOBALLY</p>
     </main>
   )
 }

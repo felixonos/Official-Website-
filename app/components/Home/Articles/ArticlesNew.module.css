@@ -1,0 +1,200 @@
+@font-face {
+
+  font-family: 'Satoshi light';
+  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+* .root{
+	padding: 0;
+	margin: 0;
+	text-decoration: none;
+	box-sizing: border-box;
+	list-style-type: none;
+}
+
+.pensionlayout{
+  width: 100%;
+ height: 816px;
+ background: #FFF;
+ /* border: 1px red solid; */
+ }
+
+ .pensioners {
+	width: 100%;
+	height: 100%;
+	/* display: flex;
+	flex-direction: column; */
+	/* align-items: center; */
+	position: relative;
+	background: white;
+	padding: 0 46px;
+}
+.pen_topdiv {
+  display: flex;
+width: 100%;
+justify-content: space-between;
+align-items: flex-end;
+}
+
+.penName{
+  background: linear-gradient(143deg, #FFA500 16.58%, #53C273 122.51%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+font-family: Satoshi;
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: -1.44px;
+}
+.pensioners_text_container {
+	/* padding-left: 20px;
+	padding-right: 20px;
+	padding-top: 12px; */
+	/* padding-bottom: 12px; */
+  /* background: var(--penaid-grey-g-20, #F7F7F7); */
+  background: var(--penaid-orange-o-50, #FFF6E6);
+	border-radius: 20px;
+	/* justify-content: flex-start; */
+	/* align-items: flex-start; */
+	gap: 8px;
+	/* display: inline-flex;
+	width: 156px; */
+
+  display: flex;
+padding: 12px 20px;
+align-items: flex-start;
+gap: 8px;
+}
+.pensioners_text {
+	text-align: center;
+	font-size: 14px;
+	font-family: Satoshi;
+	font-weight: 500;
+	letter-spacing: 3.36px;
+  color: var(--penaid-orange-o-300, #FFA500);
+	word-wrap: break-word;
+}
+.pen_bigtext {
+  color: var(--penaid-grey-g-900, #32312F);
+  font-family: Satoshi;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -1.44px;
+  margin-top:95px;
+
+}
+.pen_bigtext2{
+	position: absolute;
+  top: -5px;
+  left: 5px;
+	content: "";
+	width: 170.01px;
+	height: 10.99px;
+}
+
+.threeIcons {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+gap: 6px;
+flex: 1 0 0;
+  }
+
+  .article{
+    width: 446px;
+height: 352px;
+flex-shrink: 0;
+border-radius: 32px;
+/* gap: 2px; */
+/* background: url(<path-to-image>), lightgray 50% / cover no-repeat, #FFF6E6; */
+  }
+
+  .articleLayer{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    gap: 11px;
+    margin-top: 56px;
+  }
+
+  .layerBlock{
+    /* border: 1px solid red; */
+  }
+
+  .articleText{
+display: inline-flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 8px;
+/* border: 1px solid blue; */
+width: 400px;
+height: 162px;
+  }
+
+  .txt{
+    color: var(--penaid-grey-g-700, #494846);
+font-family: Satoshi;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; /* 160% */
+letter-spacing: -0.6px;
+  }
+
+  .txt2{
+    color: var(--penaid-grey-g-100, #90908F);
+font-family: Satoshi;
+font-size: 14px;
+font-style: normal;
+/* margin-top: 8px; */
+font-weight: 400;
+line-height: 22px; /* 157.143% */
+  }
+
+  .readmore{
+    /* display: flex;
+    flex-direction: row;
+    position: relative;
+    justify-content: space-between; */
+
+    display: flex;
+align-items: center;
+gap: 222px;
+  }
+
+  .read{
+    width: 61px;
+    height: 22px;
+    color: var(--penaid-orange-o-400, #B37300);
+font-family: Satoshi;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+cursor: pointer;
+line-height: 22px; /* 183.333% */
+text-decoration-line: underline;
+  }
+
+  .readDate{
+    width: 75px;
+    height: 22px;
+    color: var(--penaid-grey-g-800, #3C3B39);
+text-align: right;
+font-family: Satoshi;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+cursor: pointer;
+line-height: 22px; /* 183.333% */
+  }
+
+  .point{
+    cursor: pointer;
+  }

@@ -17,7 +17,7 @@ const Students = () => {
       <h1 className={style.pen_bigtext}>
         {/* Experience retirement on your terms. Get <span className={style.pen_bigtext2}>pension</span> loans
         that empower you. */}
-        Unlock the value of your <span className={style.pen_bigtext2}>education.</span> Get affordable loans to accelerate your dreams.
+        Unlock the value of your <span className={style.h}>education.</span> Get affordable loans to accelerate your dreams.
         <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
       </h1>
     </div>

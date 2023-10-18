@@ -1,4 +1,5 @@
 import React from 'react'
+import {Col, Container, Row } from 'react-bootstrap';
 import style  from './PensionVideoNew.module.css'
 
 
@@ -8,9 +9,11 @@ import style  from './PensionVideoNew.module.css'
 const PensionVideo = () => {
   return (
     // <h1 className={style.set}>I love you</h1>
-    <section>
-      <div className={style.sectionVideo}>
-        <div className={style.textSection}>
+    <>
+
+      <Container >
+      <Row className={style.sectionVideo}>
+        <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
           <div className={style.afford}>
             <div className={style.affordText}>
               <p className={style.note}>
@@ -48,15 +51,21 @@ const PensionVideo = () => {
               </div>
             </div>
           </div>
-        </div>
+        </Col>
 
-        <div className={style.videoSec}>
+        <Col xs={12} md={4} className="text-center">
           <div className={style.videoSec2}>
-            <div className={style.videoSec3}>{/* image here */}</div>
+            <div className={style.videoSec3}>Video here</div>
           </div>
-        </div>
-      </div>
-    </section>
+        </Col>
+      </Row>
+
+      </Container>
+
+
+
+
+    </>
   );
 }
 

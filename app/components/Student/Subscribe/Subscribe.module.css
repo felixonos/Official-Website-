@@ -6,11 +6,14 @@
     align-self: stretch;
 }
 .subHeaders{
+
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 24px;
     align-self: stretch;
+    height: 376px;
+    margin-bottom: 55px;
 }
 .sectionHeader{   
     color:  #32312F;
@@ -34,13 +37,13 @@
     line-height: 32px;
 }
 .formSection{
-  display: flex;  
+  display: flex;
 }
 .subscribeSection{
    display: flex;
    flex-direction: column;
    justify-content: center;
-   align-items: center; 
+   align-items: center;
    margin-top: 132px;
 }
 .formGroup{
@@ -64,7 +67,7 @@
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
-    line-height: 32px; /* 160% */  
+    line-height: 32px; /* 160% */
 }
 .subscribeBtn{
     display: flex;

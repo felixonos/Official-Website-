@@ -1,24 +1,27 @@
 import React from 'react'
+import { Col, Row } from 'react-bootstrap'
+import { Container } from 'react-bootstrap'
 import style from './ArticlesNew.module.css'
 
 const Articles = () => {
   return (
     // <div>Articles</div>
-    <div className={style.pensionlayout}>
+    <Container>
+
     <div className={style.pensioners}>
-      <div className={style.pen_topdiv}>
-        <h1 className={style.pen_bigtext}>Updates and articles from <span className={style.penName}>Penaid </span></h1>
-        <div className={style.threeIcons}>
+      <Row className={style.pen_topdiv}>
+        <Col xs={12} md={7} className={style.pen_bigtext}>Updates and articles from <span className={style.penName}>Penaid </span></Col>
+        <Col xs={12} md={5} className={style.threeIcons}>
           <div className={style.point}><img src="/assets/images/common/seeAll.svg" alt="see all" /></div>
-        </div>
+        </Col>
 
 
-      </div>
+      </Row>
 
 
-      <div className={style.articleLayer}>
+      <Row className={style.articleLayer}>
           {/* first step */}
-          <div className={style.layerBlock}>
+          <Col xs={12} md={4} className={style.layerBlock}>
           <div className={style.article}>
             {/* image */}
             <img src="/assets/images/common/articleImage.svg" alt="" />
@@ -38,10 +41,10 @@ const Articles = () => {
                 </div>
               </div>
           </div>
-          </div>
+          </Col>
 
           {/* second step */}
-          <div className={style.layerBlock}>
+          <Col  xs={12} md={4}  className={style.layerBlock}>
           <div className={style.article}>
             {/* image */}
             <img src="/assets/images/common/articleImage2.svg" alt="" />
@@ -61,9 +64,9 @@ const Articles = () => {
                 </div>
               </div>
           </div>
-          </div>
+          </Col>
           {/* last step */}
-          <div className={style.layerBlock}>
+          <Col  xs={12} md={4}  className={style.layerBlock}>
           <div className={style.article}>
             {/* image */}
             <img src="/assets/images/common/articleImage3.svg" alt="" />
@@ -83,13 +86,15 @@ const Articles = () => {
                 </div>
               </div>
           </div>
-          </div>
-      </div>
+          </Col>
+      </Row>
 
     </div>
 
 
-  </div>
+
+
+    </Container>
   )
 }
 

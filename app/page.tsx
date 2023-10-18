@@ -20,7 +20,7 @@ export default function Home() {
      {/* <Pensioners/>  */}
       <PentionerEligibility/>
       {/* <Students/> */}
-      {/* <StudentEligibility/> */}
+      <StudentEligibility/>
       {/* <HowItWorks/> */}
       {/* <Articles/> */}
       {/* <Testimonials/> */}

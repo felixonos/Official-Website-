@@ -49,6 +49,7 @@
   margin-top: 44px;
   border: 1px red solid;
   align-items: center;
+  justify-content: space-between;
 
 
 }
@@ -253,7 +254,7 @@ margin-top: 32px;
 .videoSec2{
   /* width: 486px; */
 height: 603px;
-flex-shrink: 0;
+/* flex-shrink: 0; */
 border-radius: 29.732px;
 background: var(--penaid-grey-g-40, #E4E4E4);
 }
@@ -261,7 +262,7 @@ background: var(--penaid-grey-g-40, #E4E4E4);
 .videoSec3{
   /* width: 466px; */
 height: 579px;
-flex-shrink: 0;
+/* flex-shrink: 0; */
 border-radius: 28.549px;
 background: var(--penaid-grey-g-30, #EFEFEE);
 }

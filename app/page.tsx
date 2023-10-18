@@ -15,17 +15,17 @@ import Testimonials from './components/Home/Testimonials/Testimonials'
 export default function Home() {
   return (
     <main>
-      <PensionVideo></PensionVideo>
-      <Pensioners></Pensioners>
-      {/* <Calculator></Calculator>
-      <PentionerEligibility></PentionerEligibility>
-      <Students></Students>
-      <StudentEligibility></StudentEligibility>
-      <HowItWorks></HowItWorks>
-      <Articles></Articles>
-      <Testimonials></Testimonials>
-      <FAQ></FAQ>
-      <Subscribe></Subscribe> */}
+      <PensionVideo/>
+    {/* <Calculator/> */}
+     {/* <Pensioners/>  */}
+      <PentionerEligibility/>
+      {/* <Students/> */}
+      {/* <StudentEligibility/> */}
+      {/* <HowItWorks/> */}
+      {/* <Articles/> */}
+      {/* <Testimonials/> */}
+      {/* <FAQ/> */}
+      {/* <Subscribe/>  */}
     </main>
 
   )

@@ -13,7 +13,7 @@ const PensionVideo = () => {
 
       <Container >
       <Row className={style.sectionVideo}>
-        <Col xs={12} md={6}  className="text-md-left mb-3 mb-md-0">
+        <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
           <div className={style.afford}>
             <div className={style.affordText}>
               <p className={style.note}>
@@ -53,7 +53,7 @@ const PensionVideo = () => {
           </div>
         </Col>
 
-        <Col xs={12} md={6} className="text-center">
+        <Col xs={12} md={4} className="text-center">
           <div className={style.videoSec2}>
             <div className={style.videoSec3}>image here</div>
           </div>

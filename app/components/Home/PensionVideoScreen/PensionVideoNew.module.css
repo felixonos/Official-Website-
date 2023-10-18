@@ -1,4 +1,4 @@
-/* @font-face {
+@font-face {
 
   font-family: 'Satoshi medium';
 
@@ -31,46 +31,67 @@
 
   font-style: normal;
 
-} */
+}
 
 
 
 .sectionVideo{
-  display: flex;
-  flex-direction: row;
-  position: relative;
-  height: 737.665px;
-  width: 100%;
-  padding: 44px 24px 44.665px 48px;
-  align-items: center;
+  /* display: flex;
+  flex-direction: row; */
+  /* position: relative; */
+  /* height: 737.665px;*/
+  /* width: 100%; */
+  padding:48px;
+  /* align-items: center; */
   border-radius: 32px;
   background: var(--penaid-grey-g-20, #F7F7F7);
-  gap: 42px;
+  /* gap: 42px; */
   margin-top: 44px;
+  /* border: 1px red solid; */
+  align-items: center;
+  justify-content: space-between;
+
 
 }
 
+/* .text-center {
+  text-align: center;
+}
+
+.text-md-left {
+  text-align: left;
+} */
+
+.mb-3 {
+  margin-bottom: 1rem; /* You can adjust the value as needed */
+}
+
+/* .mb-md-0 {
+  margin-bottom: 0;
+} */
+
 .textSection {
-  width: 698px;
-  height: 442px;
-  top: 146.99px;
-  /* border: 1px solid blue; */
-  left: 48px;
-  gap: 32px;
-  margin-left:48px;
+  /* width: 698px; */
+  /* height: 442px;
+  top: 146.99px; */
+  border: 1px solid blue;
+  /* left: 48px; */
+  /* gap: 32px; */
+  /* margin-right:42px; */
 }
 
 .new{
   padding: 4px 20px;
 align-items: flex-start;
 gap: 8px;
+color: white;
 border-radius: 20px;
 background: linear-gradient(100deg, #FFA500 -22.74%, #53C273 113.67%);
 }
 
 .note{
   color: var(--penaid-grey-g-900, #32312F);
-font-family: Satoshi;
+font-family: Satoshi light;
 font-size: 14px;
 font-style: normal;
 font-weight: 400;
@@ -97,7 +118,7 @@ gap: 8px; */
   justify-content: space-between;
 }
 .affordImage{
-  width: 110.108px;
+  /* width: 110.108px; */
 height: 30px;
 transform: rotate(5.838deg);
 flex-shrink: 0;
@@ -108,9 +129,9 @@ flex-shrink: 0;
 
 
 
-  width: 698px;
+  /* width: 698px; */
   color: var(--penaid-grey-g-800, #3C3B39);
-font-family: "Satoshi";
+font-family: "Satoshi medium";
 font-size: 56px;
 font-style: normal;
 font-weight: 900;
@@ -126,14 +147,14 @@ line-height: 72px;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-family: Satoshi;
+  font-family: Satoshi medium;
   font-size: 56px;
   font-style: normal;
   font-weight: 900;
   line-height: 72px;
 }
 .exist{
-  width: 542px;
+  /* width: 542px; */
 }
 .subexist{
   background: linear-gradient(91deg, #CF8908 47.51%, #53C273 72.61%);
@@ -168,18 +189,19 @@ gap: 8px;
 }
 
 .loantxt{
-  color: var(--penaid-grey-g-0, #FFF);
+  /* color: var(--penaid-grey-g-0, #FFF); */
 text-align: center;
-font-family: Satoshi;
+font-family: Satoshi light;
 font-size: 16px;
 font-style: normal;
 font-weight: 700;
 line-height: normal;
+color: white;
 }
 
 .playtext{
   color: var(--penaid-grey-g-900, #32312F);
-font-family: Satoshi;
+font-family: Satoshi light;
 font-size: 16px;
 font-style: normal;
 font-weight: 400;
@@ -221,7 +243,7 @@ margin-top: 32px;
 
 /* video section */
 .videoSec{
-  width: 548px;
+  /* width: 548px; */
   height: 649px;
   top: 44px;
   /* border:solid 1px orange; */
@@ -230,17 +252,17 @@ margin-top: 32px;
 }
 
 .videoSec2{
-  width: 486px;
+  /* width: 486px; */
 height: 603px;
-flex-shrink: 0;
+/* flex-shrink: 0; */
 border-radius: 29.732px;
 background: var(--penaid-grey-g-40, #E4E4E4);
 }
 
 .videoSec3{
-  width: 466px;
+  /* width: 466px; */
 height: 579px;
-flex-shrink: 0;
+/* flex-shrink: 0; */
 border-radius: 28.549px;
 background: var(--penaid-grey-g-30, #EFEFEE);
 }

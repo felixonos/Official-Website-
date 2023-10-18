@@ -25,7 +25,7 @@ function Eligibility() {
           <div className={styles.eligiblitySection}>
             <button className={styles.eligBtn}>ELIGIBILITY</button>
             <span className={styles.eligTxt}>
-              All you need to have to qualify for a loan. No{" "}
+              All you need to have to qualify for a loan. <br /> No{" "}
               <span className={styles.hiddeStyle}>hidden</span> fees.
               <Image src={eligStroke} alt="" className={styles.feeStroke} />
             </span>

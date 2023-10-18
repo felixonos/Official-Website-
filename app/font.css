@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'Satoshi medium';
+  src: url('./fonts/Satoshi-Medium.woff2') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi light';
+  src: url('./fonts/Satoshi-Light.woff2') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi bold';
+  src: url('./fonts/Satoshi-Bold.woff2') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}

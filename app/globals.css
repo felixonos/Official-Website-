@@ -97,7 +97,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   flex-shrink: 0;
 }
 
-section, header {
+section {
    margin: 0 2.5rem
 }
 

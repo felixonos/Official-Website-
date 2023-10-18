@@ -34,7 +34,7 @@ function PartnerSection() {
             <div className="headeTxt d-flex justify-content-center">
               <h1 className={styles.ourPartnerHeaderTxt}>
                 Now you can touch your{" "}
-                <span className={styles.dreamSmtext}>dreams.</span> We are
+                <span className={styles.dreamSmtext}>dreams.</span> We are<br/>
                 partners with leading institutions.
                 <Image className={styles.strokeIcon} src={stroke} alt="" />
               </h1>

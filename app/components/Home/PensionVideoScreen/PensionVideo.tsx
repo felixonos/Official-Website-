@@ -55,7 +55,7 @@ const PensionVideo = () => {
 
         <Col xs={12} md={4} className="text-center">
           <div className={style.videoSec2}>
-            <div className={style.videoSec3}>image here</div>
+            <div className={style.videoSec3}>Video here</div>
           </div>
         </Col>
       </Row>

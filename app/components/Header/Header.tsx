@@ -3,12 +3,13 @@
 import React, { useState } from 'react'
 import styles from './Header.module.css'
 import Image from 'next/image'
-import logo from '../../../public/assets/images/common/logo.svg'
+import logo from '/public/assets/images/logo.png'
 import cancel from '../../../public/assets/images/common/cancel.svg'
 import hamburger from '../../../public/assets/images/common/harmburger.svg'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import './Header.css'
+import gbStyle from '../common.module.css'
 import { Container } from 'react-bootstrap'
 const {loginBtn,  active, icon, mobile, list, nav, link, navbar} = styles
 
@@ -37,42 +38,42 @@ const Header = () => {
   ];
 
   return (
-    <>
- <Container className="p-0">
-      <header>
-            <nav className={nav}>
-              <Image src={logo} alt="Penaid logo" />
-              <div>
-                <ul className={navbarClass}>
-                  {links.map(({ path, label }) => (
-                    <li className={list} key={path}>
-                      <Link
-                        className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
-                        href={path}
-                      >
-                        {label}
-                      </Link>
-                    </li>
-                  ))}
-                  <li className={list}>
-                    <button className={loginBtn} onClick={redirect}>
-                      Login
-                    </button>
-                  </li>
-                </ul>
-              </div>
-              <div className={mobile} onClick={toggleMenu}>
-                {menuOpen ? (
-                  <Image className={icon} src={cancel} alt="Cancel" />
-                ) : (
-                  <Image className={icon} src={hamburger} alt="Menu" />
-                )}
-              </div>
-            </nav>
-      </header>
+
+  <header>
+    <Container>
+      <nav className={nav}>
+        <Link  href='/'>
+          <Image className={gbStyle.pointer} src={logo} width={120} alt="Penaid logo" />
+        </Link>
+        <div>
+          <ul className={navbarClass}>
+            {links.map(({ path, label }) => (
+              <li className={list} key={path}>
+                <Link
+                  className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
+                  href={path}
+                  >
+                  {label}
+                </Link>
+              </li>
+            ))}
+            <li className={list}>
+              <button className={loginBtn} onClick={redirect}>
+                Login
+              </button>
+            </li>
+          </ul>
+        </div>
+        <div className={mobile} onClick={toggleMenu}>
+          {menuOpen ? (
+            <Image className={icon} src={cancel} alt="Cancel" />
+            ) : (
+              <Image className={icon} src={hamburger} alt="Menu" />
+              )}
+        </div>
+      </nav>
     </Container>
-    </>
-  
+  </header>
   );
 };
 

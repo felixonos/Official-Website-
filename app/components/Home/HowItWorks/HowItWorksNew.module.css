@@ -1,37 +1,4 @@
-@font-face {
 
-  font-family: 'Satoshi medium';
-
-  src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
-
-@font-face {
-
-  font-family: 'Satoshi';
-
-  src: url('../../../fonts/Satoshi-Bold.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
-@font-face {
-
-  font-family: 'Satoshi light';
-
-  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
 
 * .root{
 	padding: 0;
@@ -87,7 +54,6 @@ gap: 8px;
 .pensioners_text {
 	text-align: center;
 	font-size: 14px;
-	font-family:  medium;
 	font-weight: 500;
 	letter-spacing: 3.36px;
   color: var(--penaid-orange-o-300, #FFA500);
@@ -97,7 +63,7 @@ gap: 8px;
 	margin: 0 auto;
 color: var(--penaid-grey-g-800, #3C3B39);
 text-align: center;
-font-family: Satoshi medium;
+
 font-size: 48px;
 font-style: normal;
 font-weight: 700;
@@ -133,7 +99,7 @@ line-height: 72px;
 	width: fit-content;
 
 	color: var(--penaid-grey-g-900, #32312F);
-	font-family: Satoshi light;
+	
 	font-size: 16px;
 	font-style: normal;
 	font-weight: 400;
@@ -151,7 +117,6 @@ line-height: 72px;
 	padding: 12px 20px;
 	align-items: flex-start;
 	gap: 8px;
-	font-family: 'Satoshi light';
 	border: none;
 	border-radius: 20px;
 	font-size: 14px;
@@ -186,7 +151,6 @@ line-height: 72px;
 }
 .stepTxtLg {
 	color: var(--penaid-grey-g-900, #32312F);
-	font-family: 'Satoshi medium';
 	font-size: 16px;
 	font-style: normal;
 	font-weight: 500;

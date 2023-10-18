@@ -9,13 +9,13 @@ import Subscription from '../components/Student/Subscribe/Subscription'
 const Students = () => {
   return (
    <main>
-      <FundDreams/>
-      <PartnerSection/>
+      {/* <FundDreams/>
+      <PartnerSection/> */}
       <LoanCalculator/>
-      <HowItWorkSection/>
+      {/* <HowItWorkSection/>
       <WhyChooseUs/>
       <Eligibility/>
-      <Subscription/>  
+      <Subscription/>   */}
     </main>
   )
 }

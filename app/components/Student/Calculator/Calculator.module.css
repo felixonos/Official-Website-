@@ -1,15 +1,4 @@
-@font-face {
-    font-family: 'Satoshi medium';
-    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
+/* 
 
 .mainSection{
     padding: 172px 40px 149px 40px;
@@ -224,4 +213,11 @@
     cursor: pointer;
     border-radius: 40px;
     background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
+} */
+
+.calculatorContainer{
+    background-color: white;
+    border-radius: 20px;
+    padding: 32px;
+
 }

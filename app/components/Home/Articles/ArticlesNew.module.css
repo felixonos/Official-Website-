@@ -1,37 +1,4 @@
-@font-face {
 
-  font-family: 'Satoshi medium';
-
-  src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
-
-@font-face {
-
-  font-family: 'Satoshi';
-
-  src: url('../../../fonts/Satoshi-Bold.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
-@font-face {
-
-  font-family: 'Satoshi light';
-
-  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
 
 * .root{
 	padding: 0;
@@ -70,7 +37,7 @@ align-items: flex-end;
 background-clip: text;
 -webkit-background-clip: text;
 -webkit-text-fill-color: transparent;
-font-family: Satoshi;
+
 font-size: 48px;
 font-style: normal;
 font-weight: 700;
@@ -99,7 +66,7 @@ gap: 8px;
 .pensioners_text {
 	text-align: center;
 	font-size: 14px;
-	font-family: Satoshi;
+	
 	font-weight: 500;
 	letter-spacing: 3.36px;
   color: var(--penaid-orange-o-300, #FFA500);
@@ -107,7 +74,7 @@ gap: 8px;
 }
 .pen_bigtext {
   color: var(--penaid-grey-g-900, #32312F);
-  font-family: Satoshi medium;
+  
   font-size: 48px;
   font-style: normal;
   font-weight: 700;
@@ -166,7 +133,7 @@ height: 162px;
 
   .txt{
     color: var(--penaid-grey-g-700, #494846);
-font-family: Satoshi medium;
+
 font-size: 20px;
 font-style: normal;
 font-weight: 700;
@@ -176,7 +143,7 @@ letter-spacing: -0.6px;
 
   .txt2{
     color: var(--penaid-grey-g-100, #90908F);
-font-family: Satoshi light;
+
 font-size: 14px;
 font-style: normal;
 /* margin-top: 8px; */
@@ -199,7 +166,7 @@ gap: 222px;
     width: 61px;
     height: 22px;
     color: var(--penaid-orange-o-400, #B37300);
-font-family: Satoshi;
+
 font-size: 12px;
 font-style: normal;
 font-weight: 700;
@@ -213,7 +180,7 @@ text-decoration-line: underline;
     height: 22px;
     color: var(--penaid-grey-g-800, #3C3B39);
 text-align: right;
-font-family: Satoshi light;
+
 font-size: 12px;
 font-style: normal;
 font-weight: 400;

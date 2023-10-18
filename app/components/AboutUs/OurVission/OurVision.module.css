@@ -1,15 +1,4 @@
-@font-face {
-    font-family: 'Satoshi medium';
-    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-}
+
 .ourVisionSection{
     display: flex;
     width: 100%;
@@ -70,7 +59,7 @@
 .txtSmPart{
     color: var(--penaid-green-g-50, #EEF9F1);
     text-align: center;
-    font-family: Satoshi;
+    
     font-size: 24px;
     font-style: normal;
     font-weight: 500;

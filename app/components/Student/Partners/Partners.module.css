@@ -1,9 +1,4 @@
-@font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
+
 .ourPartnersSections{
     display: flex;
     flex-direction: column;

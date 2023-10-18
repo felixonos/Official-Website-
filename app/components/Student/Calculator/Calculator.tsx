@@ -3,8 +3,9 @@ import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
 import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
 import Image from "next/image";
-import { Button, Card, Col, Form, Row } from "react-bootstrap";
-
+import { Button, Form } from "react-bootstrap";
+import { Container, Col, Row, } from "react-bootstrap";
+import gbStyle from "../../common.module.css"
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
   const svgRef = useRef<any>(null);
@@ -47,6 +48,20 @@ function LoanCalculator() {
             </div>
           </Col>
           <Col xs={12}  md={6}>
+      {/* <div id="LonCalculator" className={styles.loanCalculatorSection}>
+        <div className={styles.loanCalculator}>
+          <div className={styles.details}>
+            <button className={styles.btnDetails}>Calculator</button>
+            <span className={styles.calDetailsLgTxt}>
+              We do the heavy maths for you
+            </span>
+            <span className={styles.calDetailsSmTxt}>
+              Quickly calculate how much you are able to access with our
+              calculator. This doesn’t determine how much we give you
+              eventually.
+            </span>
+          </div>
+          <div className={styles.mainCalculator}>
             <div className={styles.calculatorCard}>
               <Row>
                   <div className={styles.calHeader}>
@@ -137,6 +152,11 @@ function LoanCalculator() {
             </div>
           </Col>
         </Row>
+          </div>
+        </div>
+      </div> */}
+      </Col>
+      </Row>
     </>
   );
 }

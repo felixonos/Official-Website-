@@ -1,6 +1,6 @@
 import React from 'react'
 import style from './PentionerEligibilityNew.module.css'
-// import {Container,Row, Col} from 'react-bootstrap';
+import {Image} from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
@@ -17,12 +17,12 @@ const PentionerEligibility = () => {
       <p className={style.pensioners_text}>ELIGIBILITY</p>
     </Col>
     <Col xs={12} className={style.pen_bigtext}>
+      
+      <h1>
       All you need to have to qualify for a loan. <br /> No{' '}
-      <span className={style.pen_b}> hidden</span> fees.
-      <span className={style.pen_bigtext2}>
-        {' '}
-        <img src="/assets/images/common/colorSignature.svg" alt="" />
-      </span>
+      <em className='typeTwo'> hidden</em> fees.
+      </h1>
+        
     </Col>
     <Col xs={12} md={2} className={style.threeIcons}>
       <div>
@@ -110,10 +110,7 @@ const PentionerEligibility = () => {
     </Col>
 
     <Col xs={12} md={6} className={style.pensionList2}>
-      <img
-        src="/assets/images/common/PensionEligibilityImage.svg"
-        alt="PenImage"
-      />
+      <Image src="/assets/images/common/PensionEligibilityImage.svg" ></Image>
     </Col>
   </Row>
 </div>

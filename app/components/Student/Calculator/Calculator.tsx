@@ -2,16 +2,17 @@
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
 import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
-import Image from "next/image";
-
+// import Image from "next/image";
+import { Container, Col, Row, Image, Card } from "react-bootstrap";
+import gbStyle from "../../common.module.css"
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
   const svgRef = useRef<any>(null);
   const [inputAmount, setInputAmount] = useState(0);
 
-  
+
   useEffect(() => {
-    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');    
+    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
@@ -32,7 +33,7 @@ function LoanCalculator() {
   };
   return (
     <>
-      <div id="LonCalculator" className={styles.loanCalculatorSection}>
+      {/* <div id="LonCalculator" className={styles.loanCalculatorSection}>
         <div className={styles.loanCalculator}>
           <div className={styles.details}>
             <button className={styles.btnDetails}>Calculator</button>
@@ -124,7 +125,46 @@ function LoanCalculator() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
+      <Card className={gbStyle.greyContainer}>
+
+        <Container>
+          <Row>
+            <Col xs={12} md={4}>
+              <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>calculator</p>
+
+              <h2>
+                We do the heavy
+                maths for you
+              </h2>
+
+              <p>
+                Quickly calculate how much you are able to access with our calculator. This doesn’t determine how much we give you eventually.
+              </p>
+            </Col>
+
+            <Col xs={12} md={8}>
+              <Row>
+                <Col xs={8}>
+                  <div className={`${styles.calculatorContainer}`}>
+                    <h6 className="text-center">Loan Calculator</h6>
+                    <p className="text-center">The calculated amount is an approximate. The exact terms of the loan are determined individually.</p>
+                  </div>
+                </Col>
+              </Row>
+              <Row>
+                <Col md={6}>
+                  <p>Choose an option</p>
+                </Col>
+                <Col md={6}>
+                  <Image src={'../../../../public/assets/images/students/eligibility-sectin-stroke.svg'}></Image>
+                </Col>
+              </Row>
+
+            </Col>
+          </Row>
+        </Container>
+      </Card>
     </>
   );
 }

@@ -1,16 +1,5 @@
 
-@font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: 'Satoshi medium';
-    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
+
   .learnMore{
     display: flex;
     position: relative;
@@ -29,7 +18,7 @@
     padding: 12px 20px;
     align-items: flex-start;
     gap: 8px;
-    font-family: 'Satoshi light';
+    
     border: none;
     border-radius: 20px;
     font-size: 14px;
@@ -45,7 +34,7 @@
     text-align: center;
     font-size: 48px;
     font-style: normal;
-    font-family: 'Satoshi medium';
+    
     font-weight: 700;
     line-height: 72px;
 }
@@ -64,7 +53,7 @@
 }
 .stepTxtLg {
     color: var(--penaid-grey-g-900, #32312F);
-    font-family: 'Satoshi medium';
+    
     font-size: 16px;
     font-style: normal;
     font-weight: 500;
@@ -72,7 +61,7 @@
 }
 .stepTxtSm {
     color: var(--penaid-grey-g-200, #848382);
-    font-family: 'Satoshi light';
+    
     font-size: 14px;
     width: 255px;
     font-style: normal;
@@ -85,7 +74,6 @@
 }
 .stepsOne {
     color: var(--penaid-grey-g-60, #BFBFBF);
-    font-family: 'Satoshi';
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -124,7 +112,7 @@
     align-items: flex-start;
     gap: 8px;
     color: #FFF;
-    font-family: 'Satoshi medium';
+    
     border: none;
     position: relative;
     top: 64px;

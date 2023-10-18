@@ -1,269 +1,32 @@
-@font-face {
 
-  font-family: 'Satoshi medium';
-
-  src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
+.newChip{
+    padding: 4px 20px;
+    align-items: flex-start;
+    gap: 8px;
+    border-radius: 20px;
 }
 
-@font-face {
-
-  font-family: 'Satoshi';
-
-  src: url('../../../fonts/Satoshi-Bold.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
-}
-@font-face {
-
-  font-family: 'Satoshi light';
-
-  src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-
-  font-weight: normal;
-
-  font-style: normal;
-
+.sectionOne{
+    display: flex;
+    padding: 44px 24px 44.665px 48px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 42px;
+    border-radius: 32px;
+    background: var(--penaid-grey-g-20, #F7F7F7);
 }
 
-
-
-.sectionVideo{
-  /* display: flex;
-  flex-direction: row; */
-  /* position: relative; */
-  /* height: 737.665px;*/
-  /* width: 100%; */
-  padding:48px;
-  /* align-items: center; */
-  border-radius: 32px;
-  background: var(--penaid-grey-g-20, #F7F7F7);
-  /* gap: 42px; */
-  margin-top: 44px;
-  /* border: 1px red solid; */
-  align-items: center;
-  justify-content: space-between;
-
-
+.homeChip{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    border-radius: 32px;
+    padding: 6px 20px 6px 6px;
+    background: var(--penaid-grey-g-30, #EFEFEE);
 }
 
-/* .text-center {
-  text-align: center;
+.floatingImage{
+    display:block;
+    position: absolute;
+ right: 0;
 }
-
-.text-md-left {
-  text-align: left;
-} */
-
-.mb-3 {
-  margin-bottom: 1rem; /* You can adjust the value as needed */
-}
-
-/* .mb-md-0 {
-  margin-bottom: 0;
-} */
-
-.textSection {
-  /* width: 698px; */
-  /* height: 442px;
-  top: 146.99px; */
-  border: 1px solid blue;
-  /* left: 48px; */
-  /* gap: 32px; */
-  /* margin-right:42px; */
-}
-
-.new{
-  padding: 4px 20px;
-align-items: flex-start;
-gap: 8px;
-color: white;
-border-radius: 20px;
-background: linear-gradient(100deg, #FFA500 -22.74%, #53C273 113.67%);
-}
-
-.note{
-  color: var(--penaid-grey-g-900, #32312F);
-font-family: Satoshi light;
-font-size: 14px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-
-/* display: flex;
-
-flex-direction: column;
-align-items: flex-start;
-gap: 8px; */
-
-}
-
-.affordText{
-  border-radius: 32px;
-  background: var(--penaid-grey-g-30, #EFEFEE);
-  padding: 6px 20px 6px 6px;
-}
-
-.afford{
-  display: flex;
-  position: relative;
-  flex-direction: row;
-  justify-content: space-between;
-}
-.affordImage{
-  /* width: 110.108px; */
-height: 30px;
-transform: rotate(5.838deg);
-flex-shrink: 0;
-}
-
-.pensionText{
-
-
-
-
-  /* width: 698px; */
-  color: var(--penaid-grey-g-800, #3C3B39);
-font-family: "Satoshi medium";
-font-size: 56px;
-font-style: normal;
-font-weight: 900;
-line-height: 72px;
-/* 128.571% */
-
-
-
-
-}
-.pensionStyle{
-  background: linear-gradient(158deg, #FFA500 17.32%, rgba(83, 194, 115, 0.91) 57.39%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-family: Satoshi medium;
-  font-size: 56px;
-  font-style: normal;
-  font-weight: 900;
-  line-height: 72px;
-}
-.exist{
-  /* width: 542px; */
-}
-.subexist{
-  background: linear-gradient(91deg, #CF8908 47.51%, #53C273 72.61%);
-background-clip: text;
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
-font-family: "Satoshi";
-font-size: 20px;
-font-style: normal;
-font-weight: 500;
-line-height: 32px;
-}
-.loanbtn{
-display: flex;
-align-items: center;
-gap: 16px;
-}
-.btnlayout{
-  display: flex;
-padding: 16px 48px;
-align-items: flex-start;
-gap: 8px;
-
-border-radius: 40px;
-background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
-}
-
-.playbtn{
-  display: flex;
-align-items: center;
-gap: 8px;
-}
-
-.loantxt{
-  /* color: var(--penaid-grey-g-0, #FFF); */
-text-align: center;
-font-family: Satoshi light;
-font-size: 16px;
-font-style: normal;
-font-weight: 700;
-line-height: normal;
-color: white;
-}
-
-.playtext{
-  color: var(--penaid-grey-g-900, #32312F);
-font-family: Satoshi light;
-font-size: 16px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-}
-.gapall{
-  display: flex;
-flex-direction: column;
-align-items: flex-start;
-margin-top: 32px;
-}
-/* ========================================================================================= */
-
-
-/* =========================================================================================== */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* video section */
-.videoSec{
-  /* width: 548px; */
-  height: 649px;
-  top: 44px;
-  /* border:solid 1px orange; */
-  left: 788px;
-  justify-content: flex-end;
-}
-
-.videoSec2{
-  /* width: 486px; */
-height: 603px;
-/* flex-shrink: 0; */
-border-radius: 29.732px;
-background: var(--penaid-grey-g-40, #E4E4E4);
-}
-
-.videoSec3{
-  /* width: 466px; */
-height: 579px;
-/* flex-shrink: 0; */
-border-radius: 28.549px;
-background: var(--penaid-grey-g-30, #EFEFEE);
-}
-

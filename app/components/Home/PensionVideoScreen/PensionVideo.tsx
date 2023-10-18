@@ -1,6 +1,7 @@
-import React from 'react'
-import {Col, Container, Row } from 'react-bootstrap';
-import style  from './PensionVideoNew.module.css'
+import React from 'react';
+import {Col, Container, Row,Image , Button} from 'react-bootstrap';
+import style  from './PensionVideoNew.module.css';
+import gbStyle  from '../../common.module.css';
 
 
 
@@ -11,51 +12,52 @@ const PensionVideo = () => {
     // <h1 className={style.set}>I love you</h1>
     <>
 
-      <Container >
-      <Row className={style.sectionVideo}>
+      <Container>
+      <Row  className={style.sectionOne}>
         <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
-          <div className={style.afford}>
-            <div className={style.affordText}>
-              <p className={style.note}>
-                <span className={style.new}>New!</span> Get affordable loans
+          <div>
+
+            <Image className={style.floatingImage} src="/assets/images/common/Frame.svg"></Image>
+          </div>
+
+
+              <p  className={style.homeChip}>
+                <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> Get affordable loans
                 like never before! 🥳
               </p>
-            </div>
-            <div className={style.affordImage}>
-              <img src="/assets/images/common/Frame.svg" alt="" />
-            </div>
-          </div>
 
-          <div className={style.pensionText}>
-            Turn your <span className={style.pensionStyle}>pension </span> into
+
+          <h1 >
+            Turn your <em >pension </em> into
             possibilities with customized loan solutions
-          </div>
+          </h1>
 
-          <div className={style.exist}>
+          <p >
             ​We exist to help pensioners and students turn their retirement and
             educational dreams into reality.{" "}
-            <span className={style.subexist}>It’s that easy!</span>
-          </div>
+            <span >It’s that easy!</span>
+          </p>
 
-          <div className={style.gapall}>
-            <div className={style.loanbtn}>
-              <div className={style.btnlayout}>
-                <p className={style.loantxt}>
-                  Get a Loan in less than 5 minutes
-                </p>
-              </div>
+          
+            
+          <div className='d-flex justify-content-start gap-3 mt-4'>
+          <Button className={`${gbStyle.primaryButtonGradient} penButton`}>
+          Get a Loan in less than 5 minutes
+          </Button>
+               
 
-              <div className={style.playbtn}>
-                <img src="/assets/images/common/Gridicons_play.svg" alt="" />
-                <span className={style.playtext}>Play Testimonial Video</span>
+              <div  className="align-self-center">
+                <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
+                <span > Play Testimonial Video</span>
               </div>
-            </div>
           </div>
+          
+          
         </Col>
 
         <Col xs={12} md={4} className="text-center">
-          <div className={style.videoSec2}>
-            <div className={style.videoSec3}>Video here</div>
+          <div >
+            <div >Video here</div>
           </div>
         </Col>
       </Row>

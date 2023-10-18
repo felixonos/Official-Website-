@@ -1,15 +1,4 @@
-@font-face {
-    font-family: 'Satoshi medium';
-    src: url('../../../fonts/Satoshi-Medium.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: 'Satoshi light';
-    src: url('../../../fonts/Satoshi-Light.woff2') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-  }
+
 
 .loanCalculatorSection{
     width: 1440px;
@@ -78,7 +67,7 @@
     background: var(--penaid-grey-g-30, #EFEFEE);
     color: var(--penaid-grey-g-600, #575654);
     text-align: center;
-    font-family: 'Satoshi light';
+    
     font-size: 12px;
     font-style: normal;
     font-weight: 500;
@@ -92,7 +81,6 @@
     font-style: normal;
     font-weight: 700;
     line-height: 64px;
-    font-family: 'Satoshi medium';
     letter-spacing: -1.92px;
 }
 .details {
@@ -109,7 +97,7 @@
     font-style: normal;
     font-weight: 400;
     width: 492px;
-    font-family: 'Satoshi light';
+    
     line-height: 32px;
 }
 .calculatorCard {
@@ -125,7 +113,6 @@
     font-size: 20px;
     font-style: normal;
     font-weight: 500;
-    font-family: 'Satoshi medium';
     text-align: center;
     margin-bottom: 8px;
     line-height: normal;
@@ -140,7 +127,7 @@
     text-align: center;
     font-size: 15px;
     font-style: normal;
-    font-family: 'Satoshi light';
+    
     width: 375px;
     font-weight: 400;
     line-height: 24px;
@@ -153,7 +140,6 @@
     color: var(--penaid-grey-g-700, #494846);
     font-size: 16px;
     font-style: normal;
-    font-family: 'Satoshi medium';
     font-weight: 500;
     line-height: 24px;
     position: relative;
@@ -170,7 +156,7 @@
 }
 .labelOption{
     color: var(--penaid-grey-g-700, #494846);
-    font-family: 'Satoshi light';
+    
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -219,7 +205,6 @@
     color: var(--penaid-grey-g-700, #494846);
     font-size: 16px;
     font-style: normal;
-    font-family: 'Satoshi medium';
     font-weight: 500;
     width: max-content;
     line-height: 24px;
@@ -245,7 +230,7 @@
     color: var(--penaid-grey-g-700, #494846);
     font-size: 12px;
     font-style: normal;
-    font-family: 'Satoshi light';
+    
     font-weight: 500;
     line-height: normal;
 }

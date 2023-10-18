@@ -46,55 +46,6 @@ link.active {
 }
 
 
-/* 
-
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: black;
-  position: relative;
-}
-
-.menu {
-   position: fixed;
-    top: 0;
-    right: -300px;
-    width: 300px;
-    height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2rem;
-  transition: right 0.3s ease;
-  z-index: 1000;
-  border-left: 1px solid #f0e5e5
-  
-}
-
-.menu.active {
-  right: 0;
-}
-
-@media screen and (min-width: 768px) {
-  .menu {
-    position: static;
-    background: #fff;
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    gap: 3rem;
-    width: 100%;
-    border: none
-  }
-
-  .hamburger {
-    display: none;
-  }
-} */
-
-
 /* Extra large */
 @media (max-width: 1200px) {
 }

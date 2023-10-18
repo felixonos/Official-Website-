@@ -17,7 +17,7 @@ export default function Home() {
     <main>
       <PensionVideo/>
     {/* <Calculator/> */}
-     {/* <Pensioners/>  */}
+     <Pensioners/> 
       <PentionerEligibility/>
       {/* <Students/> */}
       <StudentEligibility/>

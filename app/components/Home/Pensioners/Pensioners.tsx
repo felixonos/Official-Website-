@@ -16,11 +16,11 @@ const Pensioners = () => {
         <p className={style.pensioners_text}>PENSIONERS</p>
       </div>
 
-      <div className={style.pen_bigtext}>
-        Experience retirement on your terms. Get <span className={style.y}>pension</span> loans
+      <h1>
+        Experience retirement on your terms. Get <em>pension</em> loans
         that empower you.
         <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
-      </div>
+      </h1>
     </Col>
     </Row>
 

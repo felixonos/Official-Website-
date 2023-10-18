@@ -3,12 +3,14 @@
 import React, { useState } from 'react'
 import styles from './Header.module.css'
 import Image from 'next/image'
-import logo from '../../../public/assets/images/common/logo.svg'
+import logo from '/public/assets/images/logo.png'
 import cancel from '../../../public/assets/images/common/cancel.svg'
 import hamburger from '../../../public/assets/images/common/harmburger.svg'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import './Header.css'
+import gbStyle from '../common.module.css'
+import { Container } from 'react-bootstrap'
 const {loginBtn,  active, icon, mobile, list, nav, link, navbar} = styles
 
 
@@ -36,9 +38,13 @@ const Header = () => {
   ];
 
   return (
-    <header>
+
+  <header>
+    <Container>
       <nav className={nav}>
-        <Image src={logo} alt="Penaid logo" />
+        <Link  href='/'>
+          <Image className={gbStyle.pointer} src={logo} width={120} alt="Penaid logo" />
+        </Link>
         <div>
           <ul className={navbarClass}>
             {links.map(({ path, label }) => (
@@ -46,7 +52,7 @@ const Header = () => {
                 <Link
                   className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
                   href={path}
-                >
+                  >
                   {label}
                 </Link>
               </li>
@@ -61,12 +67,13 @@ const Header = () => {
         <div className={mobile} onClick={toggleMenu}>
           {menuOpen ? (
             <Image className={icon} src={cancel} alt="Cancel" />
-          ) : (
-            <Image className={icon} src={hamburger} alt="Menu" />
-          )}
+            ) : (
+              <Image className={icon} src={hamburger} alt="Menu" />
+              )}
         </div>
       </nav>
-    </header>
+    </Container>
+  </header>
   );
 };
 

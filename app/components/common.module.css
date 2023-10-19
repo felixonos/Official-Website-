@@ -41,10 +41,12 @@
   font-weight: 500;
   line-height: normal;
   letter-spacing: 2.88px;
+  display: inline;
 }
 
 .titleChip.green {
   color: var(--penaid-green-g-300, #54C174);
+background: var(--penaid-green-g-50, #EEF9F1);
 }
 
 .titleChip.grey {
@@ -54,4 +56,19 @@
 
 .greyContainer{
   background: rgba(247, 247, 247, 1);
+}
+
+.listContainer{
+  display: flex;
+  padding: 76px 162px 76px 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 56px;
+  align-self: stretch;
+  border-radius: 32px;
+}
+.listContent{
+  background: var(--penaid-grey-g-20, #F7F7F7);
+
 }

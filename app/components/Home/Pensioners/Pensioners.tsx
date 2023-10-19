@@ -1,123 +1,155 @@
+'use client'
 import React from 'react'
-import { Col, Container, Row } from 'react-bootstrap'
+import { ListGroup } from 'react-bootstrap'
+import { Col, Container, Image, Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
+import gbStyle from "../../common.module.css"
+
+const listGroupItemStyle = {
+  borderBottom: 'none',
+  background: 'none ',
+  justifycontent: 'flex-start',
+	alignitems: 'center',
+	gap: '8px',
+	display: 'flex',
+  padding:'0px'
+};
+
+const listGroupStyle ={
+  gap:'24px'
+};
+
 
 
 const Pensioners = () => {
   return (
-
     <Container>
-    {/* <div className={style.pensionlayout}> */}
-    <Row className={style.pensioners}>
-    <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
-    <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} />
-    <Col xs={12} className={style.pen_topdiv}>
-      <div className={style.pensioners_text_container}>
-        <p className={style.pensioners_text}>PENSIONERS</p>
-      </div>
+      {/* <div className={style.pensionlayout}> */}
+      <Row className={style.pen_topdiv}>
+        {/* <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
+    <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} /> */}
+        <Col xs={12} md={2}>
+          <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENSIONERS</p>
+        </Col>
 
-      <h1>
-        Experience retirement on your terms. Get <em>pension</em> loans
-        that empower you.
-        <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
-      </h1>
-    </Col>
-    </Row>
+        <Col xs={12} md={10} className="justify-content-center">
+          <h1>
+            Experience retirement on your terms. Get <em>pension</em> loans that
+            empower you.
+          </h1>
+        </Col>
+      </Row>
 
+      {/* container to text and image */}
+      <Row className={style.container}>
+        <Col
+          xs={12}
+          md={6}
+          className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
+        >
+          <h3>Access affordable pension loans with ease 👌🏽</h3>
 
-    {/* container to text and image */}
-    <Row className={style.container}>
-    <Col xs={12} md={6} className={style.pensionList}>
+          <ListGroup variant="flush" style={listGroupStyle}>
+            <ListGroup.Item style={listGroupItemStyle}>
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
+              <h6>No collateral required whatsoever</h6>
+            </ListGroup.Item>
+            <ListGroup.Item style={listGroupItemStyle}>
+              {" "}
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
+              <h6>
+                Amazing support staff ready to answer all of your questions
+              </h6>
+            </ListGroup.Item>
+            <ListGroup.Item style={listGroupItemStyle}>
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
 
-      <div className={style.pen_bottom_right}>
-        <div className={style.pen_bottom_right_content}>
-          <div className={style.pen_bottom_right_content_heading_container}>
-            <div className={style.pen_bottom_right_content_heading}>
-              Access affordable pension loans with ease 👌🏽
-            </div>
-            <ul className={style.ul}>
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>No collateral required whatsoever</p>
-              </li>
+              <h6>Smooth and without unnecessary stress</h6>
+            </ListGroup.Item>
+            <ListGroup.Item style={listGroupItemStyle}>
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
+              <h6>Sign-up to credit alert takes only 7 working days</h6>
+            </ListGroup.Item>
+            <ListGroup.Item style={listGroupItemStyle}>
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
+              <h6>Check your repayment balance with USSD</h6>
+            </ListGroup.Item>
+            <ListGroup.Item style={listGroupItemStyle}>
+              <img
+                className={style.img}
+                src="/assets/images/common/tick-circle-solid.svg"
+                alt=""
+              />
+              <h6>Build up your credit-worthiness.</h6>
+            </ListGroup.Item>
+          </ListGroup>
+        </Col>
 
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>
-                  Amazing support staff ready to answer all of your questions
-                </p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Smooth and without unnecessary stress</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Sign-up to credit alert takes only 7 working days</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Check your repayment balance with USSD</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
-                  src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Build up your credit-worthiness.</p>
-              </li>
-            </ul>
-
-            <div className={style.pen_bottom_right_bottom_container}>
-                <button>Get a Loan in less than 5 minutes</button>
-                <a href="#"
-                  >Learn More
-                  <img src="./assets/images/ion_arrow-forward.svg" alt=""
-                /></a>
-              </div>
+        <Col xs={12} md={6} className={style.pensionList2}>
+          <div>
+            <Image
+              src="/assets/images/common/pensionAward.svg"
+              alt="pensionAward"
+              // className={style.pensionAward}
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+              }}
+            />
           </div>
-        </div>
-      </div>
-    </Col>
 
-    <Col xs={12} md={6} className={style.pensionList2}>
-    {/* <div className={style.pensionBigImage}>
-    <p>big image</p>
-    <img src="/assets/images/common/pensionAward.svg" alt="pensionAward" className={style.pensionAward}/>
-    </div>
+          <Row className="d-flex justify-between">
+            <Col xs={12} md={6}>
+              <Image
+                src="/assets/images/common/loanDisbursed.svg"
+                alt="loan-disbursed"
+                sizes="100vw"
+                style={{
+                  width: "100%",
+                  height: "auto",
+                }}
+              />
+            </Col>
 
-    <div className={style.container}>
-      <div className={style.img1}>
-        <p> image 1</p>
-        <img src="/assets/images/common/loanDisbursed.svg" alt="loan-disbursed" />
-      </div>
+            <Col xs={12} md={6}>
+              <Image
+                src="/assets/images/common/HappyBeneficiary.svg"
+                alt="beneficiary"
+                sizes="100vw"
+                style={{
+                  width: "100%",
+                  height: "auto",
+                }}
+              />
+            </Col>
+          </Row>
+        </Col>
+      </Row>
 
-      <div className={style.img2}>
-        <p>image 2</p>
-        <img src="/assets/images/common/HappyBeneficiary.svg" alt="beneficiary" />
-      </div>
-    </div> */}
-
-    </Col>
-    </Row>
-
-
-  {/* </div> */}
+      {/* </div> */}
     </Container>
-  )
+  );
 }
 
 export default Pensioners

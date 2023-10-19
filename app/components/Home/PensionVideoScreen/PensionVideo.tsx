@@ -15,16 +15,16 @@ const PensionVideo = () => {
       <Container>
       <Row  className={style.sectionOne}>
         <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
-          <div>
+          <div className='d-flex justify-content-between'>
 
+          <p  className={style.homeChip}>
+                <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> Get affordable loans
+                like never before! 🥳
+              </p>
             <Image className={style.floatingImage} src="/assets/images/common/Frame.svg"></Image>
           </div>
 
 
-              <p  className={style.homeChip}>
-                <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> Get affordable loans
-                like never before! 🥳
-              </p>
 
 
           <h1 >
@@ -38,27 +38,30 @@ const PensionVideo = () => {
             <span >It’s that easy!</span>
           </p>
 
-          
-            
+
+
           <div className='d-flex justify-content-start gap-3 mt-4'>
           <Button className={`${gbStyle.primaryButtonGradient} penButton`}>
           Get a Loan in less than 5 minutes
           </Button>
-               
+
 
               <div  className="align-self-center">
                 <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
                 <span > Play Testimonial Video</span>
               </div>
           </div>
-          
-          
+
+
         </Col>
 
         <Col xs={12} md={4} className="text-center">
-          <div >
+         {/* <div className={style.videoLayer2}>
+          <div className={style.videoLayer}>
             <div >Video here</div>
           </div>
+
+         </div> */}
         </Col>
       </Row>
 

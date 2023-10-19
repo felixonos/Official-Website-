@@ -110,6 +110,11 @@ const StudentEligibility = () => {
             <img
               src="/assets/images/common/PensionEligibilityImage.svg"
               alt="PenImage"
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+              }}
             />
           </Col>
         </Row>

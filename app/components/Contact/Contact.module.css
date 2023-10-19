@@ -93,7 +93,6 @@
 .contactFormTextArea {
   /* width: 584px; */
   height: 184px;
-  margin-bottom: 40px;
 
   /* width: Fill (584px);
   height: Fixed (157px); */
@@ -109,6 +108,18 @@
   top: 40px;
   left: 40px;
   border-radius: 16px;
+}
+
+.contactFormError{
+  color: red;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: Satoshi Medium;
+  line-height: 16px;
+  letter-spacing: 0em;
+  text-align: left;
+  /* margin-top: 5px;
+  margin-bottom: 5px; */
 }
 
 /* media  queries */
@@ -155,6 +166,7 @@
     height: 75px;
     gap: 8px;
   }
+  
 
   .slider {
     background: #fbfbfb;
@@ -165,6 +177,6 @@
     left: 40px;
     padding: 40px, 43px, 65px, 40px;
     border-radius: 16px;
-    margin-bottom: 100px;
+    margin-bottom: 110px;
   }
 }

@@ -62,10 +62,8 @@ export const FundDreams = () => {
                   src={fundDreamImg}
                   alt="image here"
                   className={styles.fdSImg}
-                  sizes="100vw"
                    style={{
                      width: '100%',
-                     height: 'auto',
                    }}
                 />
               </div>

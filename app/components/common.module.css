@@ -44,6 +44,21 @@
   display: inline;
 
 }
+.fontFourTeen{
+  color: #494846;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.fontSixTeen{
+  color:  #494846;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
 .titleChipSmall{
   display: flex;
   padding: 12px 20px;

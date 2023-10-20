@@ -5,9 +5,6 @@ const callApi = async (
   url: string,
   method = "get",
   data: any = null,
-  headers = {
-    tenantid: "penaid",
-  }
 ) => {
   const baseURL = config.devPLA;
   try {
@@ -15,7 +12,9 @@ const callApi = async (
       url: `${baseURL}${url}`,
       method,
       data,
-      headers,
+      headers: {
+        "Content-Type": "application/json",
+      },
     });
 
     return response.data;

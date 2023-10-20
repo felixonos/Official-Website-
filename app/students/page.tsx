@@ -11,9 +11,9 @@ const Students = () => {
    <main>
       <FundDreams/>
       <PartnerSection/>
-      {/* <LoanCalculator/> */}
+      <LoanCalculator/>
       {/* <HowItWorkSection/> */}
-      {/* <WhyChooseUs/> */}
+      <WhyChooseUs/>
       {/* <Eligibility/> */}
       {/* <Subscription/>   */}
     </main>

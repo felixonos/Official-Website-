@@ -44,7 +44,7 @@ function PartnerSection() {
             </div>
           </Col>
         </Row>
-        <Card className="mt-5">
+        <Card className="mt-5 rounded-3">
         <Row className="text-center justify-content-center">
           <Col xs={12} md={9} className="text-md-left mt-5 mb-md-0">
             <form action="">
@@ -60,17 +60,14 @@ function PartnerSection() {
           </Col>
         </Row>
         <Universities item={universities} />
-           <Row>
-            <Col xs={12} md={6}>
-              <button className={styles.seeMoreUniBtn}>
+           <Row className="text-center mt-5 mb-5 justify-content-center">
+            <Col xs={12} md={5} className="d-flex text-center  justify-content-center">
+              <button className={`${gbStyle.primaryButtonGradient} mt-5 mb-5 penButton justify-content-center w-100`}>
                   See all institutions
               </button>
             </Col>
            </Row>
         </Card>
-       
-
-          
       </Container>
     </>
   );

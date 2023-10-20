@@ -1,126 +1,24 @@
-/* 
-.ourPartnersSections{
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    top: 5rem;
-    gap: 2rem;
-    justify-content: center;
-    align-items: center;  
-  }
-
-.uniName {
-    position: relative;
-    font-family: 'Satoshi light';
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 900;
-    text-align: center;
-}
-.ourPartnerHeaderTxt {
-    font-size: 50px;
-    line-height: 4rem;
-    margin-bottom: 60px;
-    text-align: center;
-}
-
-.ourPartnerBtn{
-    transition: inherit;
-    letter-spacing: 0.25em;
-    font-size: 12px;
-    font-size: 14px;
-    padding: 15px;
-    margin-bottom: 12px;
-    color: #FFA500;
-    font-family: 'Satoshi light';
-    border-radius: 1rem;
-    border-style: none;
-    background-color: #FFF6E6;  
-}
-.formGroup {
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-}
-.formControls {
-    padding: 20px;
-    width: 50rem;
-    border: 1px solid;
-    border-radius: 2rem;
-}
-.imgRow1{
-    display: flex;
-    flex-direction: row;
-    width: 50rem;
-    gap: 10rem;
-}
-.imgItems {
-    display: flex;
-    margin-top: 1rem;
-    gap: 1rem;
-    flex-direction: column;
-}
-.img1Col{
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;  
-}
-.dreamSmtext{
- background: linear-gradient(91deg, #FFA500 60.42%, rgba(83, 194, 115, 0.94) 83.76%);
-background-clip: text;
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
-font-size: 48px;
-font-style: normal;
-font-weight: 700;
-line-height: 72px;
-}
-.strokeIcon{
-  position: relative;  
-  margin: 0 35rem;
-  top: -4rem;
-}
-.universityList{
-  position: relative;
-  top: 88px;  
-}
-.uniApplyBtn{
-    font-size: 16px;
-    font-style: normal;
-    font-family: 'Satoshi light';
-    font-weight: 500;
-    border: none;
-    background: none;
-    color: #54C174;
-    cursor: pointer;
-    border-style: hidden;
-    line-height: normal; 
-}
-.seeMore{
-  display: flex;
-  justify-content: center;
-  align-items: center;  
-}
-.seeMoreUniBtn{
-    display: flex;
-    width: 431px;
-    padding: 16px 24px;
-    justify-content: center;
-    align-items: center;
-    border-radius: 40px;
-    background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
-    gap: 8px;
-    border: none;
-    cursor: pointer;
-    font-family: 'Satoshi light';
-    position: relative;
-    margin-bottom: 82px;
-    top: 52px;
+.ourPartnerHeader{
+  border-radius: 20px;
+  background:  #FFF6E6;
+  color:  #FFA500;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 3.36px;
 }
 .formInput{
-  position: relative;
-  display: flex; 
-  justify-content: center;
-  margin-bottom: 88px;
-} */
+  display: flex;
+  width: 1001px;
+  padding: 16px 24px;
+  align-items: center;
+  gap: 8px;
+  border-radius: 40px;
+  border: 1px solid  #CCCCCB; 
+}
+.uniApplyLink{
+  color: #54C174;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal; 
+}

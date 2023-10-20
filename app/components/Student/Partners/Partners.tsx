@@ -5,7 +5,8 @@ import Image from "next/image";
 import stroke from "../../../../public/assets/images/students/studentAffordabelStroke.svg";
 import UniversityList from "./UniversityList";
 import Universities from "./Universities";
-import { Col, Container, Row } from "react-bootstrap";
+import { Card, Col, Container, Row } from "react-bootstrap";
+import gbStyle from "../../common.module.css";
 
 function PartnerSection() {
   const [universities, setUniversities] = useState(UniversityList);
@@ -28,41 +29,48 @@ function PartnerSection() {
   return (
     <>
       <Container>
-        <Row className="justify-content-md-center text-center mt-10">
+        <Row className="justify-content-md-center text-center mt-5">
           <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
-            <button className={styles.ourPartnerBtn}>OUR PARTNERS</button>
-            <div className="headeTxt d-flex justify-content-center">
-              <h1 className={styles.ourPartnerHeaderTxt}>
-                Now you can touch your{" "}
-                <span className={styles.dreamSmtext}>dreams.</span> We are<br/>
+            <Row className="text-center justify-content-center">
+              <Col xs={12} md={2}>
+              <span className={`${gbStyle.titleChipSmall} ${styles.ourPartnerHeader} justify-content-center mb-3`}>OUR PARTNERS</span>
+              </Col>
+            </Row>
+            <div className="d-flex justify-content-center">
+              <h2 className={styles.ourPartnerHeaderTxt}>
+                Now you can touch your <em className={styles.dreamStyle}> dreams.</em> We are<br/>
                 partners with leading institutions.
-                <Image className={styles.strokeIcon} src={stroke} alt="" />
-              </h1>
+              </h2>
             </div>
           </Col>
         </Row>
-        <Row className="justify-content-md-center">
-          <Col className="text-md-left mb-3 mb-md-0">
+        <Card className="mt-5">
+        <Row className="text-center justify-content-center">
+          <Col xs={12} md={9} className="text-md-left mt-5 mb-md-0">
             <form action="">
-              <div className={styles.formInput}>
+              <div className="mt-5 mb-5">
                 <input
                   type="text"
+                  placeholder="Search for an institution..."
                   onChange={(event) => filterUniversity(event.target.value)}
-                  className={styles.formControls}
+                  className={`${styles.formInput} form-control mb-5`}
                 />
               </div>
             </form>
           </Col>
         </Row>
-
-            {/* <div className={styles.universityList}> */}
-            <Universities item={universities} />
-            <div className={styles.seeMore}>
+        <Universities item={universities} />
+           <Row>
+            <Col xs={12} md={6}>
               <button className={styles.seeMoreUniBtn}>
-                See all institutions
+                  See all institutions
               </button>
-            </div>
-            {/* </div> */}
+            </Col>
+           </Row>
+        </Card>
+       
+
+          
       </Container>
     </>
   );

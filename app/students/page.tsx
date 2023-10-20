@@ -10,7 +10,7 @@ const Students = () => {
   return (
    <main>
       <FundDreams/>
-      {/* <PartnerSection/> */}
+      <PartnerSection/>
       {/* <LoanCalculator/> */}
       {/* <HowItWorkSection/> */}
       {/* <WhyChooseUs/> */}

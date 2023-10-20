@@ -13,7 +13,7 @@ const Pensioners = () => {
   <main>
       {/* <FundDreams/> */}
       {/* <PartnerSection/> */}
-      <LoanCalculator/>
+      {/* <LoanCalculator/> */}
       <HowItWorkSection/>
       <WhyChooseUs/>
       <Eligibility />

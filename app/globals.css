@@ -2,10 +2,6 @@
 @import "~bootstrap/dist/css/bootstrap.min.css";
 @import "./theme.css";
 
-/* @tailwind base;
-@tailwind components;
-@tailwind utilities; */
-
 
 :root {
   --penaid-orange-o-50: #FFF6E6;
@@ -26,7 +22,7 @@
   --error-color: #dc3545;
 
 
-  --penaid-grey-g-0:  #FFF
+  --penaid-grey-g-0:  #FFF;
 
 
   --background-light-color-1: #BFBFBF;
@@ -77,14 +73,6 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 }
 
  body {
-  /* background-color: var(--background-color);
-  height: 100vh;
-  display: grid;
-  grid-template-rows: 109px 1fr 491px;
-  grid-template-areas:
-    "header"
-    "content"
-    "footer"; */
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -108,10 +96,6 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
  section, header{
    margin: 0 15px
  }
-
- /* header {
-  padding-top: 51px;
- } */
 }
 
 /* Larger Mobile devices (321px - 480px) */

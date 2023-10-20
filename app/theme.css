@@ -38,6 +38,12 @@ h6{
   line-height: normal;
   }
 
+h4 {
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 32px
+}
 
 
 p{
@@ -132,4 +138,34 @@ h2{
   border-radius: 40px;
   color:white;
   border-style: none;
+}
+
+.headerTitle{
+font-size: 32px;
+font-style: normal;
+font-weight: 900;
+line-height: normal,
+}
+
+.footerTitle{
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+}
+
+@media (max-width: 768px) {
+   .headerTitle{
+    font-size: 24px;
+    font-weight: 900;
+   }
+   .footerTitle, .faqSubTitle{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px
+   }
+   h1.faq {
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 40px
+   }
 }

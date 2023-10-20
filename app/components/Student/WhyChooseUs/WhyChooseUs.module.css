@@ -1,25 +1,27 @@
-
-
-
-.whyChooseUsSection{
-        display: flex;
-        flex-direction: column;
-        margin-top: 64px;
+.cardEffect {
+    background: var(--penaid-grey-g-20);
+     transition: all 0.5s ease-in-out 0.1s;
 }
-.headerIcon{
+.cardEffect:hover {
+    transform: scale(1.02);
+}
+
+
+.headerIcon {
     display: flex;
     position: absolute;
     right: 5rem;
 }
 
-.chooseUsHeader{
+.chooseUsHeader {
     display: inline-flex;
     flex-direction: column;
     align-items: center;
     gap: 12px;
-    margin-bottom: 102px;  
+    margin-bottom: 102px;
 }
-.chooseUsBtn{
+
+.chooseUsBtn {
     display: flex;
     padding: 12px 20px;
     align-items: flex-start;
@@ -34,45 +36,46 @@
     font-weight: 500;
     line-height: normal;
     letter-spacing: 3.36px;
-  
+
 }
-.chooseuUsTxt{
+
+.chooseuUsTxt {
     color: var(--penaid-grey-g-800, #3C3B39);
     text-align: center;
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
     width: 867px;
-    line-height: 72px; /* 150% */
+    line-height: 72px;
+    /* 150% */
 }
-.affordableStyle{
-background: linear-gradient(92deg, #FFA500 19.18%, rgba(83, 194, 115, 0.94) 51.61%);
-background-clip: text;
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
-font-size: 48px;
-font-style: normal;
-font-weight: 900;
-line-height: 72px;
+
+.affordableStyle {
+    background: linear-gradient(92deg, #FFA500 19.18%, rgba(83, 194, 115, 0.94) 51.61%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 72px;
 }
-.whyChooseConatiner{
+
+.whyChooseConatiner {
     display: grid;
     gap: 32px;
     justify-content: center;
     align-items: center;
 }
-.whyChooseUsRow{
-    transition: all 0.3s ease-in-out 0.1s;
+
+
+.strokeIcon {
+    position: relative;
+    margin: 0 20rem;
 }
-.whyChooseUsRow:hover{
-    transform: scale(1.1);
-}
-.strokeIcon{
-  position: relative; 
-  margin: 0 20rem; 
-}
-.fsIcon{
- position: relative;
- margin: 0 95px;
- top: 12.5rem;   
+
+.fsIcon {
+    position: relative;
+    margin: 0 95px;
+    top: 12.5rem;
 }

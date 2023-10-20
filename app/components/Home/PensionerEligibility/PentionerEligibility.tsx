@@ -5,8 +5,8 @@ import { Image, ListGroup} from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import gbStyle from "../../common.module.css";
-// import { Button } from 'react-bootstrap';
+import gbStyle from "../../common.module.css"
+
 
 
 const listGroupStyle ={
@@ -27,17 +27,16 @@ const listGroupItemStyle = {
 const PentionerEligibility = () => {
   return (
     <Container>
-      {/* <div className={style.pensionlayout}> */}
-      <Row className={style.pen_topdiv}>
+      <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         <Col xs={12} md={1}>
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
         </Col>
 
-        <Col xs={12} md={11} className="justify-content-center">
-          <h1>
+        <Col xs={12} md={11} className="text-center">
+          <h2>
             All you need to have to qualify for a loan. <br /> No{" "}
             <em className="typeTwo"> hidden</em> fees.
-          </h1>
+          </h2>
         </Col>
         <Col xs={12} md={1} className="d-flex gap-4 align-middle">
           <div>
@@ -52,7 +51,7 @@ const PentionerEligibility = () => {
         </Col>
       </Row>
 
-      <Row className={style.container}>
+      <Row >
         <Col xs={12} md={6} className={gbStyle.listContainer}>
 
                 <h3>You qualify for a loan if you can provide these;</h3>
@@ -113,15 +112,13 @@ const PentionerEligibility = () => {
                   </ListGroup.Item>
                 </ListGroup>
 
-                {/* ============================ */}
-
                 <div className='d-flex justify-content-start gap-3 mt-4'>
                   <button
-                    className={`${gbStyle.primaryButtonGradient}penButton`}
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#">
+                  <a href="#" className="text-center align-self-center" >
                     Learn More
                     <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
@@ -140,7 +137,6 @@ const PentionerEligibility = () => {
           ></Image>
         </Col>
       </Row>
-      {/* </div> */}
     </Container>
   );
 }

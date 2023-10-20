@@ -22,8 +22,8 @@ export default function Home() {
       {/* <Students/> */}
       {/* <StudentEligibility/> */}
       {/* <HowItWorks/> */}
-      {/* <Articles/> */}
-      {/* <Testimonials/> */}
+      <Articles/>
+      <Testimonials/>
       {/* <FAQ/> */}
       {/* <Subscribe/>  */}
     </main>

@@ -1,25 +1,3 @@
-.pen_topdiv {
-	padding: 20px;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	margin-top: 64px;
-}
 
-.list-group-item {
-  border-bottom: none !important;
-}
 
-.listGroupItemStyle {
-  border-Bottom: 'none' !important;
-};
 
-.listGroupStyle{
-  background-Color: 'none ';
-  gap:24px;
-};
-
-/* .pensionBigImage{
-	width: 100%;
-} */

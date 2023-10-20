@@ -24,27 +24,26 @@ const listGroupStyle ={
 const Pensioners = () => {
   return (
     <Container>
-      {/* <div className={style.pensionlayout}> */}
-      <Row className={style.pen_topdiv}>
+      <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         {/* <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
     <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} /> */}
-        <Col xs={12} md={2}>
+        <Col xs={12} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENSIONERS</p>
         </Col>
 
-        <Col xs={12} md={10} className="justify-content-center">
-          <h1>
-            Experience retirement on your terms. Get <em>pension</em> loans that
+        <Col xs={12} className="text-center">
+          <h2>
+            Experience retirement on your terms. Get <br /> <em>pension</em> loans that
             empower you.
-          </h1>
+          </h2>
         </Col>
       </Row>
 
       {/* container to text and image */}
-      <Row className={style.container}>
+      <Row className="justify-content-between">
         <Col
           xs={12}
-          md={6}
+          md={5}
           className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
         >
           <h3>Access affordable pension loans with ease 👌🏽</h3>
@@ -105,12 +104,11 @@ const Pensioners = () => {
           </ListGroup>
         </Col>
 
-        <Col xs={12} md={6} className={style.pensionList2}>
+        <Col xs={12} md={5} className={style.pensionList2}>
           <div>
             <Image
               src="/assets/images/common/pensionAward.svg"
               alt="pensionAward"
-              // className={style.pensionAward}
               sizes="100vw"
               style={{
                 width: "100%",
@@ -146,8 +144,6 @@ const Pensioners = () => {
           </Row>
         </Col>
       </Row>
-
-      {/* </div> */}
     </Container>
   );
 }

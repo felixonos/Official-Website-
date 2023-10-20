@@ -1,94 +1,170 @@
+
 import React from 'react'
+import { Card, Col } from 'react-bootstrap';
+import { Container, Row } from 'react-bootstrap';
 import style from './TestimonialsNew.module.css'
+import gblStyle from '../../common.module.css'
 
 const Testimonials = () => {
   return (
     // <div>Testimonials</div>
-    <div className={style.pensionlayout}>
-      <div className={style.pensioners}>
-        <div className={style.pen_topdiv}>
-          <div className={style.pensioners_text_container}>
-            <p className={style.pensioners_text}>TESTIMONIALS</p>
-          </div>
-          <h1 className={style.pen_bigtext}>What our customers are saying</h1>
-          <div className={style.threeIcon1}>
-            {/* first con */}
-            <div className={style.testyImage}>
-              {/* image upload */}
-              <img src="/assets/images/common/testyImage1.svg" alt="" />
-            </div>
-            <div className={style.testyTest}>
-              <div className="icon">
-                <img src="/assets/images/common/testIcon.svg" alt="" />
-              </div>
-              <p className={style.iconTxt}>
-                Worried you might not get the right loan for your dream school?
-                Penaid is here for you. We aim to provide the. Worried you might
-                not get the right loan for your dream school? Penaid is here for
-                you. We aim to provide the{" "}
-              </p>
-              <div className={style.hi}>Stephen Benson </div>
-            </div>
-          </div>
-          <div className={style.threeIcons}>
-            {/* second con */}
-            <div className={style.testyImage}>
-              {/* image upload */}
-              <img src="/assets/images/common/testyImage2.svg" alt="" />
-            </div>
-            <div className={style.testyTest}>
-              <div className="icon">
-                <img src="/assets/images/common/testIcon.svg" alt="" />
-              </div>
-              <p className={style.iconTxt}>
-                Worried you might not get the right loan for your dream school?
-                Penaid is here for you. We aim to provide the. Worried you might
-                not get the right loan for your dream school? Penaid is here for
-                you. We aim to provide the{" "}
-              </p>
-              <div className={style.hi}> Mustapha Ahmed</div>
-            </div>
-          </div>
-          <div className={style.threeIcons}>
-            {/* third con */}
-            <div className={style.testyImage}>
-              {/* image upload */}
-              <img src="/assets/images/common/testyImage3.svg" alt="" />
-            </div>
-            <div className={style.testyTest}>
-              <div className="icon">
-                <img src="/assets/images/common/testIcon.svg" alt="" />
-              </div>
-              <p className={style.iconTxt}>
-                Worried you might not get the right loan for your dream school?
-                Penaid is here for you. We aim to provide the. Worried you might
-                not get the right loan for your dream school? Penaid is here for
-                you. We aim to provide the{" "}
-              </p>
-              <div className={style.hi}>Stephen Benson</div>
-            </div>
-          </div>
-          <div className={style.readMore}>
-            Read More
-            <img src="/assets/images/common/iconArrow.svg" alt="" />
-          </div>
+    <>
+      <Container className="d-flex flex-column justify-content-end align-items-center gap-5 p-3">
+        <Row className="d-flex flex-column align-items-center gap-3">
+          <Col
+            xs={12}
+            md={3}
+            className={`${gblStyle.titleChip} ${gblStyle.grey}`}
+          >
+            {/*  Testimonial*/}
+            TESTIMONIALS
+          </Col>
+          <Col>
+            {/* what customer say */}
+            <h2 className="">What our customers are saying</h2>
+          </Col>
+        </Row>
 
-          <div className={style.threeIcon3}>
-            <div>
-              <img src="/assets/images/common/A1.svg" alt="A1" />
+        {/* Image card sections with text */}
+      <Col>
+        <div
+          className="card mb-3 "
+          style={{
+            maxWidth: "940px",
+            borderRadius: "32px",
+            background: "#F7F7F7",
+            border:'none'
+          }}
+        >
+          <div
+            className="row g-0 d-flex align-items-center p-3"
+            style={{ padding: "20px 112px 20px 20px" }}
+          >
+            <div className="col-md-4">
+              <img
+                src="/assets/images/common/testyImage1.svg"
+                className="img-fluid rounded-start"
+                alt="..."
+              />
             </div>
-            <div>
-              {" "}
-              <img src="/assets/images/common/A2.svg" alt="A2" />
-            </div>
-            <div>
-              <img src="/assets/images/common/A3.svg" alt="A3" />
+            <div className="col-md-7"style={{height:'219px'}}>
+              <div className="card-body gap-1 ">
+                <img src="/assets/images/common/testIcon.svg" alt="" />
+                <h6 className="card-text">
+                  {" "}
+                  Worried you might not get the right loan for your dream
+                  school? Penaid is here for you. We aim to provide the. Worried
+                  you might not get the right loan for your dream school? Penaid
+                  is here for you. We aim to provide the{" "}
+                </h6>
+                <h5 className="card-text">Stephen Benson</h5>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
+
+        <div
+          className="card mb-3 "
+          style={{
+            maxWidth: "940px",
+            borderRadius: "32px",
+            background: "#F7F7F7",
+            border:'none'
+          }}
+        >
+          <div
+            className="row g-0 d-flex align-items-center p-3"
+            style={{ padding: "20px 112px 20px 20px" }}
+          >
+            <div className="col-md-4">
+              <img
+                src="/assets/images/common/testyImage2.svg"
+                className="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div className="col-md-7" style={{height:'219px'}}>
+              <div className="card-body gap-1">
+                <img src="/assets/images/common/testIcon.svg" alt="" />
+                <h6 className="card-text">
+                  {" "}
+                  Worried you might not get the right loan for your dream
+                  school? Penaid is here for you. We aim to provide the. Worried
+                  you might not get the right loan for your dream school? Penaid
+                  is here for you. We aim to provide the{" "}
+                </h6>
+                <h5 className="card-text">Stephen Benson</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          className="card mb-3 "
+          style={{
+            maxWidth: "940px",
+            borderRadius: "32px",
+            background: "#F7F7F7",
+            border:'none'
+          }}
+        >
+          <div
+            className="row g-0 d-flex align-items-center p-3"
+            style={{ padding: "20px 112px 20px 20px" }}
+          >
+            <div className="col-md-4">
+              <img
+                src="/assets/images/common/testyImage3.svg"
+                className="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div className="col-md-7" style={{height:'219px'}}>
+              <div className="card-body">
+                <img src="/assets/images/common/testIcon.svg" alt="" />
+                <h6 className="card-text">
+                  {" "}
+                  Worried you might not get the right loan for your dream
+                  school? Penaid is here for you. We aim to provide the. Worried
+                  you might not get the right loan for your dream school? Penaid
+                  is here for you. We aim to provide the{" "}
+                </h6>
+                <h5 className="card-text">Stephen Benson</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        {/* read more */}
+        <div className={gblStyle.read}>
+              Read More
+              <img src="/assets/images/common/iconArrow.svg" alt="" />
+            </div>
+      </Col>
+
+
+        <Row className="d-flex flex-row align-items-center mt-5 gap-3">
+              <Col>
+                <img src="/assets/images/common/A1.svg" alt="A1" />
+              </Col>
+
+              <Col>
+                {" "}
+                <img src="/assets/images/common/A2.svg" alt="A2" />
+              </Col>
+
+              <Col>
+                <img src="/assets/images/common/A3.svg" alt="A3" />
+              </Col>
+            </Row>
+
+
+      </Container>
+    </>
   );
 }
 
 export default Testimonials
+
+

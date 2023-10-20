@@ -12,21 +12,31 @@ body{
   font-family: 'Satoshi';
 }
 
-h2{
-text-align: center;
-font-size: 48px;
+
+
+h3{
+font-size: 32px;
 font-style: normal;
-font-weight: 700;
-line-height: 72px;
+font-weight: 500;
+line-height: 44px;
 }
 
-h1{
-font-size: 56px;
+h5{
+  color: var(--penaid-grey-g-700, #494846);
+font-size: 20px;
 font-style: normal;
-font-weight: 900;
-line-height: 72px;
-margin: 16px 0 !important;
+font-weight: 700;
+line-height: 32px; /* 160% */
+letter-spacing: -0.6px;
 }
+
+
+h6{
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  }
 
 h4 {
 font-size: 20px;
@@ -39,6 +49,15 @@ line-height: 32px
 p{
   margin-bottom: 16px !important;
 }
+
+h1{
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 72px;
+  margin: 16px 0 !important;
+  }
+
 
 h1 em{
   background: linear-gradient(158deg, #FFA500 17.32%, rgba(83, 194, 115, 0.91) 57.39%);
@@ -66,6 +85,50 @@ background:  #3c3b39;
 background-clip: text;
 -webkit-background-clip: text;
 }
+
+
+
+
+h2{
+  text-align: center;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 72px;
+  }
+
+  h2 em{
+    background: linear-gradient(158deg, #FFA500 17.32%, rgba(83, 194, 115, 0.91) 57.39%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-style: normal;
+  }
+
+  h2 em::before,h1 em.typeTwo::before{
+    content: 'a';
+    position: absolute;
+    color:white;
+    width: 200px;
+    background: url('../public/assets/images/common/signature.svg') no-repeat;
+  background-position: bottom center;
+  }
+
+  h2 em.typeTwo::before{
+    background: url('../public/assets/images/common/colorSignature.svg') no-repeat;
+  background-position:  center;
+  }
+
+  h2 em.typeTwo{
+  background-position: center;
+  background:  #3c3b39;
+  background-clip: text;
+  -webkit-background-clip: text;
+  }
+
+
+
+
 
 .penButton{
   display: flex;

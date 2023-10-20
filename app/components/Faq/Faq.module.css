@@ -1,19 +1,37 @@
-
-.faqHeading {
-    color: var(--penaid-grey-g-800);
-    font-size: 56px;
-    font-weight: 900;
-    line-height: normal
+.width{
+width: 70%;
+text-align: center;
 }
 
 .faqSubHeading {
-    color: var(--penaid-grey-g-700);
-    width: 55%;
-    margin: 0 auto 64px;
-    /* font-size: 20px; */
-    font-style: normal;
-    font-weight: 400;
-    line-height: 32px
-    
+margin-bottom: 64px
+}
 
+.faqFooterMargin{
+    margin: 120px auto 137px
+}
+
+.reachOutText{
+color: var(--penaid-grey-g-700);
+width: 30%;
+line-height: 24px;
+}
+
+.customRight{
+right: 35%
+}
+
+@media (max-width: 768px) {
+   .faqFooterMargin{
+    margin-top: 72px
+   }
+   .reachOutText{
+    width: 40%
+   }
+   .faqFooterMargin{
+    margin-bottom:  0px
+}
+    .width{
+    width: 100%;
+    }
 }

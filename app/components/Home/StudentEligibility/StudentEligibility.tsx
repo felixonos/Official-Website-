@@ -1,6 +1,7 @@
 import React from 'react'
 import { Col, Container, Row } from 'react-bootstrap'
 import style from './StudentEligibilityNew.module.css'
+import someStyle from '../../common.module.css'
 
 const StudentEligibility = () => {
   return (

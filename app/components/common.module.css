@@ -44,6 +44,18 @@
   display: inline;
 
 }
+.titleChipSmall{
+  display: flex;
+  padding: 12px 20px;
+  align-items: center;
+  color:  #32312F;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border-radius: 32px;
+  background:  #F7F7F7;
+}
 
 .titleChip.green {
   color: var(--penaid-green-g-300, #54C174);
@@ -53,6 +65,14 @@ background: var(--penaid-green-g-50, #EEF9F1);
 .titleChip.grey {
   color: var(--penaid-grey-g-600, #575654);
   background: var(--penaid-grey-g-30, #EFEFEE);
+}
+
+.subtitleText{
+  color:  #494846;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
 }
 
 .greyContainer{

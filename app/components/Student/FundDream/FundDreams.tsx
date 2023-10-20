@@ -7,6 +7,8 @@ import Image from "next/image";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
+import gbStyle from "../../common.module.css";
+import  Button from "react-bootstrap/Button";
 
 export const FundDreams = () => {
   const scrollToLoanCalculator = () => {
@@ -17,34 +19,42 @@ export const FundDreams = () => {
   };
   return (
     <>
-        <Container>
-          <div className={styles.fdSsvgFile1}>
-            <Image src={fundDreamSVG} className={styles.ftxtSvg} alt="" />
-          </div>
-          <Row className="align-item-center">
+        <Container className="d-flex">
+          <Row className="align-item-center mt-5">
+          <Row><Col xs={12} md={8} className="d-flex justify-content-center justify-content-md-end" ><Image src={fundDreamSVG} className="d-flex ms-2 img-fluid img-sm"  alt="" /></Col></Row>
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
-                <div className={styles.fdSleftSmSection}>
-                  <button className={styles.fdSLfBtn}>
+                <Row>
+                  <Col xs={10} md={6}>
+                  <span className={`${gbStyle.titleChipSmall} p-xs-1 text-center`}>
                     Get affordable loans like never before!
-                  </button>
-                  <div className={styles.fdStxt}>
+                  </span>
+                  </Col>
+                </Row>
+                <Row>
+                  <Col>
                     <h1 className={`${styles.fdsBgTxt}`}>
                       Fund your dreams, build your future
                     </h1>
-                    <span className={styles.fdsSmTxt}>
+                  </Col>
+                </Row>
+                <Row>
+                  <Col>
+                    <span className={gbStyle.subtitleText}>
                       We are committed to make settling tuition fees easy and
                       affordable to students in underserved communities.
                     </span>
-                  </div>
-                  <div className={styles.fdSBtnPart}>
-                    <button
+                  </Col>
+                </Row>
+                 <Row>
+                    <Col xs={12} md={7}>
+                    <Button
                       onClick={scrollToLoanCalculator}
-                      className={styles.fdSGtLoanBtn}
+                      className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3`}
                     >
                       Get loan in less than 5 minutes
-                    </button>
-                  </div>
-                </div>
+                    </Button>
+                    </Col>
+                  </Row> 
             </Col>
             <Col xs={12} md={6} className="align-item-center">
               <div className={styles.fdSImgContainer}>
@@ -52,6 +62,11 @@ export const FundDreams = () => {
                   src={fundDreamImg}
                   alt="image here"
                   className={styles.fdSImg}
+                  sizes="100vw"
+                   style={{
+                     width: '100%',
+                     height: 'auto',
+                   }}
                 />
               </div>
             </Col>

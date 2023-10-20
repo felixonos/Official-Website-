@@ -10,6 +10,7 @@ import studenCard3 from "../../../../public/assets/images/students/studentStep3.
 import studenCard4 from "../../../../public/assets/images/students/studentStep4.svg";
 import studenCard5 from "../../../../public/assets/images/students/studentStep4.svg";
 import waveIcon from "../../../../public/assets/images/students/studentWYCUWave.svg";
+import commonStyle from '../../common.module.css'
 
 import Image from "next/image";
 import styles from "./WhyChooseUs.module.css";
@@ -18,21 +19,20 @@ function WhyChooseUs() {
   return (
     <>
       <Container>
-        <Row className="justify-content-center">
-          <div className={styles.fsIcons}>
-              <Image className={styles.fsIcon} src={shape} alt="" />
-          </div>
-          <div className={styles.chooseUsHeader}>
-            <div className={styles.headerIcon}><Image className={styles.waveIconSvg} src={waveIcon} alt="" /></div>
-              <button className={styles.chooseUsBtn}>WHY CHOOSE US?</button>
-              <span className={styles.chooseuUsTxt}>
-              Here’s why we are the ultimate choice for <span className={styles.affordableStyle}>affordable</span> pension loans
-              <Image  className={styles.strokeIcon} src={stroke} alt="" />
-              </span>
-          </div>
+        <Row>
+          <Col>
+              <img src={shape} alt="Burst Icon" className="mb-3" />
+          </Col>
+            <Col xs={10} className="text-center">
+                <div className={`${commonStyle.titleChip} ${commonStyle.green} mb-4`}>WHY CHOOSE US?</div>
+                <h2>
+                    Here's why we are the ultimate choice for <em>affordable</em> pension loans
+                </h2>
+            </Col>
+            <Col>
+            </Col>
         </Row>
-      </Container>
-       <Container>
+
         <Row className="justify-content-center gap-4">
           <Col md={5} xs={12} className="mb-md-4 flex-grow-1">
             <Card className={`${styles.cardEffect}  h-100 rounded-4 border-0`}>

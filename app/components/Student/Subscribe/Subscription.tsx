@@ -1,10 +1,11 @@
 import React from "react";
 import styles from "./Subscribe.module.css";
+import { Container } from "react-bootstrap";
 
 function Subscription() {
   return (
     <>
-      <section className={styles.neverMissUpdateSection}>
+      <Container className={styles.neverMissUpdateSection}>
         <div className={styles.subscribeSection}>
           <div className={styles.subHeaders}>
             <span className={styles.sectionHeader}>
@@ -22,7 +23,7 @@ function Subscription() {
               </form>
             </div>             
         </div>
-      </section>
+      </Container>
     </>
   );
 }

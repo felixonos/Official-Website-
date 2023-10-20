@@ -8,7 +8,6 @@
 }
 .formInput{
   display: flex;
-  width: 1001px;
   padding: 16px 24px;
   align-items: center;
   gap: 8px;

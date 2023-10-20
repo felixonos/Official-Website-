@@ -13,7 +13,7 @@ const Students = () => {
       <PartnerSection/>
       <LoanCalculator/>
       {/* <HowItWorkSection/> */}
-      <WhyChooseUs/>
+      {/* <WhyChooseUs/> */}
       {/* <Eligibility/> */}
       {/* <Subscription/>   */}
     </main>

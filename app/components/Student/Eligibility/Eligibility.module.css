@@ -1,5 +1,4 @@
 
-
  .learnMore{
   display: flex;
   position: relative;
@@ -34,8 +33,8 @@
     align-items: flex-start;
     gap: 8px;
     border-radius: 20px;
-    background: var(--penaid-grey-g-20, #F7F7F7);
-    color: var(--penaid-grey-g-500, #61605F);
+    background: #F7F7F7;
+    color:  #61605F;
     text-align: center;
     font-family: 'Satoshi light';
     font-size: 14px;
@@ -46,7 +45,7 @@
 
 }
 .eligTxt{
-    color: var(--penaid-grey-g-800, #3C3B39);
+    color:  #3C3B39;
     text-align: center;
     font-family: 'Satoshi medium';
     font-size: 48px;
@@ -81,14 +80,14 @@
   margin-bottom: 32px;
 }
 .eligibilityCheckTxt{
- color: var(--penaid-grey-g-800, #3C3B39);
+ color: #3C3B39;
 font-family: 'Satoshi medium';
 font-size: 32px;
 font-style: normal;
 font-weight: 500;
 width: 466px;
 margin-bottom: 32px;
-line-height: 44px; /* 137.5% */
+line-height: 44px; 
 }
 .list {
     display: flex;

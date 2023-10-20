@@ -2,7 +2,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* padding: 2rem; */
     font-size: 0.9rem;
 }
 
@@ -22,16 +21,8 @@
     gap: 1rem;
 }
 
-.copyRight{
-    /* align-self: self-end; */
-    
-}
 
 @media (max-width: 768px) {
-    .footer {
-        flex-direction: column;
-        align-items: flex-start;
-    }
 
     .section {
         margin-bottom: 1rem;

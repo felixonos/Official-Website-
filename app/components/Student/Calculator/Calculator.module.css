@@ -1,267 +1,28 @@
-/* 
-
-.loanCalculatorSection{
-    width: 1440px;
-    padding: 172px 40px 149px 40px;
-    left: 0;
-    position: relative;
-    margin: 0;
-    gap: 200px;
-    margin-top: 15rem;
-    background: var(--penaid-grey-g-20, #F7F7F7);
-}
-.loanCalculator{
-  display: flex;
-  gap: 200px;
-  flex-direction: row;  
-}
-@media (max-width: 768px) {
-    .loanCalculator{
-        flex-direction: column;  
-      }
-      .loanCalculatorSection{
-       width: -webkit-fill-available;
-       margin-top: 40rem;
-    }
-    .calculatorContent {
-        display: flex !important; 
-        flex-direction: column !important;
-        gap: 10rem !important;
-        margin-top: 2rem;
-        position: relative;
-    }
-    .calculatorCard {
-    width: 100% !important;
-    }
-    .earningOptions {
-        width: 246px;
-        gap: 16px;
-    }
-    .btnGetStarted{
-        padding: 16px 20rem !important;
-        position: relative;
-        top: 30rem;
-
-    }
-    .getStartedBtn{
-      display: flex;
-      justify-content: center;  
-    }
-    .svgIcon{
-        display: flex !important;
-        justify-content: center; 
-    }
-    .svgIconImg{
-      position: relative; 
-      width: 50%; 
-      top: -15rem;
-    }
-  
-}
-.btnDetails {
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 20px;
-    background: var(--penaid-grey-g-30, #EFEFEE);
-    color: var(--penaid-grey-g-600, #575654);
-    text-align: center;
-    font-family: 'Satoshi light';
+.smallTitle{
+    color:  #494846;
+    font-family: Satoshi;
     font-size: 12px;
     font-style: normal;
     font-weight: 500;
-    line-height: normal;
-    letter-spacing: 2.88px;
+    line-height: normal;  
 }
-.calDetailsLgTxt {
-    color: var(--penaid-grey-g-900, #32312F);
-    font-size: 64px;
-    width: 490px;
+.amountStyle{
+    font-size: 40px;
     font-style: normal;
-    font-weight: 700;
-    line-height: 64px;
-    font-family: 'Satoshi medium';
-    letter-spacing: -1.92px;
-}
-.details {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    top: 5rem;
-    position: relative;
-    gap: 16px;
-}
-.calDetailsSmTxt {
-    color: var(--penaid-grey-g-700, #494846);
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 400;
-    width: 492px;
-    font-family: 'Satoshi light';
-    line-height: 32px;
-}
-.calculatorCard {
-    background: #FFF;
-    border-radius: 2rem;
-    height: max-content;
-    margin-top: -2rem;
-    width: 650px;
-    padding: 40px 20px 34px 40px;
-}
-.headerTxt1 {
-    color: var(--penaid-grey-g-900, #32312F);
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 500;
-    font-family: 'Satoshi medium';
-    text-align: center;
-    margin-bottom: 8px;
-    line-height: normal;
-    letter-spacing: -0.6px;
-}
-.headerTextSection {
-    display: flex;
-    justify-content: center;
-}
-.headerText2 {
-    color: var(--penaid-grey-g-700, #494846);
-    text-align: center;
-    font-size: 15px;
-    font-style: normal;
-    font-family: 'Satoshi light';
-    width: 375px;
-    font-weight: 400;
-    line-height: 24px;
-}
-.calOptionsSection {
-    position: relative;
-    top: 7rem;
-}
-.optTxt {
-    color: var(--penaid-grey-g-700, #494846);
-    font-size: 16px;
-    font-style: normal;
-    font-family: 'Satoshi medium';
-    font-weight: 500;
-    line-height: 24px;
-    position: relative;
-    bottom: 1rem;
-}
-.calRadioOption {
-    display: flex;
-    flex-direction: column;
-}
-.formControls {
-    padding: 20px;
-    width: 50rem;
-    border-radius: 2rem;
-}
-.labelOption{
-    color: var(--penaid-grey-g-700, #494846);
-    font-family: 'Satoshi light';
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 400;
-    margin: 0 1rem;
+    font-weight: 900;
     line-height: normal; 
+    background: linear-gradient(91deg, #FFA500 -8.9%, #53C273 127.26%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; 
 }
-.answer {
+.formInput{
     display: flex;
     width: 257px;
     padding: 18px 20px;
     align-items: center;
-    gap: 8px;
+    gap: 8px; 
     border-radius: 12px;
-    border: 1px solid var(--penaid-grey-g-30, #EFEFEE);
-    background: var(--penaid-grey-g-20, #F7F7F7);
-}
-.labelOoption {
-    color: var(--penaid-grey-g-700, #494846);
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 400;
-    margin: 0 12px;
-    line-height: normal;
-}
-.calculatorContent {
-    display: flex;
-    flex-direction: row;
-    gap: 94px;
-    margin-top: 2rem;
-    position: relative;
-}
-.earningOptions {
-    display: flex;
-    flex-direction: column;
-    width: 246px;
-    gap: 16px;
-    margin-top: .5rem;
-    margin-bottom: 40px;
-}
-.svgIcon{
-  display: flex;
-  position: relative;
-  top: -6rem;
-}
-.earningQ {
-    color: var(--penaid-grey-g-700, #494846);
-    font-size: 16px;
-    font-style: normal;
-    font-family: 'Satoshi medium';
-    font-weight: 500;
-    width: max-content;
-    line-height: 24px;
-}
-.CavailableAmount {
-    display: flex;
-    flex-direction: column;
-    gap: .5rem;
-    position: relative;
-    top: -1rem;
-}
-.amountValue {
-    background: linear-gradient(91deg, #FFA500 -8.9%, #53C273 127.26%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: 40px;
-    font-style: normal;
-    font-weight: 900;
-    line-height: normal;
-}
-.amountTxt {
-    color: var(--penaid-grey-g-700, #494846);
-    font-size: 12px;
-    font-style: normal;
-    font-family: 'Satoshi light';
-    font-weight: 500;
-    line-height: normal;
-}
-.headerText2 {
-    color: var(--penaid-grey-g-700, #494846);
-    text-align: center;
-    font-size: 15px;
-    font-style: normal;
-    width: 375px;
-    font-weight: 400;
-    line-height: 24px;
-}
-.btnGetStarted {
-    display: flex;
-    padding: 16px 24px;
-    align-items: center;
-    font-family: 'Satoshi medium';
-    gap: 8px;
-    border: none;
-    cursor: pointer;
-    border-radius: 40px;
-    background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
-} */
-
-.calculatorContainer{
-    background-color: white;
-    border-radius: 20px;
-    padding: 32px;
-
+    border: 1px solid  #EFEFEE;
+    background:  #F7F7F7; 
 }

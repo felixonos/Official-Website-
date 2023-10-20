@@ -25,7 +25,7 @@ function WhyChooseUs() {
           </Col>
             <Col xs={10} className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
-                <h2 className={`${styles.fwBolder} mt-3`}>
+                <h2 className={`${styles.fontDetails} mt-3 mx-auto`}>
                     Here's why we are the ultimate choice for <em>affordable</em> pension loans
                 </h2>
             </Col>

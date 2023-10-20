@@ -8,8 +8,9 @@
 .rowMarginbottom{
     margin-bottom: 102px
 }
-.fwBolder{
-    font-weight: 900
+.fontDetails{
+    font-weight: 900;
+    width:80%
 }
 
 

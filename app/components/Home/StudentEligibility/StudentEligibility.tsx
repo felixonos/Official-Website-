@@ -1,133 +1,141 @@
+'use client'
 import React from 'react'
-import { Col, Container, Row } from 'react-bootstrap'
 import style from './StudentEligibilityNew.module.css'
-import someStyle from '../../common.module.css'
+import { Image, ListGroup} from 'react-bootstrap';
+import Container from 'react-bootstrap/Container';
+import Row from 'react-bootstrap/Row';
+import Col from 'react-bootstrap/Col';
+import gbStyle from "../../common.module.css"
 
-const StudentEligibility = () => {
+
+
+const listGroupStyle ={
+  gap:'24px'
+};
+
+const listGroupItemStyle = {
+  borderBottom: 'none',
+  background: 'none ',
+  justifycontent: 'flex-start',
+	alignitems: 'center',
+	gap: '8px',
+	display: 'flex',
+  padding:'0px'
+};
+
+
+const PentionerEligibility = () => {
   return (
     <Container>
-      <div className={style.pensionlayout}>
-        <Row className={style.pen_topdiv}>
-          <Col xs={12} md={4} className={style.pensioners_text_container}>
-            <p className={style.pensioners_text}>ELIGIBILITY</p>
-          </Col>
-          <Col xs={12} className={style.pen_bigtext}>
+      <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
+        <Col xs={12} md={1} className="text-center">
+          <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
+        </Col>
+
+        <Col xs={12} md={11} className="text-center">
+          <h2>
             All you need to have to qualify for a loan. <br /> No{" "}
-            <span className={style.pen_b}> hidden</span> fees.
-            <span className={style.pen_bigtext2}>
-              {" "}
-              <img src="/assets/images/common/colorSignature.svg" alt="" />
-            </span>
-          </Col>
-          <Col xs={12} md={2} className={style.threeIcons}>
-            <div>
-              <img src="/assets/images/common/A1.svg" alt="A1" />
-            </div>
-            <div>
-              <img src="/assets/images/common/A2.svg" alt="A2" />
-            </div>
-            <div>
-              <img src="/assets/images/common/A3.svg" alt="A3" />
-            </div>
-          </Col>
-        </Row>
+            <em className="typeTwo"> hidden</em> fees.
+          </h2>
+        </Col>
+        <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">
+          <div>
+            <img src="/assets/images/common/A1.svg" alt="A1" />
+          </div>
+          <div>
+            <img src="/assets/images/common/A2.svg" alt="A2" />
+          </div>
+          <div>
+            <img src="/assets/images/common/A3.svg" alt="A3" />
+          </div>
+        </Col>
+      </Row>
 
-        <Row className={style.container}>
-          <Col xs={12} md={5} className={style.pensionList}>
-            <div className={style.pen_bottom_right}>
-              <div className={style.pen_bottom_right_content}>
-                <div
-                  className={style.pen_bottom_right_content_heading_container}
-                >
-                  <div className={style.pen_bottom_right_content_heading}>
-                    You qualify for a loan if you can provide these;
-                  </div>
-                  <ul className={style.ul}>
-                    <li className={style.li}>
-                      <img
-                        className={style.img}
-                        src="/assets/images/common/tick-circle-solid.svg"
-                        alt=""
-                      />
-                      <p className={style.p}>
-                        6 months bank statement of Sponsor
-                      </p>
-                    </li>
+      <Row >
+        <Col xs={12} md={5} className={gbStyle.listContainer}>
 
-                    <li className={style.li}>
-                      <img
-                        className={style.img}
-                        src="/assets/images/common/tick-circle-solid.svg"
-                        alt=""
-                      />
-                      <p className={style.p}>Proof of Admission for student</p>
-                    </li>
+                <h3>You qualify for a loan if you can provide these;</h3>
 
-                    <li className={style.li}>
-                      <img
-                        className={style.img}
-                        src="/assets/images/common/tick-circle-solid.svg"
-                        alt=""
-                      />
-                      <p className={style.p}>Valid ID Card of Sponsor</p>
-                    </li>
+                <ListGroup variant="flush" style={listGroupStyle}>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
+                    <h6>6 months bank statement of Sponsor</h6>
+                  </ListGroup.Item>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    {" "}
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
+                    <h6>Proof of Admission for student </h6>
+                  </ListGroup.Item>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
 
-                    <li className={style.li}>
-                      <img
-                        className={style.img}
-                        src="/assets/images/common/tick-circle-solid.svg"
-                        alt=""
-                      />
-                      <p className={style.p}>
-                        School fees bill / Invoice in students name
-                      </p>
-                    </li>
+                    <h6>Valid ID Card of Sponsor</h6>
+                  </ListGroup.Item>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
+                    <h6>Proof of Address of Sponsor</h6>
+                  </ListGroup.Item>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
+                    <h6>School fees bill / Invoice in students name</h6>
+                  </ListGroup.Item>
+                  <ListGroup.Item style={listGroupItemStyle}>
+                    <img
+                      className={style.img}
+                      src="/assets/images/common/tick-circle-solid.svg"
+                      alt=""
+                    />
+                    <h6>
+                    Proof of Activated Remita by Sponsor
+                    </h6>
+                  </ListGroup.Item>
+                </ListGroup>
 
-                    <li className={style.li}>
-                      <img
-                        className={style.img}
-                        src="/assets/images/common/tick-circle-solid.svg"
-                        alt=""
-                      />
-                      <p className={style.p}>
-                        Proof of Activated Remita by Sponsor
-                      </p>
-                    </li>
-                  </ul>
-
-                  <div className={style.pen_bottom_right_bottom_container}>
-                    <button>Get a Loan in less than 5 minutes</button>
-                    <a href="#">
-                      Learn More
-                      <img src="/assets/images/ion_arrow-forward.svg" alt="" />
-                    </a>
-                  </div>
+                <div className='d-flex justify-content-start gap-3 mt-4'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                   Learn More
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                  </a>
                 </div>
-              </div>
-            </div>
-          </Col>
 
-          <Col xs={12} md={6} className={style.pensionList2}>
-            <img
-              src="/assets/images/common/PensionEligibilityImage.svg"
-              alt="PenImage"
-              sizes="100vw"
-              style={{
-                width: "100%",
-                height: "auto",
-              }}
-            />
-          </Col>
-        </Row>
-      </div>
+        </Col>
+
+        <Col xs={12} md={5} className="flex-grow-1">
+          <Image
+            src="/assets/images/common/PensionEligibilityImage.svg"
+            style={{
+              width: "100%",
+            }}
+          ></Image>
+        </Col>
+      </Row>
     </Container>
   );
 }
 
-export default StudentEligibility
-
-
-
-
-
-
+export default PentionerEligibility

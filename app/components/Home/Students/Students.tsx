@@ -1,135 +1,165 @@
+'use client'
 import React from 'react'
+import { Card, Col } from 'react-bootstrap'
+import { Container, Row } from 'react-bootstrap'
 import style from './StudentsNew.module.css'
+import gbStyle from "../../common.module.css"
+import { ListGroup } from 'react-bootstrap'
+
+const listGroupItemStyle = {
+  borderBottom: 'none',
+  background: 'none ',
+  justifycontent: 'flex-start',
+	alignitems: 'center',
+	gap: '8px',
+	display: 'flex',
+  padding:'0px'
+};
+
+const listGroupStyle ={
+  gap:'24px'
+};
+
 
 const Students = () => {
   return (
     // <div>Students</div>
-    <div className={style.pensionlayout}>
-    <div className={style.pensioners}>
-    <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} />
-
-    <img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} />
-
-    <div className={style.pen_topdiv}>
-      <div className={style.pensioners_text_container}>
-        <p className={style.pensioners_text}>STUDENTS</p>
-      </div>
-      <h1 className={style.pen_bigtext}>
-        {/* Experience retirement on your terms. Get <span className={style.pen_bigtext2}>pension</span> loans
-        that empower you. */}
-        Unlock the value of your <span className={style.h}>education.</span> Get affordable loans to accelerate your dreams.
-        <span className={style.pen_bigtext2}> <img src="/assets/images/common/signature.svg" alt="" /></span>
-      </h1>
-    </div>
+    <>
 
 
-    {/* container to text and image */}
-    <div className={style.container}>
-    <div className={style.pensionList}>
+      <Container>
+        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
+          {/* <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} />
 
-      <div className={style.pen_bottom_right}>
-        <div className={style.pen_bottom_right_content}>
-          <div className={style.pen_bottom_right_content_heading_container}>
-            <div className={style.pen_bottom_right_content_heading}>
-            Your dreams are valid. Let’s make them come true! 👨🏽‍🎓
-            </div>
-            <ul className={style.ul}>
-              <li className={style.li}>
-                <img className={style.img}
+<img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} /> */}
+
+          <Col xs={12} className="text-center">
+            <p className={`${gbStyle.titleChip} ${gbStyle.orange} `}>
+              STUDENTS
+            </p>
+          </Col>
+
+          <Col xs={12} className="text-center">
+            <h2>
+              Unlock the value of your <em>education.</em> Get affordable loans
+              to accelerate your dreams.
+            </h2>
+          </Col>
+        </Row>
+
+        {/* image section and Text */}
+        <Row className="Justify-content-between gap-2">
+          <Col xs={12} md={5}
+            className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
+          >
+            <h3> Your dreams are valid. Let’s make them come true! 👨🏽‍🎓</h3>
+
+            <ListGroup variant="flush" style={listGroupStyle}>
+              <ListGroup.Item style={listGroupItemStyle}>
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>No collateral required whatsoever</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
+                  alt=""
+                />
+                <h6>No collateral required whatsoever</h6>
+              </ListGroup.Item>
+              <ListGroup.Item style={listGroupItemStyle}>
+                {" "}
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>
+                  alt=""
+                />
+                <h6>
                   Amazing support staff ready to answer all of your questions
-                </p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
+                </h6>
+              </ListGroup.Item>
+              <ListGroup.Item style={listGroupItemStyle}>
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Smooth and without unnecessary stress</p>
-              </li>
+                  alt=""
+                />
 
-              <li className={style.li}>
-                <img className={style.img}
+                <h6>Smooth and without unnecessary stress</h6>
+              </ListGroup.Item>
+              <ListGroup.Item style={listGroupItemStyle}>
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Sign-up to credit alert takes only 7 working days</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
+                  alt=""
+                />
+                <h6>Sign-up to credit alert takes only 7 working days</h6>
+              </ListGroup.Item>
+              <ListGroup.Item style={listGroupItemStyle}>
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Check your repayment balance with USSD</p>
-              </li>
-
-              <li className={style.li}>
-                <img className={style.img}
+                  alt=""
+                />
+                <h6>Check your repayment balance with USSD</h6>
+              </ListGroup.Item>
+              <ListGroup.Item style={listGroupItemStyle}>
+                <img
+                  className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt="" />
-                <p className={style.p}>Build up your credit-worthiness.</p>
-              </li>
-            </ul>
+                  alt=""
+                />
+                <h6>Build up your credit-worthiness.</h6>
+              </ListGroup.Item>
+            </ListGroup>
 
-            <div className={style.pen_bottom_right_bottom_container}>
-                <button>Get a Loan in less than 5 minutes</button>
-                <a href="#"
-                  >Learn More
-                  <img src="./assets/images/ion_arrow-forward.svg" alt=""
-                /></a>
+            <div className='d-flex justify-content-start gap-3 mt-4'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                   Learn More
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                  </a>
+                </div>
+          </Col>
+
+          <Col xs={12} md={5} className="flex-grow-1">
+            {/*  */}
+            <Card style={{border:'none'}}>
+            <div>
+              <div
+                style={{
+                  position: "relative",
+                  width: "100%",
+                  height: "634px", // Set the height as needed
+                  backgroundImage:
+                    'url("/assets/images/common/studentMan.svg")',
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  borderRadius: "15px",
+                }}
+              >
+                {/* Centered Image */}
+                <img
+                  src="/assets/images/common/studentCollected.svg"
+                  alt=""
+                  style={{
+                    position: "absolute",
+                    top: "82%",
+                    transform: "translate(-50%, -50%)",
+                  }}
+                />
               </div>
-          </div>
-        </div>
-      </div>
-    </div>
+            </div>
 
-    <div className={style.pensionList2}>
-    <div className={style.pensionBigImage}>
-
-
-      <div
-
-      style={{
-        position: 'relative',
-        width: '100%',
-        height: '634px', // Set the height as needed
-        backgroundImage: 'url("/assets/images/common/studentMan.svg")',
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        display: 'flex',
-        justifyContent: 'center',
-        alignItems: 'center',
-        borderRadius:'15px',
-      }}
-    >
-      {/* Centered Image */}
-      <img
-        src="/assets/images/common/studentCollected.svg"
-        alt=""
-        style={{
-          position: 'absolute',
-          top: '82%',
-          transform: 'translate(-50%, -50%)',
-        }}
-      />
-    </div>
-
-    </div>
-
-    </div>
-    </div>
-
-  </div>
-  </div>
-  )
+            </Card>
+          </Col>
+        </Row>
+      </Container>
+    </>
+  );
 }
 
 export default Students

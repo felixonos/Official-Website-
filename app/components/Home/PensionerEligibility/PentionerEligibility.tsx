@@ -28,7 +28,7 @@ const PentionerEligibility = () => {
   return (
     <Container>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
-        <Col xs={12} md={1}>
+        <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
         </Col>
 
@@ -38,7 +38,7 @@ const PentionerEligibility = () => {
             <em className="typeTwo"> hidden</em> fees.
           </h2>
         </Col>
-        <Col xs={12} md={1} className="d-flex gap-4 align-middle">
+        <Col xs={12} md={1} className="d-flex gap-4 justify-content-center">
           <div>
             <img src="/assets/images/common/A1.svg" alt="A1" />
           </div>
@@ -52,7 +52,7 @@ const PentionerEligibility = () => {
       </Row>
 
       <Row >
-        <Col xs={12} md={6} className={gbStyle.listContainer}>
+        <Col xs={12} md={5} className={gbStyle.listContainer}>
 
                 <h3>You qualify for a loan if you can provide these;</h3>
 
@@ -118,15 +118,15 @@ const PentionerEligibility = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" >
-                    Learn More
+                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                   Learn More
                     <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
                 </div>
 
         </Col>
 
-        <Col xs={12} md={6}>
+        <Col xs={12} md={5} className="flex-grow-1">
           <Image
             src="/assets/images/common/PensionEligibilityImage.svg"
             sizes="100vw"

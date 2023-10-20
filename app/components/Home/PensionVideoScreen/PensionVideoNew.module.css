@@ -40,3 +40,17 @@ border-radius: 28.549px;
 background: var(--penaid-grey-g-30, #EFEFEE);
 
 }
+
+@media (max-width: 768px){
+.newChip{
+    padding: 0px;
+}
+.homeChip{
+display: flex;
+padding: 6px 20px 6px 6px;
+flex-direction: column;
+align-items: flex-start;
+gap: 8px;
+}
+}
+

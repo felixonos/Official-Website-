@@ -53,6 +53,12 @@ background: var(--penaid-green-g-50, #EEF9F1);
 .titleChip.grey {
   color: var(--penaid-grey-g-600, #575654);
   background: var(--penaid-grey-g-30, #EFEFEE);
+  text-align: center;
+}
+
+.titleChip.orange{
+  color: var(--penaid-orange-o-300, #FFA500);
+  background: var(--penaid-orange-o-50, #FFF6E6);
 }
 
 .greyContainer{
@@ -61,13 +67,14 @@ background: var(--penaid-green-g-50, #EEF9F1);
 
 .listContainer{
   display: flex;
-  padding: 76px 162px 76px 40px;
+  padding: 40px;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
   gap: 56px;
   align-self: stretch;
   border-radius: 32px;
+  flex-grow: 1;
 }
 .listContent{
   background: var(--penaid-grey-g-20, #F7F7F7);

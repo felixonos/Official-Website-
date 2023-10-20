@@ -1,6 +1,6 @@
 'use client'
 import React from 'react'
-import { ListGroup } from 'react-bootstrap'
+import { Card, ListGroup } from 'react-bootstrap'
 import { Col, Container, Image, Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
 import gbStyle from "../../common.module.css"
@@ -40,10 +40,8 @@ const Pensioners = () => {
       </Row>
 
       {/* container to text and image */}
-      <Row className="justify-content-between">
-        <Col
-          xs={12}
-          md={5}
+      <Row className="justify-content-between gap-2">
+        <Col xs={12} md={5}
           className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
         >
           <h3>Access affordable pension loans with ease 👌🏽</h3>
@@ -102,17 +100,29 @@ const Pensioners = () => {
               <h6>Build up your credit-worthiness.</h6>
             </ListGroup.Item>
           </ListGroup>
+
+          <div className='d-flex justify-content-start gap-3 mt-4'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                   Learn More
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                  </a>
+                </div>
         </Col>
 
-        <Col xs={12} md={5} className={style.pensionList2}>
+        <Col xs={12} md={5} className="flex-grow-1">
+          <Card style={{border:'none'}}>
+
           <div>
             <Image
               src="/assets/images/common/pensionAward.svg"
               alt="pensionAward"
-              sizes="100vw"
               style={{
                 width: "100%",
-                height: "auto",
               }}
             />
           </div>
@@ -122,10 +132,8 @@ const Pensioners = () => {
               <Image
                 src="/assets/images/common/loanDisbursed.svg"
                 alt="loan-disbursed"
-                sizes="100vw"
                 style={{
                   width: "100%",
-                  height: "auto",
                 }}
               />
             </Col>
@@ -134,14 +142,14 @@ const Pensioners = () => {
               <Image
                 src="/assets/images/common/HappyBeneficiary.svg"
                 alt="beneficiary"
-                sizes="100vw"
                 style={{
                   width: "100%",
-                  height: "auto",
                 }}
               />
             </Col>
           </Row>
+
+          </Card>
         </Col>
       </Row>
     </Container>

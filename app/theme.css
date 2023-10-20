@@ -168,4 +168,19 @@ font-weight: 400;
     font-weight: 900;
     line-height: 40px
    }
+   h2{
+    font-size: 20px;
+   }
+   h1{
+    font-size:28px;
+   }
+   h2 em::before,h1 em.typeTwo::before{
+    width:60px;
+   }
+   h1 em::before,h1 em.typeTwo::before{
+    width: 100px;
+   }
+   .penButton{
+    padding: 0px;
+   }
 }

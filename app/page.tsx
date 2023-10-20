@@ -21,7 +21,7 @@ export default function Home() {
       <PentionerEligibility/>
       {/* <Students/> */}
       {/* <StudentEligibility/> */}
-      {/* <HowItWorks/> */}
+      <HowItWorks/>
       <Articles/>
       <Testimonials/>
       {/* <FAQ/> */}

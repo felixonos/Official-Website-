@@ -168,4 +168,11 @@ font-weight: 400;
     font-weight: 900;
     line-height: 40px
    }
+   h2{
+    font-size: 20px;
+    line-height: 32px
+   }
+   h2 em::before,h1 em.typeTwo::before{
+    width: 50px;
+  }
 }

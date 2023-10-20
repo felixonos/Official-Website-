@@ -3,7 +3,6 @@
 import React from 'react'
 import {Container, Row, Col, Card,} from 'react-bootstrap';
 import shape from "../../../../public/assets/images/students/studentShape.svg";
-import stroke from "../../../../public/assets/images/students/studentAffordabelStroke.svg";
 import studenCard1 from "../../../../public/assets/images/students/studentStep1.svg";
 import studenCard2 from "../../../../public/assets/images/students/studentStep2.svg";
 import studenCard3 from "../../../../public/assets/images/students/studentStep3.svg";

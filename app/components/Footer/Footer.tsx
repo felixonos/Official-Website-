@@ -11,8 +11,7 @@ import { Container, Row , Col} from 'react-bootstrap'
 
 const Footer = () => {
   return (
-    <section>
-    <Container  className="footer">
+    <Container>
       <Row className="justify-content-between">
      <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
             <Image src={logo}  alt="Penaid logo"/>
@@ -54,7 +53,6 @@ const Footer = () => {
         </Col>
       </Row>
     </Container>
-    </section>
   );
 }
 

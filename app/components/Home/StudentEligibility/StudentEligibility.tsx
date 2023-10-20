@@ -1,6 +1,7 @@
 import React from 'react'
 import { Col, Container, Row } from 'react-bootstrap'
 import style from './StudentEligibilityNew.module.css'
+import someStyle from '../../common.module.css'
 
 const StudentEligibility = () => {
   return (
@@ -110,6 +111,11 @@ const StudentEligibility = () => {
             <img
               src="/assets/images/common/PensionEligibilityImage.svg"
               alt="PenImage"
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+              }}
             />
           </Col>
         </Row>

@@ -19,13 +19,13 @@ function WhyChooseUs() {
   return (
     <>
       <Container>
-        <Row>
+        <Row className={styles.rowMarginbottom}>
           <Col>
               <img src={shape} alt="Burst Icon" className="mb-3" />
           </Col>
             <Col xs={10} className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green} mb-4`}>WHY CHOOSE US?</div>
-                <h2>
+                <h2 className={`${styles.fwBolder} mt-2`}>
                     Here's why we are the ultimate choice for <em>affordable</em> pension loans
                 </h2>
             </Col>

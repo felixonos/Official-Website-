@@ -5,10 +5,11 @@
 .cardEffect:hover {
     transform: scale(1.02);
 }
-
 .rowMarginbottom{
     margin-bottom: 102px
 }
-
+.fwBolder{
+    font-weight: 900
+}
 
 

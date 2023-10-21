@@ -22,6 +22,10 @@ function LoanCalculator() {
     }
   }, [inputAmount]);
 
+  const onGetStarted = () => {
+    window.open('https://edu.penaid.co/#/auth/login', '_blank');
+  }
+
   const onAmountChange = (value: any) => {    
     setInputAmount(value);
     const numericValue = parseFloat(value);
@@ -118,7 +122,7 @@ function LoanCalculator() {
                 </Row>
                 <Row>
                   <Col className="d-flex">
-                    <Button className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started
+                    <Button onClick={onGetStarted} className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started
                     <Image src={forwardIcon} className="mt-1" alt=""/>
                     </Button>
                   </Col>

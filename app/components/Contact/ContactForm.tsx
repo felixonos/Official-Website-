@@ -14,6 +14,7 @@ const {
   contactFormTextArea,
   contactFormSubGroup,
   contactFormError,
+  formContainer,
 } = styles;
 
 const ContactForm: React.FC = () => {
@@ -56,10 +57,10 @@ const ContactForm: React.FC = () => {
   const { handleSubmit, isSubmitting } = formik;
 
   return (
-    <div className="container d-flex justify-content-center align-items-center mt-5">
+    <div className={`container d-flex justify-content-center align-items-center mt-5 ${formContainer}`}>
       <FormikProvider value={formik}>
         <Form className={` ${contactFormGroup}`} onSubmit={handleSubmit}>
-          <div className={`form-group${contactFormSubGroup}`}>
+          <div className={`form-group ${contactFormSubGroup}`}>
             <label htmlFor="firstName" className={contactFormLabel}>
               First Name
             </label>
@@ -76,7 +77,7 @@ const ContactForm: React.FC = () => {
             />
           </div>
 
-          <div className={`form-group${contactFormSubGroup}`}>
+          <div className={`form-group ${contactFormSubGroup}`}>
             <label htmlFor="lastName" className={contactFormLabel}>
               Last Name
             </label>
@@ -93,7 +94,7 @@ const ContactForm: React.FC = () => {
             />
           </div>
 
-          <div className={`form-group${contactFormSubGroup}`}>
+          <div className={`form-group ${contactFormSubGroup}`}>
             <label htmlFor="email" className={contactFormLabel}>
               Email
             </label>
@@ -110,7 +111,7 @@ const ContactForm: React.FC = () => {
             />
           </div>
 
-          <div className={`form-group${contactFormSubGroup}`}>
+          <div className={`form-group ${contactFormSubGroup}`}>
             <label htmlFor="message" className={contactFormLabel}>
               Message
             </label>
@@ -141,7 +142,7 @@ const ContactForm: React.FC = () => {
                   aria-hidden="true"
                 ></span>
               ) : (
-                "Submit"
+                "Send Message"
               )}
             </button>
           </div>

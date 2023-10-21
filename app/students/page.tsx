@@ -6,6 +6,7 @@ import PartnerSection from '../components/Student/Partners/Partners'
 import WhyChooseUs from '../components/Student/WhyChooseUs/WhyChooseUs'
 import HowItWorkSection from '../components/Student/HowItWorks/HowItWorkSection'
 import Subscription from '../components/Student/Subscribe/Subscription'
+import StudentEligibility from '../components/Home/StudentEligibility/StudentEligibility'
 const Students = () => {
   return (
    <main>
@@ -14,7 +15,7 @@ const Students = () => {
       <LoanCalculator/>
       <HowItWorkSection/>
       <WhyChooseUs/>
-      {/* <Eligibility/> */}
+      <StudentEligibility/>
       <Subscription/>  
     </main>
   )

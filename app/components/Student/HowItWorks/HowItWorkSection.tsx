@@ -24,7 +24,7 @@ function HowItWorkSection() {
   };
   return (
     <>
-      <Container className={styles.howItWorks}>
+      <Container>
           <Row className="text-center justify-content-center">
               <Col xs={12} md={2}>
                 <span className={`${styles.smallChip} justify-content-center mb-3 `}>HOW IT WORKS</span>
@@ -50,7 +50,7 @@ function HowItWorkSection() {
              <Col xs={12} md={6} className="mt-5">
                 <Container className={styles.stepsContainer}>
                   <Row className="gap-5">
-                    <Col className="gap-5 mb-5">
+                    <Col className={styles.columnsGap}>
                       <Row>
                         <Col xs={12} md={8} className="d-flex">
                           <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 1</span>
@@ -147,19 +147,22 @@ function HowItWorkSection() {
                     </Col>
                   </Row>
                 </Container>
-              <div className="d-flex mt-5">
-                <Button className={`${gbStyle.primaryButtonGradient} mb-5 penButton`}>
+              <div className={styles.buttomElement}>
+                <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} mb-5 mt-5 penButton`}>
                   Get a Loan in less than 5 minutes
                 </Button>
                 <a
                   onClick={scrollToLoanCalculator}
-                  className="mt-3 ms-3"
+                  className="ms-3 mt-5"
                 >
-                  Learn more
-                  <Image
-                    src={arrowIcon}
-                    alt=""
-                  />
+                  <span className="d-flex mt-3">
+                    Learn more
+                    <Image
+                      src={arrowIcon}
+                      alt=""
+                      className="mt-2"
+                    /> 
+                  </span>
                 </a>
               </div>
              </Col>

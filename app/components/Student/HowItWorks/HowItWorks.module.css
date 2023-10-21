@@ -21,3 +21,11 @@
     font-weight: 700;
     line-height: 72px;   
 }
+.buttomElement{
+  display: flex;  
+  position: relative;
+  top: 4rem; 
+}
+.columnsGap{
+  margin-bottom: 6rem;  
+}

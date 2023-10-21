@@ -21,3 +21,17 @@
   font-weight: 500;
   line-height: normal; 
 }
+.stroke {
+	position: relative;
+	display: inline-block;
+}
+.stroke::before {
+	content: ' ';
+	position: absolute;
+	bottom: -5px;
+	left: 0;
+	width: 200px;
+	height: 20px;
+	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+	background-position: bottom center;
+}

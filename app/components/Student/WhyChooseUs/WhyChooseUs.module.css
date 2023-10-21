@@ -8,8 +8,26 @@
 .rowMarginbottom{
     margin-bottom: 102px
 }
+.mainContent{
+  margin-top: 64px;  
+}
 .fwBolder{
     font-weight: 900
+}
+.stroke {
+	position: relative;
+	display: inline-block;
+}
+
+.stroke::before {
+	content: ' ';
+	position: absolute;
+	bottom: -5px;
+	left: 0;
+	width: 200px;
+	height: 20px;
+	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+	background-position: bottom center;
 }
 
 

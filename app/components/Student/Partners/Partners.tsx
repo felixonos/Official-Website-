@@ -1,8 +1,6 @@
 "use client";
 import React, { useState } from "react";
 import styles from "./Partners.module.css";
-import Image from "next/image";
-import stroke from "../../../../public/assets/images/students/studentAffordabelStroke.svg";
 import UniversityList from "./UniversityList";
 import Universities from "./Universities";
 import { Card, Col, Container, Row } from "react-bootstrap";
@@ -38,7 +36,7 @@ function PartnerSection() {
             </Row>
             <div className="d-flex justify-content-center">
               <h2 className={styles.ourPartnerHeaderTxt}>
-                Now you can touch your  dreams. We are<br/>
+                Now you can touch your <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are<br/>
                 partners with leading institutions.
               </h2>
             </div>

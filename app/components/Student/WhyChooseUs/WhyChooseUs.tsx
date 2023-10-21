@@ -17,7 +17,7 @@ import styles from "./WhyChooseUs.module.css";
 function WhyChooseUs() {
   return (
     <>
-      <Container>
+      <Container className={styles.mainContent}>
         <Row className={styles.rowMarginbottom}>
           <Col>
               <Image src={shape} alt="Burst Icon" className="mb-3" />
@@ -25,14 +25,14 @@ function WhyChooseUs() {
             <Col xs={10} className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
                 <h2 className={`${styles.fwBolder} mt-3`}>
-                    Here's why we are the ultimate choice for affordable pension loans
+                    Here's why we are the ultimate choice for <span className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</span> pension loans
                 </h2>
             </Col>
             <Col>
             </Col>
         </Row>
 
-        <Row className="justify-content-center gap-4">
+        <Row className="justify-content-center  gap-4">
           <Col md={5} xs={12} className="mb-md-4 flex-grow-1">
             <Card className={`${styles.cardEffect}  h-100 rounded-4 border-0`}>
               <Card.Body className="p-3 p-md-4">

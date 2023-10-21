@@ -7,7 +7,7 @@ function Subscription() {
   return (
     <>
       <Container className={styles.neverMissUpdateSection}>
-            <Row className="text-center justify-content-center">
+            <Row className="text-center justify-content-center mt-5">
               <Col xs={10} md={5}>
                 <span className={styles.sectionTitle}>
                   Never miss an update from us!
@@ -15,28 +15,31 @@ function Subscription() {
               </Col>
             </Row>
             <Row  className="text-center justify-content-center">
-              <Col xs={10} md={4}>
+              <Col xs={10} md={4} className="mt-3">
               <span className={gbStyle.subtitleText}>
                 Subscribe to our newsletter to get occasional emails from us about
                 our new offerings.
               </span>
               </Col>
             </Row>
-            <Row  className="text-center justify-content-center">
-              <Col xs={10} md={5}>
-              <InputGroup className="mb-3">
-                <Form.Control
-                  className={styles.inputControl}
-                  placeholder="Enter your email address here"
-                  aria-label="Recipient's username"
-                  aria-describedby="basic-addon2"
-                />
-                <Button className={`${gbStyle.primaryButtonGradient} penButton`} variant="outline-secondary" id="button-addon2">
-                  Button
-                </Button>
-              </InputGroup>
-              </Col>
-            </Row>
+            <div className="container mt-5 text-center justify-content-center">
+                <Row className="text-center justify-content-center">
+                  <Col xs={12} md={5}  className="d-flex text-center justify-content-center">
+                       <InputGroup className="mb-3">
+                          <Form.Control
+                           className={styles.inputControl}
+                            aria-label="Recipient's username"
+                            aria-describedby="basic-addon2"
+                            placeholder="Enter your email address here"
+                          />
+                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} penButton btn-block mt-1`} variant="outline-secondary" id="button-addon2">
+                          Subscribe
+                        </Button>
+                      </InputGroup>
+                  </Col>
+                </Row>
+            </div>
+            
       </Container>
     </>
   );

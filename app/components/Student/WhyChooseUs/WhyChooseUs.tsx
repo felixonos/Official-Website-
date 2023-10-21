@@ -11,7 +11,6 @@ import studenCard4 from "../../../../public/assets/images/students/studentStep4.
 import studenCard5 from "../../../../public/assets/images/students/studentStep4.svg";
 import waveIcon from "../../../../public/assets/images/students/studentWYCUWave.svg";
 import commonStyle from '../../common.module.css'
-
 import Image from "next/image";
 import styles from "./WhyChooseUs.module.css";
 
@@ -21,12 +20,12 @@ function WhyChooseUs() {
       <Container>
         <Row className={styles.rowMarginbottom}>
           <Col>
-              <img src={shape} alt="Burst Icon" className="mb-3" />
+              <Image src={shape} alt="Burst Icon" className="mb-3" />
           </Col>
             <Col xs={10} className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
                 <h2 className={`${styles.fwBolder} mt-3`}>
-                    Here's why we are the ultimate choice for <em>affordable</em> pension loans
+                    Here's why we are the ultimate choice for affordable pension loans
                 </h2>
             </Col>
             <Col>

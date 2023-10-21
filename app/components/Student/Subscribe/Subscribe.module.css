@@ -1,0 +1,19 @@
+.sectionTitle{
+    color: #32312F;
+    text-align: center;
+    font-family: Satoshi;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 80px;
+    letter-spacing: -1.92px;  
+}
+.inputControls{
+    display: flex;
+    padding: 12px 12px 12px 32px;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 50px;
+    border: 1px solid #CCCCCB;  
+}

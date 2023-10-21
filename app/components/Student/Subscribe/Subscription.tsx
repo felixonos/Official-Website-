@@ -1,28 +1,42 @@
 import React from "react";
 import styles from "./Subscribe.module.css";
-import { Container } from "react-bootstrap";
+import { Button, Col, Container, Form, InputGroup, Row } from "react-bootstrap";
+import gbStyle from "../../common.module.css";
 
 function Subscription() {
   return (
     <>
       <Container className={styles.neverMissUpdateSection}>
-        <div className={styles.subscribeSection}>
-          <div className={styles.subHeaders}>
-            <span className={styles.sectionHeader}>
-              Never miss an update from us!
-            </span>
-            <span className={styles.sectionSmTx}>
-              Subscribe to our newsletter to get occasional emails from us about
-              our new offerings.
-            </span>
-            <form action="">
-              <div className={styles.formGroup}>
-                <input type="text" placeholder="Enter your email address here" className={styles.formControls} />
-                <button className={styles.subscribeBtn}>Subscribe</button>
-              </div>
-              </form>
-            </div>             
-        </div>
+            <Row className="text-center justify-content-center">
+              <Col xs={10} md={5}>
+                <span className={styles.sectionTitle}>
+                  Never miss an update from us!
+                </span>
+              </Col>
+            </Row>
+            <Row  className="text-center justify-content-center">
+              <Col xs={10} md={4}>
+              <span className={gbStyle.subtitleText}>
+                Subscribe to our newsletter to get occasional emails from us about
+                our new offerings.
+              </span>
+              </Col>
+            </Row>
+            <Row  className="text-center justify-content-center">
+              <Col xs={10} md={5}>
+              <InputGroup className="mb-3">
+                <Form.Control
+                  className={styles.inputControl}
+                  placeholder="Enter your email address here"
+                  aria-label="Recipient's username"
+                  aria-describedby="basic-addon2"
+                />
+                <Button className={`${gbStyle.primaryButtonGradient} penButton`} variant="outline-secondary" id="button-addon2">
+                  Button
+                </Button>
+              </InputGroup>
+              </Col>
+            </Row>
       </Container>
     </>
   );

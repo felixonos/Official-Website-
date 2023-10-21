@@ -59,6 +59,9 @@
   font-weight: 500;
   line-height: 24px;
 }
+.fontSixTeen.lightGreBg{
+  color: var(--penaid-grey-g-60, #BFBFBF);
+}
 .titleChipSmall{
   display: flex;
   padding: 12px 20px;

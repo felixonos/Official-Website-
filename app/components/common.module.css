@@ -44,6 +44,33 @@
   display: inline;
 
 }
+.fontFourTeen{
+  color: #494846;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.fontSixTeen{
+  color:  #494846;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+.titleChipSmall{
+  display: flex;
+  padding: 12px 20px;
+  align-items: center;
+  color:  #32312F;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border-radius: 32px;
+  background:  #F7F7F7;
+}
 
 .titleChip.green {
   color: var(--penaid-green-g-300, #54C174);
@@ -59,6 +86,14 @@ background: var(--penaid-green-g-50, #EEF9F1);
 .titleChip.orange{
   color: var(--penaid-orange-o-300, #FFA500);
   background: var(--penaid-orange-o-50, #FFF6E6);
+}
+
+.subtitleText{
+  color:  #494846;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
 }
 
 .greyContainer{

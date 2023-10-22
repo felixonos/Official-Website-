@@ -1,6 +1,5 @@
 .smallTitle{
     color:  #494846;
-    font-family: Satoshi;
     font-size: 12px;
     font-style: normal;
     font-weight: 500;
@@ -18,11 +17,16 @@
 }
 .formInput{
     display: flex;
-    width: 257px;
     padding: 18px 20px;
     align-items: center;
     gap: 8px; 
     border-radius: 12px;
     border: 1px solid  #EFEFEE;
     background:  #F7F7F7; 
+}
+.calculatorCard{
+    background: #F7F7F7;  
+}
+.content{
+    padding: 172px 40px 149px 40px;  
 }

@@ -1,14 +1,5 @@
-.ourPartnerHeader{
-  border-radius: 20px;
-  background:  #FFF6E6;
-  color:  #FFA500;
-  font-weight: 500;
-  line-height: normal;
-  letter-spacing: 3.36px;
-}
 .formInput{
   display: flex;
-  width: 1001px;
   padding: 16px 24px;
   align-items: center;
   gap: 8px;
@@ -21,4 +12,18 @@
   font-style: normal;
   font-weight: 500;
   line-height: normal; 
+}
+.stroke {
+	position: relative;
+	display: inline-block;
+}
+.stroke::before {
+	content: ' ';
+	position: absolute;
+	bottom: -5px;
+	left: 0;
+	width: 200px;
+	height: 20px;
+	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+	background-position: bottom center;
 }

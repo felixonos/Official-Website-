@@ -1,131 +1,19 @@
-
-@media (max-width: 768px) {
-   .imgSection{
-    width: 100%;
-    display: flex !important;
-    flex-direction: column !important;
-   } 
-   .imgPart{
-    border-radius: 1rem;
-    width: 100%;  
-  }
-  .singleImage1{
-    width: 100% !important;
-  }
-  .singleImage{
-    width: 100% !important;
-  }
+.addOnStyleCOO{
+    border-radius: 24px;
+    background:  #32312F; 
+    color: #fff; 
 }
-.teamMcontents{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 62px;
-    position: relative;
-    top: 780px;
+.addOnStyleCEO{
+    border-radius: 24px;
+    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
+    background: var(--penaid-grey-g-20, #F7F7F7);  
 }
-.btnHeader{
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 20px;
-    background: var(--penaid-grey-g-20, #F7F7F7);
-    color: var(--penaid-grey-g-500, #61605F);
-    text-align: center;
-    font-family: "Satoshi light";
-    font-size: 14px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;
-    letter-spacing: 3.36px;
-
+.addOnStyleCTO{
+    border-radius: 24px;
+    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
+    background: var(--penaid-grey-g-20, #F7F7F7);  
 }
-.imgSection{
-    display: flex;
-    align-items: flex-start;
-    flex-direction: row;
-    gap: 27px;  
-    position: relative;
-    top: 62px;
-}
-.singleImage1{
-    display: flex;
-    width: 436px;
-    padding: 24px;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 24px;
+.cooCardStyle{
     border-radius: 16px;
-    background: var(--penaid-grey-g-20, #F7F7F7); 
-}
-.singleImage{
-    display: flex;
-    width: 436px;
-    padding: 24px;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 24px;
-}
-.btnImg1{
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 24px;
-    background: var(--penaid-grey-g-900, #32312F);
-}
-.btnImg2{
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 24px;
-    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
-    background: var(--penaid-grey-g-20, #F7F7F7);
-    color: var(--penaid-grey-g-500, #61605F);
-    text-align: center;
-    font-family: "Satoshi light";
-    font-size: 14px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;
-    letter-spacing: 3.36px;
-}
-.btnImg3{
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 24px;
-    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
-    background: var(--penaid-grey-g-20, #F7F7F7);
-    color: var(--penaid-grey-g-500, #61605F);
-    text-align: center;
-    font-family: "Satoshi light";
-    font-size: 14px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;
-    letter-spacing: 3.36px;
-}
-.singleImageTxtBtn{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-}
-.imgTxt1{
-    color: var(--penaid-grey-g-700, #494846);
-    text-align: center;
-    font-family: "Satoshi medium";
-    font-size: 24px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;
-}
-.imgPart{
-  border-radius: 1rem;  
+    background: var(--penaid-grey-g-20, #F7F7F7);  
 }

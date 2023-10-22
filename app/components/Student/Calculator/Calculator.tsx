@@ -1,10 +1,9 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
 import Image from "next/image";
-import { Button, Card, Form } from "react-bootstrap";
-import { Container, Col, Row } from "react-bootstrap";
+import { Button, Card } from "react-bootstrap";
+import {  Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 import pieChart from "../../../../public/assets/images/students/hero-pie-chart.svg";
 import forwardIcon from "../../../../public/assets/images/students/calculator-btn-icon-ion_arrow-forward.svg";
@@ -23,7 +22,11 @@ function LoanCalculator() {
     }
   }, [inputAmount]);
 
-  const onAmountChange = (value: any) => {
+  const onGetStarted = () => {
+    window.open('https://edu.penaid.co/#/auth/login', '_blank');
+  }
+
+  const onAmountChange = (value: any) => {    
     setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
@@ -36,22 +39,31 @@ function LoanCalculator() {
   };
   return (
     <>
-      <Row id="LonCalculator" className={styles.mainSection}>
-        <Col xs={12} md={6}>
+    <Card className={`${styles.calculatorCard} w-100 mt-5 mb-5 rounded-0`}>
+    <Row id="LonCalculator" className={`${styles.content} mt-2 d-flex justify-content-center`}>
+        <Col xs={12} md={6} className="mt-5">
           <div className={styles.details}>
-            <button className={styles.btnDetails}>Calculator</button>
-            <h1 className={`${styles.calDetailsLgTxt} text-md`}>
-              We do the heavy maths for you
-            </h1>
-            <span className={`${styles.calDetailsSmTxt} text-md`}>
-              Quickly calculate how much you are able to access with our
-              calculator. This doesn’t determine how much we give you
-              eventually.
-            </span>
+            <Row className="mt-5">
+              <Col xs={12} md={4}>
+              <span className={`${gbStyle.titleChip} ${gbStyle.grey}`}>Calculator</span>
+              </Col>
+              <Col xs={12} md={9}>
+              <h2 className={`${styles.calDetailsLgTxt} text-md text-start mt-3`}>
+                We do the heavy maths for you
+              </h2>
+              </Col>
+              <Col xs={12} md={9}>
+              <span className={`${gbStyle.subtitleText} text-md fw-light`}>
+                Quickly calculate how much you are able to access with our
+                calculator. This doesn’t determine how much we give you
+                eventually.
+              </span>
+              </Col>
+            </Row>
           </div>
         </Col>
-        <Col xs={12} md={6}>
-          <Card>
+        <Col xs={12} md={6} className="mt-5">
+          <Card className="p-4 rounded-4"> 
             <Row className="d-flex text-center justify-content-center">
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.subtitleText} fw-bold`}>Loan Calculator</span>
@@ -68,7 +80,7 @@ function LoanCalculator() {
                 <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                 <ul>
                   <li className="list-group-item">
-                    <input
+                    <input                      
                       className="form-check-input me-1"
                       type="checkbox"
                       value=""
@@ -92,6 +104,7 @@ function LoanCalculator() {
                   </Col>
                   <Col xs={12} md={8} className="mt-3 mb-3">
                   <input
+                      onChange={(e)=> onAmountChange(e.target.value)}
                       placeholder="Enter an amount"
                       className={styles.formInput}
                       type="text"
@@ -104,23 +117,31 @@ function LoanCalculator() {
                     <span className={styles.smallTitle}>You can get a loan up to</span>
                   </Col>
                   <Col xs={12} md={10} className="mb-3">
-                  <span className={styles.amountStyle}>₦1,500,000</span>
+                  <span className={styles.amountStyle}>{`₦${calculateValue}`}</span>
                   </Col>
                 </Row>
                 <Row>
-                  <Col>
-                    <Button className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started</Button>
-                    <Image src={forwardIcon} alt=""/>
+                  <Col className="d-flex">
+                    <Button onClick={onGetStarted} className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started
+                    <Image src={forwardIcon} className="mt-1" alt=""/>
+                    </Button>
                   </Col>
                 </Row>
               </Col>
-              <Col>
-                <Image src={pieChart} alt="" />
+              <Col className="mt-5">
+                  <object
+                    data="/assets/images/students/hero-pie-chart.svg"
+                    type="image/svg+xml"
+                    ref={svgRef}
+                  >
+                </object>
               </Col>
             </Row>
           </Card>
         </Col>
-      </Row>
+    </Row>
+    </Card>
+      
     </>
   );
 }

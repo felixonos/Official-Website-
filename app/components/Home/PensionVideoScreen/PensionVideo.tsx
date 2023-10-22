@@ -39,18 +39,22 @@ const PensionVideo = () => {
           </p>
 
 
+          <Row className='d-flex justify-content-start gap-3 mt-4'>
 
-          <div className='d-flex justify-content-start gap-3 mt-4'>
+            <Col xs={12} md={6}>
           <Button className={`${gbStyle.primaryButtonGradient} penButton`}>
           Get a Loan in less than 5 minutes
           </Button>
+            </Col>
 
-
-              <div  className="align-self-center">
+              <Col xs={12} md={5}>
+              <div  className="align-self-center mt-3">
                 <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
                 <span > Play Testimonial Video</span>
               </div>
-          </div>
+              </Col>
+
+          </Row>
 
 
         </Col>

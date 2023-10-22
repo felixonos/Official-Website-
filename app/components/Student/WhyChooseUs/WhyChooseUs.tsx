@@ -22,14 +22,10 @@ function WhyChooseUs() {
               <Image src={shape} alt="Burst Icon" className="mb-3" />
           </Col>
             <Col xs={10} className="text-center">
+              
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
-<<<<<<< HEAD
                 <h2 className={`${styles.fwBolder} mt-3`}>
                     Here's why we are the ultimate choice for <span className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</span> pension loans
-=======
-                <h2 className={`${styles.fontDetails} mt-3 mx-auto`}>
-                    Here's why we are the ultimate choice for <em>affordable</em> pension loans
->>>>>>> 254f5d0f9a5ae33f9428d0403e039b1581dfa93c
                 </h2>
             </Col>
             <Col>

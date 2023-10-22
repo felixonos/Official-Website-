@@ -3,7 +3,6 @@
 import React from 'react'
 import {Container, Row, Col, Card,} from 'react-bootstrap';
 import shape from "../../../../public/assets/images/students/studentShape.svg";
-import stroke from "../../../../public/assets/images/students/studentAffordabelStroke.svg";
 import studenCard1 from "../../../../public/assets/images/students/studentStep1.svg";
 import studenCard2 from "../../../../public/assets/images/students/studentStep2.svg";
 import studenCard3 from "../../../../public/assets/images/students/studentStep3.svg";
@@ -24,8 +23,13 @@ function WhyChooseUs() {
           </Col>
             <Col xs={10} className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
+<<<<<<< HEAD
                 <h2 className={`${styles.fwBolder} mt-3`}>
                     Here's why we are the ultimate choice for <span className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</span> pension loans
+=======
+                <h2 className={`${styles.fontDetails} mt-3 mx-auto`}>
+                    Here's why we are the ultimate choice for <em>affordable</em> pension loans
+>>>>>>> 254f5d0f9a5ae33f9428d0403e039b1581dfa93c
                 </h2>
             </Col>
             <Col>

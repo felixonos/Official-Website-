@@ -1,9 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
-import styles from "./Contact.module.css";
+import styles from "./ContactHeading.module.css";
 const { contactheaderh1, contactheaderp, imageIcon, mainContainerContact } = styles;
 
-import Image from "next/image";
 const ContactHeading = () => {
   return (
     <>

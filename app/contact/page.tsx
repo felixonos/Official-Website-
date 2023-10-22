@@ -1,5 +1,5 @@
 import React from 'react'
-import ContactHeading from '../components/Contact/ContactHeading';
+import ContactHeading from '../components/Contact/ContactHeading/ContactHeading';
 import "./../font.css"
 import ContactForm from '../components/Contact/ContactForm';
 import ContactStaticMap from '../components/Contact/ContactStaticMap';

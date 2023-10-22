@@ -1,13 +1,21 @@
 import React from "react";
-import styles from "./Contact.module.css";
-import facebook from "../../../public/assets/images/socials/facebook.svg";
-import linkedin from "../../../public/assets/images/socials/linkedin.svg";
-import instagram from "../../../public/assets/images/socials/instagram.svg";
-import twitter from "../../../public/assets/images/socials/twitter.svg";
+import styles from "./ContactFooter.module.css";
+import facebook from "../../../../public/assets/images/socials/facebook.svg";
+import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
+import instagram from "../../../../public/assets/images/socials/instagram.svg";
+import twitter from "../../../../public/assets/images/socials/twitter.svg";
 import Image from "next/image";
 
-const { footerHeader, socialIcons, socialIcon, footerBody, footerBody2, social, sectionCt } =
-  styles;
+const {
+  footerHeader,
+  socialIcons,
+  socialIcon,
+  footerBody,
+  footerBody2,
+  social,
+  sectionCt,
+  social2,
+} = styles;
 const ContactFooter = () => {
   return (
     <section className={sectionCt}>
@@ -29,13 +37,13 @@ const ContactFooter = () => {
             </div>
           </div>
         </div>
-        <div className={`col-sm-3 ${social}`}>
+        <div className={`col-sm-2 ${social}`}>
           <h2 className={`${footerHeader}`}>Lagos Office</h2>
           <p className={footerBody}>10, Bode Thomas Street, Surulere, Lagos Nigeria</p>
 
           <p className={`${footerBody} mt-2`}>08137671037</p>
         </div>
-        <div className={`col-sm-3 ${social}`}>
+        <div className={`col-sm-4 ${social} ${social2}`}>
           <h2 className={`${footerHeader}`}>Oyo Office</h2>
           <p className={footerBody2}>
             3B, Aare Avenue, Opp Mosh Pharmacy New Bodija, Ibadan, Oyo, Nigeria.

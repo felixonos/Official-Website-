@@ -10,8 +10,10 @@ import Step13con from "../../../../public/assets/images/students/studentStep3.sv
 import Step14con from "../../../../public/assets/images/students/studentStep4.svg";
 import styles from "./HowItWorks.module.css";
 import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
+import gbStyle from "../../common.module.css";
 
 import Image from "next/image";
+import  Button  from "react-bootstrap/Button";
 
 function HowItWorkSection() {
   const scrollToLoanCalculator = () => {
@@ -22,131 +24,149 @@ function HowItWorkSection() {
   };
   return (
     <>
-      <Container className={styles.howItWorks}>
-        <div className={styles.howItWorksSection}>
-          <Row>
-            <div className={styles.btnTextSection}>
-              <button className={styles.howItWorksBtn}>HOW IT WORKS</button>
-              <span className={styles.howItWorksTxt}>
-                Get a loan in 4 simple steps
-              </span>
-            </div>
+      <Container>
+          <Row className="text-center justify-content-center">
+              <Col xs={12} md={2}>
+                <span className={`${styles.smallChip} justify-content-center mb-3 `}>HOW IT WORKS</span>
+              </Col>
           </Row>
-
-         
-          {/* <div className={styles.hwItWkMainSection}> */}
+          <Row className="text-center justify-content-center mb-5">
+            <Col xs={12} md={8} className="mb-5">
+                <span className={`${styles.bgHeader} mb-5`}>
+                  Get a loan in 4 simple steps
+                </span>
+              </Col>
+          </Row>
           <Row>
              <Col xs={12} md={6}>
                 <div className={styles.leftImgsc}>
-                  <Image className={styles.leftImg} src={StudentLadypix} alt="" />
+                  <Image className={styles.leftImg} 
+                   style={{
+                    width: '100%',
+                  }}
+                  src={StudentLadypix} alt="" />
                 </div>
              </Col> 
-             <Col xs={12} md={6}>
-             <div className={styles.loanSteps}>
-              <div className={styles.steps}>
+             <Col xs={12} md={6} className="mt-5">
                 <Container className={styles.stepsContainer}>
-                  <Row className={styles.stepsRow}>
-                    <Col className={styles.stepsCol}>
-                      <div className={styles.stepsDetails}>
-                        <div className={styles.step}>
-                          <span className={styles.stepsOne}>STEP 1</span>
-                          <div className={styles.svgIcon}>
-                            <Image src={Step1Icon} alt="" />
-                          </div>
-                        </div>
-                        <div className={styles.stepOneInst}>
-                          <span className={styles.stepTxtLg}>
-                            Fill in your pension and loan details
-                          </span>
-                          <span className={styles.stepTxtSm}>
-                            Tell us your monthly pension and choose the loan
-                            structure.
-                          </span>
-                        </div>
-                      </div>
+                  <Row className="gap-5">
+                    <Col className={styles.columnsGap}>
+                      <Row>
+                        <Col xs={12} md={8} className="d-flex">
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 1</span>
+                        </Col>
+                      </Row>
+                      <Row>
+                      <Col xs={12} md={4}>
+                          <Image src={Step1Icon} alt="" />
+                      </Col>
+                      </Row>
+                      <Row>
+                        <span className={gbStyle.fontSixTeen}>
+                          Fill in your pension and loan details
+                        </span>
+                      </Row> 
+                      <Row>
+                        <span className={`${gbStyle.p1}`}>
+                          Tell us your monthly pension and choose the loan
+                          structure.
+                        </span>
+                      </Row>    
                     </Col>
-                    <Col className={styles.stepScol}>
-                      <div className={styles.stepsDetails}>
-                        <div className={styles.step}>
-                          <span className={styles.stepsOne}>STEP 2</span>
-                          <div className={styles.svgIcon}>
-                            <Image src={Step12con} alt="" />
-                          </div>
-                        </div>
-                        <div className={styles.stepOneInst}>
-                          <span className={styles.stepTxtLg}>
-                            Fill in your details and documentation
-                          </span>
-                          <span className={styles.stepTxtSm}>
-                            Fill out all your details and upload your documents.
-                          </span>
-                        </div>
-                      </div>
+                    <Col className="gap-5">
+                      <Row>
+                        <Col  xs={12} md={8}>
+                        <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 2</span>
+                        </Col>
+                      </Row>  
+                      <Row>
+                        <Col  xs={12} md={4}>
+                          <Image src={Step12con} alt="" />
+                        </Col>
+                      </Row>  
+                      <Row>
+                      <span className={gbStyle.fontSixTeen}>
+                        Fill in your details and documentation
+                      </span>
+                      </Row>
+                      <Row>
+                        <span className={`${gbStyle.p1}`}>
+                          Fill out all your details and upload your documents.
+                        </span>
+                      </Row>
                     </Col>
                   </Row>
-                  <Row className={styles.stepsRow}>
-                    <Col className={styles.stepsCol}>
-                      <div className={styles.stepsDetails}>
-                        <div className={styles.step}>
-                          <span className={styles.stepsOne}>STEP 3</span>
-                          <div className={styles.svgIcon}>
-                            <Image src={Step13con} alt="" />
-                          </div>
-                        </div>
-                        <div className={styles.stepOneInst}>
-                          <span className={styles.stepTxtLg}>
-                            Register modes of payment
-                          </span>
-                          <span className={styles.stepTxtSm}>
+                  <Row className="gap-5">
+                    <Col className="gap-5">
+                      <Row>
+                        <Col xs={12} md={8}>
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 3</span>
+                        </Col>
+                      </Row>
+                      <Row>
+                        <Col xs={12} md={4}>
+                         <Image src={Step13con} alt="" />
+                        </Col>
+                      </Row>
+                       <Row>
+                        <span className={gbStyle.fontSixTeen}>
+                          Register modes of payment
+                        </span>
+                        </Row>   
+                        <Row>
+                          <span className={`${gbStyle.p1}`}>
                             After your loan gets approved in principle, verify
                             your mode of repayment.
                           </span>
-                        </div>
-                      </div>
+                        </Row>
+                          
                     </Col>
-                    <Col className={styles.stepsCol}>
-                      <div className={styles.stepsDetails}>
-                        <div className={styles.step}>
-                          <span className={styles.stepsOne}>STEP 4</span>
-                          <div className={styles.svgIcon}>
-                            <Image src={Step14con} alt="" />
-                          </div>
-                        </div>
-                        <div className={styles.stepOneInst}>
-                          <span className={styles.stepTxtLg}>
+                    <Col className="gap-5">
+                      <Row>
+                        <Col xs={12} md={8}>
+                          <span className={`${gbStyle.fontSixTeene} ${styles.lightGreBg}`}>STEP 4</span>
+                        </Col>
+                      </Row>
+                      <Row>
+                        <Col xs={12} md={4}>
+                          <Image src={Step14con} alt="" />
+                        </Col>
+                      </Row>
+
+                      <Row>
+                        <span className={gbStyle.fontSixTeen}>
                             Loan Approved & Disbursed
-                          </span>
-                          <span className={styles.stepTxtSm}>
-                            Your loan gets approved and disbursed after
-                            verification of your repayment method.
-                          </span>
-                        </div>
-                      </div>
+                        </span>
+                      </Row>
+                      <Row>
+                        <span className={`${gbStyle.p1}`}>
+                          Your loan gets approved and disbursed after
+                          verification of your repayment method.
+                        </span>
+                      </Row>
                     </Col>
                   </Row>
                 </Container>
-              </div>
-              <div className={styles.getLoanStepsBtn}>
-                <button className={styles.getLoanBtn}>
+              <div className={styles.buttomElement}>
+                <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} mb-5 mt-5 penButton`}>
                   Get a Loan in less than 5 minutes
-                </button>
+                </Button>
                 <a
                   onClick={scrollToLoanCalculator}
-                  className={styles.learnMore}
+                  className="ms-3 mt-5"
                 >
-                  Learn more
-                  <Image
-                    className={styles.learnMoreIcon}
-                    src={arrowIcon}
-                    alt=""
-                  />
+                  <span className="d-flex mt-3">
+                    Learn more
+                    <Image
+                      src={arrowIcon}
+                      alt=""
+                      className="mt-2"
+                    /> 
+                  </span>
                 </a>
               </div>
-            </div>
              </Col>
           </Row>  
-          {/* </div> */}
-        </div>
       </Container>
     </>
   );

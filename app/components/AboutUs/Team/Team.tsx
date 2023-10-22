@@ -26,9 +26,7 @@ function Team() {
                 <span className={styles.imgTxt1}>Akinola Sowemimo</span>
                 </Card.Text>
               </Card.Body>
-              <Col xs={12} md={11} className="d-flex text-center justify-content-center">
-                <Card.Img variant="top" className="d-flex justify-content-center" src="/assets/images/aboutus/aboutusImg5.svg" />
-              </Col>
+              <Card.Img variant="top" className="p-2 rounded-4" src="/assets/images/aboutus/aboutusImg5.svg" />
               </Card>
             </Col>
 

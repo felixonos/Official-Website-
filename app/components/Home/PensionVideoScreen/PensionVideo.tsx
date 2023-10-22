@@ -39,12 +39,9 @@ const PensionVideo = () => {
           </p>
 
 
-          <Row className='d-flex justify-content-start gap-3 mt-4'>
-
+          <Row className='d-flex gap-3 mt-4'>
             <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} penButton`}>
-          Get a Loan in less than 5 minutes
-          </Button>
+                <Button className={`${gbStyle.primaryButtonGradient} penButton`}> Get a Loan in less than 5 minutes </Button>
             </Col>
 
               <Col xs={12} md={5}>

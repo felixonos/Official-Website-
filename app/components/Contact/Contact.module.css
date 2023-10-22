@@ -4,7 +4,6 @@
   line-height: 32px;
 }
 
-
 .contactheaderh1 {
   font-size: 56px;
   font-weight: 900;
@@ -127,10 +126,67 @@
   margin-bottom: 5px; */
 }
 
-.formContainer{
+.formContainer {
   padding-top: 25px;
 }
 
+.socialIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: #efefee;
+  margin-right: 5px;
+}
+/* .socialIcons {
+  width: 120px;
+  height: 24px;
+  gap: 8px;
+} */
+
+.footerBody {
+  width: 200px;
+  /* height: 24px; */
+  color: #494846;
+  font-family: Satoshi;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+.footerBody2 {
+  width: 292px;
+  /* height: 24px; */
+  color: #494846;
+  font-family: Satoshi;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+.footerHeader {
+  font-family: "Satoshi bold";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #3c3b39;
+}
+.social {
+  /* width: 200px; */
+  height: 188px;
+  top: 1164px;
+  left: 40px;
+  gap: 72px;
+}
+
+.sectionCt {
+  min-height: 200px;
+  margin-top: 60px;
+}
 /* media  queries */
 @media screen and (max-width: 700px) {
   /* Your CSS rules for mobile screens go here */
@@ -186,5 +242,66 @@
     padding: 40px, 43px, 65px, 40px;
     border-radius: 16px;
     margin-bottom: 110px;
+  }
+  .socialIcon {
+    width: 18.41px;
+    height: 18.42px;
+    top: 0.79px;
+    left: 0.79px;
+  }
+
+  .footerBody {
+    width: 200px;
+    /* height: 24px; */
+    color: #494846;
+    font-family: Satoshi;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.9px;
+    letter-spacing: 0em;
+    text-align: left;
+  }
+  .footerBody2 {
+    width: 292px;
+    /* height: 24px; */
+    color: #494846;
+    font-family: Satoshi;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.9px;
+    letter-spacing: 0em;
+    text-align: left;
+  }
+
+  .footerHeader {
+    font-family: "Satoshi bold";
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.9px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #3c3b39;
+  }
+  .social {
+    /* width: 200px; */
+    /* height: 188px; */
+    /* top: 1164px; */
+    /* left: 40px;
+    gap: 72px; */
+
+    width: 304px;
+    height: 111px;
+    gap: 12px;
+  }
+
+  /* .socialIcons {
+    width: Hug (104px);
+    height: Hug (20px);
+    gap: 8px;
+  } */
+
+  .sectionCt {
+    min-height: 200px;
+    margin-top: 0px;
   }
 }

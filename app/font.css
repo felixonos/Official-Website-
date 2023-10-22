@@ -1,4 +1,10 @@
 @font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/Satoshi-Medium.woff2') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
   font-family: 'Satoshi medium';
   src: url('./fonts/Satoshi-Medium.woff2') format('opentype');
   font-weight: normal;

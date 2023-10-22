@@ -4,12 +4,14 @@ import "./../font.css"
 import ContactForm from '../components/Contact/ContactForm';
 import ContactStaticMap from '../components/Contact/ContactStaticMap';
 import ContactInforSlider from '../components/Contact/ContactInforSlider';
+import ContactFooter from '../components/Contact/ContactFooter';
 
 const Contact = () => {
   return (
     <main>
       <ContactHeading/>
     <ContactInforSlider/>
+    <ContactFooter/>
     <br/>
     </main>
   );

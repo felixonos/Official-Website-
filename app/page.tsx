@@ -19,9 +19,9 @@ export default function Home() {
     {/* <Calculator/> */}
      <Pensioners/>
       <PentionerEligibility/>
-      {/* <Students/> */}
-      {/* <StudentEligibility/> */}
-      <HowItWorks/>
+      <Students/>
+      <StudentEligibility/>
+      {/* <HowItWorks/> */}
       <Articles/>
       <Testimonials/>
       {/* <FAQ/> */}

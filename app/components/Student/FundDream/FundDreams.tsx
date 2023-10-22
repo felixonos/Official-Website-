@@ -25,8 +25,8 @@ export const FundDreams = () => {
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
                   <Col xs={10} md={6}>
-                  <span className={`${gbStyle.titleChipSmall} p-xs-1 text-center`}>
-                    Get affordable loans like never before!
+                  <span className={`${gbStyle.titleChipSmall} p-xs-1 text-center letter-spacing-0`}>
+                    Get affordable loans like never before!🥳
                   </span>
                   </Col>
                 </Row>
@@ -64,6 +64,7 @@ export const FundDreams = () => {
                   className={styles.fdSImg}
                    style={{
                      width: '100%',
+                     height:'100%'
                    }}
                 />
               </div>

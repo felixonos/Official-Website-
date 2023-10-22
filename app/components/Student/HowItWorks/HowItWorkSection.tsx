@@ -42,7 +42,8 @@ function HowItWorkSection() {
                 <div className={styles.leftImgsc}>
                   <Image className={styles.leftImg} 
                    style={{
-                    width: '100%',
+                    width: '90%',
+                    height:'100%'
                   }}
                   src={StudentLadypix} alt="" />
                 </div>
@@ -161,6 +162,7 @@ function HowItWorkSection() {
                       src={arrowIcon}
                       alt=""
                       className="mt-2"
+
                     /> 
                   </span>
                 </a>

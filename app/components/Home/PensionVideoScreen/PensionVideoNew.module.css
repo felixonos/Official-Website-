@@ -52,5 +52,8 @@ flex-direction: column;
 align-items: flex-start;
 gap: 8px;
 }
+.sectionOne{
+    padding: 44px 24px 44.665px 24px;
+}
 }
 

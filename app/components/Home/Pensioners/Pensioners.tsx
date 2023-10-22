@@ -24,11 +24,21 @@ const listGroupStyle ={
 const Pensioners = () => {
   return (
     <Container>
+
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
-        {/* <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
-    <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} /> */}
+         <Row>
+        <Col xs={10} md={10} className="d-flex justify-content-end top-3 position-absolute">
+        <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
+        </Col>
+      </Row>
+
         <Col xs={12} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENSIONERS</p>
+        </Col>
+
+      <Row className=''>
+        <Col xs={2} md={1} className={`${style.r3} position-absolute top-5`}>
+        <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} />
         </Col>
 
         <Col xs={12} className="text-center">
@@ -37,6 +47,7 @@ const Pensioners = () => {
             empower you.
           </h2>
         </Col>
+      </Row>
       </Row>
 
       {/* container to text and image */}
@@ -128,7 +139,7 @@ const Pensioners = () => {
           </div>
 
           <Row className="d-flex justify-between">
-            <Col xs={12} md={6}>
+            <Col xs={6} md={6}>
               <Image
                 src="/assets/images/common/loanDisbursed.svg"
                 alt="loan-disbursed"
@@ -138,7 +149,7 @@ const Pensioners = () => {
               />
             </Col>
 
-            <Col xs={12} md={6}>
+            <Col xs={6} md={6}>
               <Image
                 src="/assets/images/common/HappyBeneficiary.svg"
                 alt="beneficiary"

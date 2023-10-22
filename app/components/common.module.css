@@ -127,3 +127,9 @@ display: flex;
 align-items: center;
 gap: 6px;
 }
+
+@media (max-width: 768px){
+  .primaryButtonGradient{
+    padding: 7px;
+  }
+}

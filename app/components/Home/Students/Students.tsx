@@ -29,22 +29,38 @@ const Students = () => {
 
       <Container>
         <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
-          {/* <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} />
+          {/*
 
-<img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} /> */}
+*/}
+        <Row>
+          <Col xs={10} md={4} className="position-absolute">
+          <img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} style={{width:' 5%'}} />
+          </Col>
 
           <Col xs={12} className="text-center">
             <p className={`${gbStyle.titleChip} ${gbStyle.orange} `}>
               STUDENTS
             </p>
           </Col>
+        </Row>
 
+        <Row>
+        <Col xs={10} md={11} className="d-flex justify-content-end position-absolute mt-5">
+          <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} style={{width: '5%'}} />
+          </Col>
+
+        </Row>
+
+          <Row>
           <Col xs={12} className="text-center">
             <h2>
               Unlock the value of your <em>education.</em> Get affordable loans
               to accelerate your dreams.
             </h2>
           </Col>
+
+
+          </Row>
         </Row>
 
         {/* image section and Text */}

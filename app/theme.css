@@ -193,7 +193,5 @@ font-weight: 400;
    h1 em::before,h1 em.typeTwo::before{
     width: 100px;
    }
-   .penButton{
-    padding: 0px;
-   }
+  
 }

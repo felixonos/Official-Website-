@@ -15,6 +15,13 @@ import gbStyle from "../../common.module.css";
 import Image from "next/image";
 import  Button  from "react-bootstrap/Button";
 
+interface VideoCardProps {
+  videoSrc: string;
+  posterSrc: string;
+  title: string;
+  description: string;
+}
+
 function HowItWorkSection() {
   const scrollToLoanCalculator = () => {
     const loanCalculatorElement = document.getElementById("LonCalculator");
@@ -54,16 +61,16 @@ function HowItWorkSection() {
                     <Col className={styles.columnsGap}>
                       <Row>
                         <Col xs={12} md={8} className="d-flex">
-                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 1</span>
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 1</span>
                         </Col>
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} alt="" />
+                          <Image src={Step1Icon} className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Fill in your pension and loan details
                         </span>
                       </Row> 
@@ -76,17 +83,17 @@ function HowItWorkSection() {
                     </Col>
                     <Col className="gap-5">
                       <Row>
-                        <Col  xs={12} md={8}>
-                        <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 2</span>
+                        <Col  xs={12} md={8} className="d-flex">
+                        <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 2</span>
                         </Col>
                       </Row>  
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} alt="" />
+                          <Image src={Step12con} className="mb-3" alt="" />
                         </Col>
                       </Row>  
                       <Row>
-                      <span className={gbStyle.fontSixTeen}>
+                      <span className={`${gbStyle.fontSixTeen} mb-3`}>
                         Fill in your details and documentation
                       </span>
                       </Row>
@@ -100,17 +107,17 @@ function HowItWorkSection() {
                   <Row className="gap-5">
                     <Col className="gap-5">
                       <Row>
-                        <Col xs={12} md={8}>
-                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 3</span>
+                        <Col xs={12} md={8} className="d-flex">
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 3</span>
                         </Col>
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} alt="" />
+                         <Image src={Step13con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Register modes of payment
                         </span>
                         </Row>   
@@ -124,18 +131,18 @@ function HowItWorkSection() {
                     </Col>
                     <Col className="gap-5">
                       <Row>
-                        <Col xs={12} md={8}>
-                          <span className={`${gbStyle.fontSixTeene} ${styles.lightGreBg}`}>STEP 4</span>
+                        <Col xs={12} md={8} className="d-flex">
+                          <span className={`${gbStyle.fontSixTeene} ${styles.lightGreBg} mb-3`}>STEP 4</span>
                         </Col>
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} alt="" />
+                          <Image src={Step14con} className="mb-3" alt="" />
                         </Col>
                       </Row>
 
                       <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                             Loan Approved & Disbursed
                         </span>
                       </Row>

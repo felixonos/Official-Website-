@@ -30,3 +30,16 @@
 .content{
     padding: 172px 40px 149px 40px;  
 }
+.buttonSyle{
+    display: flex;
+    padding: 16px 24px;
+    align-items: center;
+    gap: 8px;
+    border-radius: 40px;
+    background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%); 
+}
+@media (max-width:768px) {
+    .buttonSyle{
+        width: 100%;
+    }
+}

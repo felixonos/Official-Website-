@@ -63,7 +63,7 @@ function LoanCalculator() {
           </div>
         </Col>
         <Col xs={12} md={6} className="mt-5">
-          <Card className="p-4 rounded-4"> 
+          <Card className="p-4 rounded-4 border-xs-0"> 
             <Row className="d-flex text-center justify-content-center">
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.subtitleText} fw-bold`}>Loan Calculator</span>
@@ -75,8 +75,8 @@ function LoanCalculator() {
                 </p>
               </Col>
             </Row>
-            <Row>
-              <Col>
+            <Row className="gap-5">
+              <Col xs={12} md={5}>
                 <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                 <ul>
                   <li className="list-group-item">
@@ -122,17 +122,18 @@ function LoanCalculator() {
                 </Row>
                 <Row>
                   <Col className="d-flex">
-                    <Button onClick={onGetStarted} className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started
+                    <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
                     <Image src={forwardIcon} className="mt-1" alt=""/>
                     </Button>
                   </Col>
                 </Row>
               </Col>
-              <Col className="mt-5">
+              <Col xs={12} md={4} className="mt-5 w-md-50 h-100">
                   <object
                     data="/assets/images/students/hero-pie-chart.svg"
                     type="image/svg+xml"
                     ref={svgRef}
+                    className="w-100"
                   >
                 </object>
               </Col>

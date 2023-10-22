@@ -6,46 +6,67 @@ import icon1 from "../../../../public/assets/images/aboutus/aboutusIcon1.svg";
 import icon2 from "../../../../public/assets/images/aboutus/aboutusIcon2.svg";
 import icon3 from "../../../../public/assets/images/aboutus/aboutusIcon3.svg";
 import styles from "./OurMission.module.css";
+import { Col, Container, Row } from 'react-bootstrap';
+import gbStyle from "../../common.module.css";
 
 function OurMission() {
   return (
     <>
-    <section>
-        <div className={styles.ourMissionSection}>
-            <div className={styles.ourMssionHeaderPart}>
-                <button className={styles.btnHeader}>OUR MISSION</button>
-                <span className={styles.headerTxt}>Where we are going</span>
-                <div className={styles.headerIcons}>
+    <Container>
+            <Row className="d-flex text-center mt-5 pt-5 justify-content-center">
+                <Col xs={12} md={2}>
+                    <span className={`${gbStyle.titleChipSmall} justify-content-center`}>OUR MISSION</span>
+                </Col>
+            </Row>
+            <Row className="d-flex text-center justify-content-center">
+                 <Col xs={12} md={8}>
+                    <h2 className={styles.headerTxt}>Where we are going</h2>
+                </Col>
+            </Row>
+            <Row className="text-center mt-5 mb-5 pt-5 pb-5 justify-content-center">
+                <Col xs={12} md={6} className="d-flex justify-content-center gap-5">
                     <Image src={icon1} alt=""/>
                     <Image src={icon2} alt=""/>
                     <Image src={icon3} alt=""/>
-                </div>
-            </div>
-
-            <div className={styles.content}>
-                <div className={styles.firstContent}>
-                    <span className={styles.frstContentTxt}>
+                </Col>
+            </Row>
+            <Row>
+                <Col xs={12} md={6}>
+                     <h3 className={`${styles.smallScreenFont} mt-5 pt-5`}>
                         We hope to become the most impactful specialist consumer 
                         lender in West Africa by providing best-in-class products and services 
                         to underserved segments of the economy via direct retail lending and strategic partnerships
-                    </span>
-                    <Image src={Image3} className={styles.contentImg} alt=""/>
-                </div>
-                <div className={styles.middleIcons}>
+                    </h3>
+                </Col>
+                <Col xs={12} md={6}>
+                    <Image src={Image3} style={{
+                        width: '100%',
+                        height:'100%'
+                    }} className={styles.contentImg} alt=""/>
+                </Col>
+            </Row>
+            <Row className="text-center mt-5 mb-5 pt-5 pb-5 justify-content-center">
+                <Col xs={12} md={6} className="d-flex justify-content-center gap-5">
                     <Image src={icon1} alt=""/>
                     <Image src={icon2} alt=""/>
                     <Image src={icon3} alt=""/>
-                </div>
-                <div className={styles.secondContent}>
-                    <Image src={Image4} className={styles.contentImg} alt=""/>
-                    <span className={styles.secondContentTxt}>
+                </Col>
+            </Row>  
+              <Row>
+                <Col xs={12} md={6}>
+                    <Image src={Image4} style={{
+                        width: '100%',
+                        height:'100%'
+                    }} className={styles.contentImg} alt=""/>
+                </Col>
+                <Col xs={12} md={6}>
+                     <h3 className={`${styles.smallScreenFont} mt-5 pt-5`}>
                         We aim to provide tangible support to pensioners, 
                         students and underserved communities in Nigeria, Africa and other continents.
-                    </span>
-                </div>
-            </div>
-        </div>
-    </section>
+                    </h3>
+                </Col>
+              </Row>
+    </Container>
     </>
   )
 }

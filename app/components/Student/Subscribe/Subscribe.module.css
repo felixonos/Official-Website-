@@ -24,3 +24,12 @@
 .subscribeBtn{
     position: absolute;
 }
+@media (max-width:575px) {
+   .smFontSize{
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 48px;
+   } 
+}

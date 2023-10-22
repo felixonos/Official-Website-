@@ -31,7 +31,7 @@ function PartnerSection() {
           <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
             <Row className="text-center justify-content-center">
               <Col xs={12} md={2}>
-              <span className={`${gbStyle.titleChipSmall} ${styles.ourPartnerHeader} justify-content-center mb-3`}>OUR PARTNERS</span>
+              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} justify-content-center mb-3`}>OUR PARTNERS</span>
               </Col>
             </Row>
             <div className="d-flex justify-content-center">

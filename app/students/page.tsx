@@ -1,6 +1,5 @@
 import React from 'react'
 import LoanCalculator from '../components/Student/Calculator/Calculator'
-import Eligibility from '../components/Student/Eligibility/Eligibility'
 import FundDreams from '../components/Student/FundDream/FundDreams'
 import PartnerSection from '../components/Student/Partners/Partners'
 import WhyChooseUs from '../components/Student/WhyChooseUs/WhyChooseUs'

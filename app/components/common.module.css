@@ -10,6 +10,15 @@
   line-height: 72px;
 }
 
+.h1LightWeight{
+  color: #494846;
+  font-family: Satoshi;
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 80px
+}
+
 .testimonialCard {
   border-radius: 32px;
   background: #F7F7F7;
@@ -72,9 +81,18 @@
   font-weight: 400;
   line-height: normal;
   border-radius: 32px;
+  letter-spacing: 3.36px;
   background:  #F7F7F7;
 }
 
+.orangeHeader{
+  border-radius: 20px;
+  background:  #FFF6E6;
+  color:  #FFA500;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 3.36px;
+}
 .titleChip.green {
   color: var(--penaid-green-g-300, #54C174);
 background: var(--penaid-green-g-50, #EEF9F1);

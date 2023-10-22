@@ -16,7 +16,7 @@ function Subscription() {
             </Row>
             <Row  className="text-center justify-content-center">
               <Col xs={10} md={4} className="mt-3">
-              <span className={gbStyle.subtitleText}>
+              <span className={`${gbStyle.subtitleText} ${styles.smFontSize}`}>
                 Subscribe to our newsletter to get occasional emails from us about
                 our new offerings.
               </span>

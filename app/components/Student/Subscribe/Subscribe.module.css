@@ -1,0 +1,35 @@
+.sectionTitle{
+    color: #32312F;
+    text-align: center;
+    font-family: Satoshi;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 80px;
+    letter-spacing: -1.92px;  
+}
+.inputControl{
+    padding: 20px 20px 20px 32px;
+    align-items: center;
+    gap: 20px;
+    width: 60vw;
+    align-self: stretch;
+    border-radius: 50px;
+    border: 1px solid #CCCCCB;  
+}
+.formContainer{
+  display: flex;  
+  flex-direction: row;  
+}
+.subscribeBtn{
+    position: absolute;
+}
+@media (max-width:575px) {
+   .smFontSize{
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 48px;
+   } 
+}

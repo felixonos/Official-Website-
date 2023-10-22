@@ -1,72 +1,16 @@
-
-.ourVisionSection{
-    display: flex;
-    width: 100%;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    position: relative;
-    top: 700px;
-    
-}
 .ourVisionTxtPart{
-    text-align: center;
-    font-family: "Satoshi medium";
-    font-size: 56px;
-    font-style: normal;
-    font-weight: 900;
-    line-height: 72px;
-    width: 1077px;
-    flex-shrink: 0;
     background: linear-gradient(90deg, #FFA500 16.01%, rgba(83, 194, 115, 0.94) 87.88%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    margin-bottom: 139px;
 }
-.ourVissionSecondPart{
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  background: var(--penaid-green-g-300, #54C174);  
-}
-.contents{
-  display: flex;
-  flex-direction: column;
-  align-items: center;  
-  position: relative;
-}
-.iconPart{
-    width: 64px;
-    margin-bottom: 37px;
-}
-.btnPart{
-    display: flex;
-    padding: 12px 20px;
-    align-items: flex-start;
-    gap: 8px;
-    border-radius: 20px;
-    background: var(--penaid-green-g-50, #EEF9F1);
-    color: var(--penaid-green-g-300, #54C174);
-    text-align: center;
-    font-family: "Satoshi light";
-    font-size: 14px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;
-    letter-spacing: 3.36px;
-}
-.txtSmPart{
-    color: var(--penaid-green-g-50, #EEF9F1);
-    text-align: center;
-    
-    font-size: 24px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: 44px; /* 183.333% */  
-    width: 797px;
-}
-.stroke{
-    stroke-width: 9.465px;
-    stroke: rgba(113, 204, 140, 0.25);  
+
+@media (max-width: 575px) {
+    .ourVisionTxtPart {
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 38px;
+    }
 }

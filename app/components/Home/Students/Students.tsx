@@ -29,9 +29,7 @@ const Students = () => {
 
       <Container>
         <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
-          {/*
 
-*/}
         <Row>
           <Col xs={10} md={4} className="position-absolute">
           <img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} style={{width:' 5%'}} />
@@ -142,7 +140,8 @@ const Students = () => {
             {/*  */}
             <Card style={{border:'none'}}>
             <div>
-              <div
+              <img src="/assets/images/common/studentMan.svg" alt="" style={{width:'100%'}}/>
+              {/* <div
                 style={{
                   position: "relative",
                   width: "100%",
@@ -157,7 +156,7 @@ const Students = () => {
                   borderRadius: "15px",
                 }}
               >
-                {/* Centered Image */}
+
                 <img
                   src="/assets/images/common/studentCollected.svg"
                   alt=""
@@ -167,7 +166,7 @@ const Students = () => {
                     transform: "translate(-50%, -50%)",
                   }}
                 />
-              </div>
+              </div> */}
             </div>
 
             </Card>

@@ -18,10 +18,10 @@ const PensionVideo = () => {
           <div className='d-flex justify-content-between'>
 
           <p  className={style.homeChip}>
-                <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> Get affordable loans
-                like never before! 🥳
+                <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> <span className={style.p1}>Get affordable loans
+                like never before! 🥳</span>
               </p>
-            <Image className={style.floatingImage} src="/assets/images/common/Frame.svg"></Image>
+            {/* <Image className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></Image> */}
           </div>
 
 
@@ -42,12 +42,12 @@ const PensionVideo = () => {
           <Row className='d-flex justify-content-start gap-3 mt-4'>
 
             <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} penButton`}>
+          <Button className={`${gbStyle.primaryButtonGradient} penButton w-100`}>
           Get a Loan in less than 5 minutes
           </Button>
             </Col>
 
-              <Col xs={12} md={5}>
+              <Col xs={12} md={5} className={style.play}>
               <div  className="align-self-center mt-3">
                 <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
                 <span > Play Testimonial Video</span>

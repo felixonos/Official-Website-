@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <main>
       <PensionVideo/>
-    {/* <Calculator/> */}
+    <Calculator/>
      <Pensioners/>
       <PentionerEligibility/>
       <Students/>
@@ -24,8 +24,8 @@ export default function Home() {
       {/* <HowItWorks/> */}
       <Articles/>
       <Testimonials/>
-      {/* <FAQ/> */}
-      {/* <Subscribe/>  */}
+      <FAQ/>
+      {/* <Subscribe/> */}
     </main>
 
   )

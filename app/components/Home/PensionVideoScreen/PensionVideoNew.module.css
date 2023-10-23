@@ -42,18 +42,24 @@ background: var(--penaid-grey-g-30, #EFEFEE);
 }
 
 @media (max-width: 768px){
-.newChip{
-    padding: 0px;
+.p1{
+    /* padding: 0px; */
+    font-size: 12px;
+    align-self: center;
 }
 .homeChip{
 display: flex;
 padding: 6px 20px 6px 6px;
-flex-direction: column;
+flex-direction: row;
 align-items: flex-start;
 gap: 8px;
 }
 .sectionOne{
     padding: 44px 24px 44.665px 24px;
+}
+.play{
+  display :flex;
+  justify-content:center;
 }
 }
 

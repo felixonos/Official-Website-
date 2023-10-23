@@ -1,0 +1,144 @@
+/* contact form */
+
+.contactButton {
+  /* width: 584px; */
+  height: 54px;
+  padding: 16px, 48px, 16px, 48px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 16px;
+  gap: 8px;
+  font-family: Satoshi Medium;
+  background: linear-gradient(93.82deg, #ffa500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
+}
+
+.contactFormLabel {
+  font-family: Satoshi Medium;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18.9px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #3c3b39;
+}
+
+.contactPlaceHolder {
+  font-family: Satoshi Medium;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+.slider {
+  background: #fbfbfb;
+  /* background: #5f5f5f; */
+  width: 1360px;
+  min-height: 756px;
+  top: 312px;
+  left: 40px;
+  padding: 40px, 43px, 65px, 40px;
+  border-radius: 16px;
+}
+
+.contactFormInput {
+  /* width: 584px; */
+  height: 50px;
+  /* margin-bottom: 10px; */
+  background: #f7f7f7;
+  padding: 16px, 20px, 16px, 20px;
+  border-radius: 24px;
+  gap: 8px;
+}
+
+.contactFormGroup {
+  width: 584px;
+  height: Hug (563px);
+  top: 84px;
+  left: 733px;
+  gap: 40px;
+}
+.contactFormSubGroup {
+  /* width: 584px; */
+  /* height: 75px; */
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.contactFormTextArea {
+  /* width: 584px; */
+  height: 184px;
+  background-color: #f7f7f7;
+
+  /* width: Fill (584px);
+  height: Fixed (157px); */
+  padding: 20px;
+  border-radius: 24px;
+  gap: 8px;
+}
+
+/* map */
+.contactFormMap {
+  width: 628px;
+  height: 651px;
+  top: 40px;
+  left: 40px;
+  border-radius: 16px;
+}
+
+.contactFormError {
+  color: red;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: Satoshi Medium;
+  line-height: 16px;
+  letter-spacing: 0em;
+  text-align: left;
+  /* margin-top: 5px;
+  margin-bottom: 5px; */
+}
+
+.formContainer {
+  padding-top: 25px;
+}
+
+/* media  queries */
+@media screen and (max-width: 700px) {
+  /* Your CSS rules for mobile screens go here */
+
+  /* map */
+  .contactFormMap {
+    width: 340px;
+    height: 352.45px;
+    top: 20.07px;
+    left: 20px;
+    border-radius: 8.66px;
+  }
+
+  .contactFormGroup {
+    width: 100%;
+    height: 494px;
+    top: 413px;
+    /* left: 20px; */
+    gap: 40px;
+    margin-bottom: 10px;
+  }
+  .contactFormSubGroup {
+    /* width: 5%; */
+    /* height: 75px; */
+    gap: 8px;
+  }
+
+  .slider {
+    background: #fbfbfb;
+    /* background: #5f5f5f; */
+    width: 1360px;
+    /* min-height: 1126px; */
+    top: 312px;
+    left: 40px;
+    padding: 40px, 43px, 65px, 40px;
+    border-radius: 16px;
+    margin-bottom: 110px;
+  }
+}

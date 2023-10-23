@@ -45,8 +45,8 @@ export const FundDreams = () => {
                     </span>
                   </Col>
                 </Row>
-                 <Row>
-                    <Col xs={12} md={7} className="">
+                 <Row className="text-center justify-content-center">
+                    <Col xs={11} md={7}>
                     <Button
                       onClick={scrollToLoanCalculator}
                       className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3 position-relative w-100`}

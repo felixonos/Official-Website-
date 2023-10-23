@@ -39,18 +39,10 @@ function LoanCalculator() {
   };
   return (
     <>
-<<<<<<< HEAD:app/components/Common/Calculator/Calculator.tsx
     <Card className={`${styles.calculatorCard} w-100 mt-md-5 mb-5 rounded-0`}>
     <Row id="LonCalculator" className={`${styles.content} mt-md-2 d-flex justify-content-center`}>
         <Col xs={12} md={6} className={`${styles.firstSectionMobile} mt-md-5`}>
             <Row className={`${styles.calPaddingMobile} mt-5`}>
-=======
-    <Card className={`${styles.calculatorCard} w-100 mt-5 mb-5 rounded-0 border-0`}>
-    <Row id="LonCalculator" className={`${styles.content} mt-2 d-flex justify-content-center`}>
-        <Col xs={12} md={6} className="mt-5">
-          <div className={styles.details}>
-            <Row className="mt-5">
->>>>>>> 1fcad7588a10913b8fe0ce9aad920631b7bddf25:app/components/Student/Calculator/Calculator.tsx
               <Col xs={12} md={4}>
               <span className={`${gbStyle.titleChip} ${gbStyle.grey}`}>Calculator</span>
               </Col>
@@ -127,7 +119,7 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile} d-flex`}>
+                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
                     <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
                     <Image src={forwardIcon} className="mt-1" alt=""/>
                     </Button>

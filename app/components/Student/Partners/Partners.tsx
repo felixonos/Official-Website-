@@ -30,7 +30,7 @@ function PartnerSection() {
         <Row className="justify-content-md-center text-center mt-5">
           <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
             <Row className="text-center justify-content-center">
-              <Col xs={7} md={2}>
+              <Col xs={6} md={2}>
               <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile} p-1 justify-content-center mb-3`}>OUR PARTNERS</span>
               </Col>
             </Row>
@@ -44,7 +44,7 @@ function PartnerSection() {
         </Row>
         <Card className="mt-5 rounded-3">
         <Row className="text-center justify-content-center">
-          <Col xs={12} md={9} className="text-md-left mt-5 mb-md-0">
+          <Col xs={11} md={9} className="text-md-left mt-5 mb-md-0">
             <form action="">
               <div className="mt-5 mb-5">
                 <input

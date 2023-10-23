@@ -30,12 +30,12 @@ function PartnerSection() {
         <Row className="justify-content-md-center text-center mt-5">
           <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
             <Row className="text-center justify-content-center">
-              <Col xs={12} md={2}>
-              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} justify-content-center mb-3`}>OUR PARTNERS</span>
+              <Col xs={8} md={2}>
+              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile} justify-content-center mb-3`}>OUR PARTNERS</span>
               </Col>
             </Row>
             <div className="d-flex justify-content-center">
-              <h2 className={styles.ourPartnerHeaderTxt}>
+              <h2 className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}>
                 Now you can touch your <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are<br/>
                 partners with leading institutions.
               </h2>

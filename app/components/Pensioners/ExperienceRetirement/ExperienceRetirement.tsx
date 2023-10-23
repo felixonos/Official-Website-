@@ -33,8 +33,8 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
          <Card className="border-0 mt-5">
             <Card.Body className="border-0 p-0">
                <iframe
+                  className= {styles.iframeHeight}
                   width="100%"
-                  height="630"
                   src={processedVideoSrc}
                   allow="autoplay; encrypted-media"
                   allowFullScreen

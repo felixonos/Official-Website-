@@ -10,6 +10,11 @@ background-clip: text;
 -webkit-background-clip: text;
 -webkit-text-fill-color: transparent
 }
+
+.chipPadding{
+    padding: 12px 20px !important
+}
+
 @media (max-width: 768px) {
    .pWidth{
     width: 90%

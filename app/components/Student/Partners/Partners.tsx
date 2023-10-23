@@ -30,8 +30,8 @@ function PartnerSection() {
         <Row className="justify-content-md-center text-center mt-5">
           <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
             <Row className="text-center justify-content-center">
-              <Col xs={8} md={2}>
-              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile} justify-content-center mb-3`}>OUR PARTNERS</span>
+              <Col xs={7} md={2}>
+              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile} p-1 justify-content-center mb-3`}>OUR PARTNERS</span>
               </Col>
             </Row>
             <div className="d-flex justify-content-center">
@@ -59,7 +59,7 @@ function PartnerSection() {
         </Row>
         <Universities item={universities} />
            <Row className="text-center mt-5 mb-5 justify-content-center">
-            <Col xs={12} md={5} className="d-flex text-center  justify-content-center">
+            <Col xs={10} md={5} className="d-flex text-center  justify-content-center">
               <button className={`${gbStyle.primaryButtonGradient} mt-5 mb-5 penButton justify-content-center w-100`}>
                   See all institutions
               </button>

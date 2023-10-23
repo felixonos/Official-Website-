@@ -12,7 +12,7 @@
     padding: 20px 20px 20px 32px;
     align-items: center;
     gap: 20px;
-    width: 60vw;
+    width: 100%;
     align-self: stretch;
     border-radius: 50px;
     border: 1px solid #CCCCCB;  
@@ -21,15 +21,33 @@
   display: flex;  
   flex-direction: row;  
 }
+.inputButton{
+  display: flex;  
+  flex-direction: row;  
+}
 .subscribeBtn{
     position: absolute;
 }
+
+
 @media (max-width:575px) {
    .smFontSize{
     text-align: center;
-    font-size: 32px;
+    font-size: 14px;
     font-style: normal;
-    font-weight: 700;
-    line-height: 48px;
-   } 
+    font-weight: 400;
+    line-height: 24px;
+ } 
+   .sectionTitle{
+    font-size: 32px;
+    line-height: 3rem;
+   }
+   .buttonMobile{
+    width: 100%;
+    padding:10px;
+   }
+   .inputControl{
+    padding:10px;
+    margin-bottom: 2px;
+   }
 }

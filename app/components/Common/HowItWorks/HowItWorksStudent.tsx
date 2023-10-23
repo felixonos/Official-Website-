@@ -3,7 +3,7 @@
   {
     id:1,
     imageSrc: "",
-    iconSrc: "",
+    iconSrc: "/assets/images/students/studentStep1.svg",
     title: "Browse Universities and Courses",
     description: "Select University Course & Configure Loan Amount",
     name: "Step 1"
@@ -11,7 +11,7 @@
   {
     id:2,
     imageSrc: "",
-    iconSrc: "",
+    iconSrc: "assets/images/students/studentStep2.svg",
     title: "Fill Student and Sponsor Details",
     description: "Fill out details for the sponsor as well as the student",
     name: "Step 2"
@@ -19,7 +19,7 @@
   {
     id:3,
     imageSrc: "",
-    iconSrc: "",
+    iconSrc: "assets/images/students/studentStep3.svg",
     title: "Submit Documents",
     description: "Submit sponsor and student documents then await verification",
     name: "Step 3"
@@ -27,7 +27,7 @@
   {
     id:4,
     imageSrc: "",
-    iconSrc: "",
+    iconSrc: "assets/images/students/studentStep4.svg",
     title: "Loan Approved & Disbursed",
     description: "Verify your mode of repayments, upload proof of deposit, and the loan gets disbursed",
     name: "Step 4"

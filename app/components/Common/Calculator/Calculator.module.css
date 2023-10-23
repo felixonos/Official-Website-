@@ -41,5 +41,62 @@
 @media (max-width:768px) {
     .buttonSyle{
         width: 100%;
+        justify-content: center;
+    }
+    .calDetailsLgTxt{
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 40px;
+        letter-spacing: -0.84px;
+    }
+    .descMobile{
+        font-size: 16px !important;
+        font-style: normal;
+        font-weight: 400!important;
+        line-height: 32px !important;
+    }
+    .formInput{
+        display: flex;
+        padding: 16px 20px;
+        align-items: center;
+        gap: 8px;
+        width: 90%;
+        border-radius: 36px;  
+    }
+    .imgMobile{
+      width: 50% !important;  
+      position: relative;
+      top: -6rem;
+    }
+    .buttonMobile{
+        position: relative;
+        top: 15rem;
+    }
+    .calculatorCard{
+        background:none  
+    }
+    .firstSectionMobile{
+        background: #F7F7F7;  
+        padding: 35px 0;
+    }
+    .content{
+        padding: 172px 0px 149px 0px;  
+    }
+    .calPaddingMobile{
+        padding: 0 20px;
+    }
+   
+}
+@media (min-width: 768px) {
+    .imgMobile{
+        width: 70% !important;  
+        position: relative;
+        top: 3rem;
+        
+      }
+      .buttonMobile{
+          position: relative;
+          top: 0rem;
     }
 }

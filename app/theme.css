@@ -50,6 +50,15 @@ p{
   margin-bottom: 16px !important;
 }
 
+p.description{
+  color: var(--penaid-grey-g-700);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px
+}
+
+
 h1{
   font-size: 56px;
   font-style: normal;

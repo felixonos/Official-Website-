@@ -183,9 +183,10 @@ gap: 6px;
 }
 
 @media (max-width: 768px){
-  /* .primaryButtonGradient{
-    padding: 7px;
-  } */
+  .primaryButtonGradient{
+    /* padding: 7px; */
+    font-size: 12px;
+  }
 }
 .strokeColor{
   background: linear-gradient(92deg, #FFA500 19.18%, rgba(83, 194, 115, 0.94) 51.61%);

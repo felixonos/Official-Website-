@@ -39,7 +39,7 @@ function LoanCalculator() {
   };
   return (
     <>
-    <Card className={`${styles.calculatorCard} w-100 mt-5 mb-5 rounded-0`}>
+    <Card className={`${styles.calculatorCard} w-100 mt-5 mb-5 rounded-0 border-0`}>
     <Row id="LonCalculator" className={`${styles.content} mt-2 d-flex justify-content-center`}>
         <Col xs={12} md={6} className="mt-5">
           <div className={styles.details}>

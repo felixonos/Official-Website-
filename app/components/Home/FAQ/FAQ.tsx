@@ -11,7 +11,7 @@ const FAQ = () => {
     <Container>
       <Row className="d-flex flex-column align-items-center gap-3 mt-5">
         <Col
-          xs={12}
+          xs={2}
           md={1}
           className={`${gblStyle.titleChip} ${gblStyle.grey}`}
         >
@@ -23,10 +23,17 @@ const FAQ = () => {
         </Col>
       </Row>
 
-      <Card className="d-flex justify-content-center">
+      {/* <Card className="d-flex justify-content-center">
         <FaqBlock showTabs={false} />
-      </Card>
+      </Card> */}
+
+
+      <FaqBlock showTabs={false} showHeader={false} showFooter={false } />
+
     </Container>
+
+
+
   );
 }
 

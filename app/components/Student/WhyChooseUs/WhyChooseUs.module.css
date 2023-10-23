@@ -8,18 +8,11 @@
 .rowMarginbottom{
     margin-bottom: 102px
 }
-<<<<<<< HEAD
 .mainContent{
   margin-top: 64px;  
 }
 .fwBolder{
-    font-weight: 900
-=======
-.fontDetails{
-    font-weight: 900;
-    width:80%
->>>>>>> 254f5d0f9a5ae33f9428d0403e039b1581dfa93c
-}
+    font-weight: 900}
 .stroke {
 	position: relative;
 	display: inline-block;

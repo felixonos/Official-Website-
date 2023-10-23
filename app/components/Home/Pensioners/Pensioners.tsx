@@ -24,7 +24,6 @@ const listGroupStyle ={
 const Pensioners = () => {
   return (
     <Container>
-
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
          <Row>
         <Col xs={10} md={10} className="d-flex justify-content-end top-3 position-absolute">

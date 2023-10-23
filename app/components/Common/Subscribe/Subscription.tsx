@@ -9,7 +9,7 @@ function Subscription() {
       <Container className={styles.neverMissUpdateSection}>
             <Row className="text-center justify-content-center mt-5">
               <Col xs={10} md={5}>
-                <span className={styles.sectionTitle}>
+                <span className={`${styles.sectionTitle}`}>
                   Never miss an update from us!
                 </span>
               </Col>
@@ -22,24 +22,24 @@ function Subscription() {
               </span>
               </Col>
             </Row>
-            <div className="container mt-5 text-center justify-content-center">
+            {/* <div className="d-flex container mt-5 text-center justify-content-center"> */}
                 <Row className="text-center justify-content-center">
-                  <Col xs={12} md={5}  className="d-flex text-center justify-content-center">
-                       <InputGroup className="mb-3">
+                  <Col xs={10} md={5}  className="d-flex text-center justify-content-center">
+                       <InputGroup className="mb-5 mt-2">
                           <Form.Control
-                           className={styles.inputControl}
+                           className={`${styles.inputControl} mt-2`}
                             aria-label="Recipient's username"
                             aria-describedby="basic-addon2"
                             placeholder="Enter your email address here"
                           />
-                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} penButton btn-block mt-1`} variant="outline-secondary" id="button-addon2">
-                          Subscribe
-                        </Button>
-                      </InputGroup>
+                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-2`}>
+                              Subscribe
+                          </Button>
+                      </InputGroup> 
                   </Col>
                 </Row>
-            </div>
-
+            {/* /* </div> */}
+            
       </Container>
     </>
   );

@@ -27,3 +27,29 @@
 	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
 	background-position: bottom center;
 }
+@media (max-width:768px) {
+  .headerMobile{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  .formInput{
+    display: flex;
+    font-size: 14px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .stroke{
+    font-size: 20px;
+    line-height: 32px;
+  }
+  .stroke::before {
+    width: 100px; 
+  }
+  .chipMobile{
+    padding: 12px 20px !important;
+    font-size: 14px;
+  }
+}

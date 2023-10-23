@@ -19,9 +19,9 @@ function Universities({ item }: any) {
                   sizes="100vw"
                   style={{
                   width: '50%',
-                  height: 'auto',
+                  height: '100%',
                 }}
-              className="d-inline" alt="" />
+              className="d-inline rounded-3" alt="" />
             </div>
             <Row className="text-center justify-content-center mt-4">
               <Col xs={12} md={8}>

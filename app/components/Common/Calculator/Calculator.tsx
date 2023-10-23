@@ -39,11 +39,10 @@ function LoanCalculator() {
   };
   return (
     <>
-    <Card className={`${styles.calculatorCard} w-100 mt-5 mb-5 rounded-0 border-0`}>
-    <Row id="LonCalculator" className={`${styles.content} mt-2 d-flex justify-content-center`}>
-        <Col xs={12} md={6} className="mt-5">
-          <div className={styles.details}>
-            <Row className="mt-5">
+    <Card className={`${styles.calculatorCard} w-100 mt-md-5 mb-5 rounded-0`}>
+    <Row id="LonCalculator" className={`${styles.content} mt-md-2 d-flex justify-content-center`}>
+        <Col xs={12} md={6} className={`${styles.firstSectionMobile} mt-md-5`}>
+            <Row className={`${styles.calPaddingMobile} mt-5`}>
               <Col xs={12} md={4}>
               <span className={`${gbStyle.titleChip} ${gbStyle.grey}`}>Calculator</span>
               </Col>
@@ -53,17 +52,16 @@ function LoanCalculator() {
               </h2>
               </Col>
               <Col xs={12} md={9}>
-              <span className={`${gbStyle.subtitleText} text-md fw-light`}>
+              <span className={`${gbStyle.subtitleText} ${styles.descMobile} d-flex mt-3 text-md fw-light`}>
                 Quickly calculate how much you are able to access with our
                 calculator. This doesn’t determine how much we give you
                 eventually.
               </span>
               </Col>
             </Row>
-          </div>
         </Col>
-        <Col xs={12} md={6} className="mt-5">
-          <Card className="p-4 rounded-4"> 
+        <Col xs={12} md={6} className="mt-5 flex-grow-1">
+          <Card className="p-4 rounded-4 border-0 d-flex"> 
             <Row className="d-flex text-center justify-content-center">
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.subtitleText} fw-bold`}>Loan Calculator</span>
@@ -75,8 +73,8 @@ function LoanCalculator() {
                 </p>
               </Col>
             </Row>
-            <Row>
-              <Col>
+            <Row className="gap-md-5">
+              <Col xs={12} md={5}>
                 <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                 <ul>
                   <li className="list-group-item">
@@ -121,18 +119,19 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <Col className="d-flex">
-                    <Button onClick={onGetStarted} className={`${gbStyle.primaryButtonGradient} penButton`}>Get Started
+                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
+                    <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
                     <Image src={forwardIcon} className="mt-1" alt=""/>
                     </Button>
                   </Col>
                 </Row>
               </Col>
-              <Col className="mt-5">
+              <Col xs={12} md={4} className="text-center justify-content-center mt-5 w-md-50 h-100">
                   <object
                     data="/assets/images/students/hero-pie-chart.svg"
                     type="image/svg+xml"
                     ref={svgRef}
+                    className={`${styles.imgMobile} w-100`}
                   >
                 </object>
               </Col>

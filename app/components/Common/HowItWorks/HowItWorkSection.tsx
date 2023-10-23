@@ -11,9 +11,9 @@ import Step14con from "../../../../public/assets/images/students/studentStep4.sv
 import styles from "./HowItWorks.module.css";
 import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
 import gbStyle from "../../common.module.css";
-
 import Image from "next/image";
 import  Button  from "react-bootstrap/Button";
+
 
 function HowItWorkSection() {
   const scrollToLoanCalculator = () => {
@@ -26,13 +26,13 @@ function HowItWorkSection() {
     <>
       <Container>
           <Row className="text-center justify-content-center">
-              <Col xs={12} md={2}>
-                <span className={`${styles.smallChip} justify-content-center mb-3 `}>HOW IT WORKS</span>
+              <Col xs={8} md={2}>
+                <span className={`${styles.smallChip} p-xs-2 justify-content-center mb-3 `}>HOW IT WORKS</span>
               </Col>
           </Row>
           <Row className="text-center justify-content-center mb-5">
             <Col xs={12} md={8} className="mb-5">
-                <span className={`${styles.bgHeader} mb-5`}>
+                <span className={`${styles.bgHeader} ${styles.headerMobile} mb-5`}>
                   Get a loan in 4 simple steps
                 </span>
               </Col>
@@ -54,16 +54,16 @@ function HowItWorkSection() {
                     <Col className={styles.columnsGap}>
                       <Row>
                         <Col xs={12} md={8} className="d-flex">
-                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 1</span>
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 1</span>
                         </Col>
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} alt="" />
+                          <Image src={Step1Icon} className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Fill in your pension and loan details
                         </span>
                       </Row> 
@@ -74,19 +74,19 @@ function HowItWorkSection() {
                         </span>
                       </Row>    
                     </Col>
-                    <Col className="gap-5">
+                    <Col className="gap-md-5">
                       <Row>
-                        <Col  xs={12} md={8}>
-                        <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 2</span>
+                        <Col  xs={12} md={8} className="d-flex">
+                        <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 2</span>
                         </Col>
                       </Row>  
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} alt="" />
+                          <Image src={Step12con} className="mb-3" alt="" />
                         </Col>
                       </Row>  
                       <Row>
-                      <span className={gbStyle.fontSixTeen}>
+                      <span className={`${gbStyle.fontSixTeen} mb-3`}>
                         Fill in your details and documentation
                       </span>
                       </Row>
@@ -98,19 +98,19 @@ function HowItWorkSection() {
                     </Col>
                   </Row>
                   <Row className="gap-5">
-                    <Col className="gap-5">
+                    <Col className="gap-md-5">
                       <Row>
-                        <Col xs={12} md={8}>
-                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg}`}>STEP 3</span>
+                        <Col xs={12} md={8} className="d-flex">
+                          <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 3</span>
                         </Col>
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} alt="" />
+                         <Image src={Step13con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Register modes of payment
                         </span>
                         </Row>   
@@ -122,20 +122,20 @@ function HowItWorkSection() {
                         </Row>
                           
                     </Col>
-                    <Col className="gap-5">
+                    <Col className="gap-md-5">
                       <Row>
-                        <Col xs={12} md={8}>
-                          <span className={`${gbStyle.fontSixTeene} ${styles.lightGreBg}`}>STEP 4</span>
+                        <Col xs={12} md={8} className="d-flex">
+                          <span className={`${gbStyle.fontSixTeene} ${styles.lightGreBg} mb-3`}>STEP 4</span>
                         </Col>
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} alt="" />
+                          <Image src={Step14con} className="mb-3" alt="" />
                         </Col>
                       </Row>
 
                       <Row>
-                        <span className={gbStyle.fontSixTeen}>
+                        <span className={`${gbStyle.fontSixTeen} mb-3`}>
                             Loan Approved & Disbursed
                         </span>
                       </Row>
@@ -148,28 +148,32 @@ function HowItWorkSection() {
                     </Col>
                   </Row>
                 </Container>
-              <div className={styles.buttomElement}>
-                <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} mb-5 mt-5 penButton`}>
-                  Get a Loan in less than 5 minutes
-                </Button>
-                <a
-                  onClick={scrollToLoanCalculator}
-                  className="ms-3 mt-5"
-                >
-                  <span className="d-flex mt-3">
-                    Learn more
-                    <Image
-                      src={arrowIcon}
-                      alt=""
-                      className="mt-2"
-
-                    /> 
-                  </span>
-                </a>
-              </div>
+                <Row className="mt-3">
+                  <Col xs={6} md={3} className="flex-grow-1">
+                    <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
+                    Get a Loan in less than 5 minutes
+                    </Button>
+                  </Col>
+                  <Col xs={4} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
+                    <a
+                    onClick={scrollToLoanCalculator}
+                    className="mt-md-5"
+                  >
+                    <span className={`${styles.fontMobile}`}>
+                      Learn more
+                      <Image
+                        src={arrowIcon}
+                        alt=""
+                      /> 
+                    </span>
+                  </a>
+                  </Col>
+                </Row>
+                
              </Col>
           </Row>  
       </Container>
+      
     </>
   );
 }

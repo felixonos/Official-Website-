@@ -21,53 +21,52 @@ export const FundDreams = () => {
     <>
         <Container className="d-flex">
           <Row className="align-item-center mt-5">
-          <Row><Col xs={12} md={8} className="d-flex justify-content-center justify-content-md-end" ><Image src={fundDreamSVG} className="d-flex ms-2 img-fluid img-sm"  alt="" /></Col></Row>
+          <Row><Col xs={12} md={4} className="d-flex  justify-content-end" ><Image src={fundDreamSVG} style={{ width:'10%' }} className="d-flex  img-fluid w-5"  alt="" /></Col></Row>
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
-                  <Col xs={10} md={6}>
-                  <span className={`${gbStyle.titleChipSmall} p-xs-1 text-center letter-spacing-0`}>
+                  <Col xs={8} md={6}>
+                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive} w-xs-100 text-center letter-spacing-0`}>
                     Get affordable loans like never before!🥳
                   </span>
                   </Col>
                 </Row>
                 <Row>
-                  <Col>
-                    <h1 className={`${styles.fdsBgTxt}`}>
+                  <Col xs={12}>
+                    <h1 className={`${styles.fdsBgTxt} ${styles.bgTextMobile}`}>
                       Fund your dreams, build your future
                     </h1>
                   </Col>
                 </Row>
                 <Row>
                   <Col>
-                    <span className={gbStyle.subtitleText}>
+                    <span className={`${gbStyle.subtitleText} ${styles.subTitleMobile}`}>
                       We are committed to make settling tuition fees easy and
                       affordable to students in underserved communities.
                     </span>
                   </Col>
                 </Row>
-                 <Row>
-                    <Col xs={12} md={7}>
+                 <Row className="text-center justify-content-center">
+                    <Col xs={11} md={7}>
                     <Button
                       onClick={scrollToLoanCalculator}
-                      className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3`}
+                      className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3 position-relative w-100`}
                     >
                       Get loan in less than 5 minutes
                     </Button>
                     </Col>
                   </Row> 
             </Col>
-            <Col xs={12} md={6} className="align-item-center">
-              <div className={styles.fdSImgContainer}>
+            <Col xs={12} md={6} className="align-item-center w-xs-100">
                 <Image
                   src={fundDreamImg}
                   alt="image here"
-                  className={styles.fdSImg}
                    style={{
                      width: '100%',
-                     height:'100%'
+                     height:'100%',
+                     objectFit: 'cover',
+                     position: 'relative'
                    }}
                 />
-              </div>
             </Col>
           </Row>
         </Container>

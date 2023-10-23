@@ -8,7 +8,7 @@ function OurVision() {
   return (
     <>
        <Row className="text-center justify-content-center mt-5">
-        <Col xs={12} md={10} className="mt-5 mb-5 pt-5 pb-5">
+        <Col xs={12} md={10} className="mt-md-5 mb-5 mb-md-5 pt-md-5 pb-md-5">
           <h1 className={`${styles.ourVisionTxtPart}`}>
             We are building a platform that makes it easy for pensioners and
             academicians to find affordable loans.

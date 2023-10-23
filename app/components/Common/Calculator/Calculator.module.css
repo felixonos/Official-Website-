@@ -1,0 +1,102 @@
+.smallTitle{
+    color:  #494846;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;  
+}
+.amountStyle{
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal; 
+    background: linear-gradient(91deg, #FFA500 -8.9%, #53C273 127.26%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; 
+}
+.formInput{
+    display: flex;
+    padding: 18px 20px;
+    align-items: center;
+    gap: 8px; 
+    border-radius: 12px;
+    border: 1px solid  #EFEFEE;
+    background:  #F7F7F7; 
+}
+.calculatorCard{
+    background: #F7F7F7;  
+}
+.content{
+    padding: 172px 40px 149px 40px;  
+}
+.buttonSyle{
+    display: flex;
+    padding: 16px 24px;
+    align-items: center;
+    gap: 8px;
+    border-radius: 40px;
+    background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%); 
+}
+@media (max-width:768px) {
+    .buttonSyle{
+        width: 100%;
+        justify-content: center;
+    }
+    .calDetailsLgTxt{
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 40px;
+        letter-spacing: -0.84px;
+    }
+    .descMobile{
+        font-size: 16px !important;
+        font-style: normal;
+        font-weight: 400!important;
+        line-height: 32px !important;
+    }
+    .formInput{
+        display: flex;
+        padding: 16px 20px;
+        align-items: center;
+        gap: 8px;
+        width: 90%;
+        border-radius: 36px;  
+    }
+    .imgMobile{
+      width: 50% !important;  
+      position: relative;
+      top: -6rem;
+    }
+    .buttonMobile{
+        position: relative;
+        top: 15rem;
+    }
+    .calculatorCard{
+        background:none  
+    }
+    .firstSectionMobile{
+        background: #F7F7F7;  
+        padding: 35px 0;
+    }
+    .content{
+        padding: 172px 0px 149px 0px;  
+    }
+    .calPaddingMobile{
+        padding: 0 20px;
+    }
+   
+}
+@media (min-width: 768px) {
+    .imgMobile{
+        width: 70% !important;  
+        position: relative;
+        top: 3rem;
+        
+      }
+      .buttonMobile{
+          position: relative;
+          top: 0rem;
+    }
+}

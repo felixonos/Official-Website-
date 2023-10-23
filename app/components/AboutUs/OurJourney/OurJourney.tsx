@@ -32,7 +32,7 @@ function OurJourney() {
                 </Col>
            </Row>
             <Row>
-                <Col xs={12} md={8} className='mb-1'>
+                <Col xs={12} md={8} className={`${styles.desSmallFont} mb-1`}>
                   <span className={styles.descriptionFont}>We do this by providing free medical checkups, financial, business and health seminars as well as small loans of up to N1,000,000.</span>
                 </Col>
             </Row>

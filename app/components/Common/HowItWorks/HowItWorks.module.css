@@ -29,3 +29,29 @@
 .columnsGap{
   margin-bottom: 6rem;  
 }
+
+@media (max-width:768px) {
+  .headerMobile{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  .columnsGap{
+    margin-bottom: 3rem;  
+  }
+ 
+  .buttomElement{
+    top: 2rem; 
+  }
+  .buttonMobile{
+    font-size: 12px; 
+  }
+  .fontMobile{
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 100%;
+  }
+}

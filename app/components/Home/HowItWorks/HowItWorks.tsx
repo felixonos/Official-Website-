@@ -3,7 +3,7 @@ import React from 'react'
 import style from './HowItWorksNew.module.css'
 import Tabs from '@/node_modules/react-bootstrap/esm/Tabs'
 import { Col, Container, Row, Tab } from '@/node_modules/react-bootstrap/esm/index'
-import HowItWorkSection from '../../Student/HowItWorks/HowItWorkSection'
+import HowItWorkSection from '../../Common/HowItWorks/HowItWorkSection'
 import StudentLadypix from "../../../../public/assets/images/students/StudentLadypix.svg";
 import pensionWoman from "../../../../public/assets/images/common/pensionWoman.svg";
 import Step1Icon from "../../../../public/assets/images/students/studentStep1.svg";

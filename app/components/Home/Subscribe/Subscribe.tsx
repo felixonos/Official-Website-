@@ -1,5 +1,5 @@
 import React from 'react'
-import Subscription from '../../Student/Subscribe/Subscription'
+import Subscription from '../../Common/Subscribe/Subscription'
 
 const Subscribe = () => {
   return (

@@ -28,5 +28,23 @@
 	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
 	background-position: bottom center;
 }
+@media (max-width: 768px) {
+	.stroke {
+		font-size: 20px;
+		display: inline;
+	}
+	.stroke::before {
+		width: 70px;
+		height: 10px;
+		margin-top: -5rem !important;
+	}
+	.fwMobile{
+	  line-height: 0;	
+	}
+	.rowMarginbottom{
+		margin-bottom: 32px
+	}
+	
+}
 
 

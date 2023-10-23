@@ -3,15 +3,8 @@ import React from "react";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
-import StudentLadypix from "../../../../public/assets/images/students/StudentLadypix.svg";
-import Step1Icon from "../../../../public/assets/images/students/studentStep1.svg";
-import Step12con from "../../../../public/assets/images/students/studentStep2.svg";
-import Step13con from "../../../../public/assets/images/students/studentStep3.svg";
-import Step14con from "../../../../public/assets/images/students/studentStep4.svg";
 import styles from "./HowItWorks.module.css";
-import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
 import gbStyle from "../../common.module.css";
-import Image from "next/image";
 import  Button  from "react-bootstrap/Button";
 
 
@@ -40,12 +33,12 @@ function HowItWorkSection() {
           <Row>
              <Col xs={12} md={6}>
                 <div className={styles.leftImgsc}>
-                  <Image className={styles.leftImg} 
+                  <img className={styles.leftImg} 
                    style={{
                     width: '90%',
                     height:'100%'
                   }}
-                  src={StudentLadypix} alt="" />
+                  src="/assets/images/students/StudentLadypix.svg" alt="" />
                 </div>
              </Col> 
              <Col xs={12} md={6} className="mt-5">
@@ -59,7 +52,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep1.svg" className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
@@ -82,7 +75,7 @@ function HowItWorkSection() {
                       </Row>  
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep2.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>  
                       <Row>
@@ -106,7 +99,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} className="mb-3" alt="" />
+                         <img src="/assets/images/students/studentStep3.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
@@ -130,7 +123,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep4.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -161,8 +154,8 @@ function HowItWorkSection() {
                   >
                     <span className={`${styles.fontMobile}`}>
                       Learn more
-                      <Image
-                        src={arrowIcon}
+                      <img
+                        src="/assets/images/students/studentArrow-forward.svg"
                         alt=""
                       /> 
                     </span>

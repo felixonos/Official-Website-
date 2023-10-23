@@ -1,12 +1,9 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import Image from "next/image";
 import { Button, Card } from "react-bootstrap";
 import {  Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
-import pieChart from "../../../../public/assets/images/students/hero-pie-chart.svg";
-import forwardIcon from "../../../../public/assets/images/students/calculator-btn-icon-ion_arrow-forward.svg";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
@@ -121,12 +118,12 @@ function LoanCalculator() {
                 <Row>
                   <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
                     <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
-                    <Image src={forwardIcon} className="mt-1" alt=""/>
+                    <img src="/assets/images/students/calculator-btn-icon-ion_arrow-forward.svg" className="mt-1" alt=""/>
                     </Button>
                   </Col>
                 </Row>
               </Col>
-              <Col xs={12} md={4} className="text-center justify-content-center mt-5 w-md-50 h-100">
+              <Col xs={12} md={4} className="text-center justify-content-center mt-5 w-md-100 h-100">
                   <object
                     data="/assets/images/students/hero-pie-chart.svg"
                     type="image/svg+xml"

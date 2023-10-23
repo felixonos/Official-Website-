@@ -1,8 +1,5 @@
 import React from 'react'
 import styles from "./OurJourney.module.css";
-import Image from "next/image";
-import Icon1 from "../../../../public/assets/images/aboutus/Icon1.svg";
-import Icon2 from "../../../../public/assets/images/aboutus/Icon2.svg";
 import { Card, Col, Container, Row } from 'react-bootstrap';
 import gbStyle from "../../common.module.css";
 function OurJourney() {
@@ -11,11 +8,11 @@ function OurJourney() {
     <Container>
             <Row className="mt-5">
               <Col className="d-flex justify-content-center" xs={12} md={5}>
-                 <Image src={Icon1} alt="" />
+                 <img src="/assets/images/aboutus/Icon1.svg" alt="" />
               </Col> 
 
               <Col xs={12} md={10} className="d-flex justify-content-end">
-                <Image src={Icon2} alt="" />
+                <img src="/assets/images/aboutus/Icon2.svg" alt="" />
               </Col>
             </Row>
                     

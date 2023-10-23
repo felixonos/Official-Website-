@@ -24,7 +24,7 @@ function Subscription() {
             </Row>
             {/* <div className="d-flex container mt-5 text-center justify-content-center"> */}
                 <Row className="text-center justify-content-center">
-                  <Col xs={12} md={5}  className="d-flex text-center justify-content-center">
+                  <Col xs={10} md={5}  className="d-flex text-center justify-content-center">
                        <InputGroup className="mb-5 mt-2">
                           <Form.Control
                            className={`${styles.inputControl} mt-2`}
@@ -32,7 +32,7 @@ function Subscription() {
                             aria-describedby="basic-addon2"
                             placeholder="Enter your email address here"
                           />
-                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-1`}>
+                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-2`}>
                               Subscribe
                           </Button>
                       </InputGroup> 

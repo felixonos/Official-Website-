@@ -43,8 +43,9 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage1.svg"
-                className="img-fluid rounded-start w-100"
+                className="rounded-start w-100"
                 alt="..."
+                style={{borderRadius:'20px'}}
               />
             </div>
             <div className="col-md-7">

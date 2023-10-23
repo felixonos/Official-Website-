@@ -52,7 +52,7 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
 
           <Row className='d-flex gap-3 mt-4'>
             <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} penButton w-100`}>
+          <Button className={`${gbStyle.primaryButtonGradient} penButton w-100 text-center`}>
           Get a Loan in less than 5 minutes
           </Button>
             </Col>

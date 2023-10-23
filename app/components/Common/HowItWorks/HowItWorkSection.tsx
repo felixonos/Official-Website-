@@ -149,12 +149,12 @@ function HowItWorkSection() {
                   </Row>
                 </Container>
                 <Row className="mt-3">
-                  <Col xs={8} md={3} className="flex-grow-1">
+                  <Col xs={6} md={3} className="flex-grow-1">
                     <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </Button>
                   </Col>
-                  <Col xs={4} md={2} className="mt-md-5 pt-md-2 flex-grow-1">
+                  <Col xs={4} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
                     <a
                     onClick={scrollToLoanCalculator}
                     className="mt-md-5"

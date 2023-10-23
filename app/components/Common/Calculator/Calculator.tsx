@@ -119,7 +119,7 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile} d-flex`}>
+                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
                     <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
                     <Image src={forwardIcon} className="mt-1" alt=""/>
                     </Button>

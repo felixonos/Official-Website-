@@ -9,12 +9,16 @@ import commonStyle from '../../common.module.css'
 
 interface VideoCardProps {
   videoSrc: string;
-  posterSrc: string;
-  title: string;
-  description: string;
 }
+const convertYouTubeUrl = (url: string) => {
+  const videoId = url.split('v=')[1]?.split('&')[0];
+  if (!videoId) return null;
+  return `https://www.youtube.com/embed/${videoId}`;
+};
 
-const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc, posterSrc, title, description }) => {
+
+const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
+  const processedVideoSrc = convertYouTubeUrl(videoSrc)
   return (
     <Container>
       <Row className="justify-content-center mt-5">
@@ -27,13 +31,14 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc, posterSrc, t
         </Row>
 
          <Card className="border-0 mt-5">
-            <Card.Header className="border-0 p-0">{title}</Card.Header>
             <Card.Body className="border-0 p-0">
-              <video width="100%" controls poster={posterSrc}>
-                <source src={videoSrc} type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-              <Card.Text className="mt-3">{description}</Card.Text>
+               <iframe
+                  width="100%"
+                  height="630"
+                  src={processedVideoSrc}
+                  allow="autoplay; encrypted-media"
+                  allowFullScreen
+                ></iframe>
             </Card.Body>
            </Card>
     </Container>

@@ -24,7 +24,7 @@ export default function Home() {
       {/* <HowItWorks/> */}
       <Articles/>
       <Testimonials/>
-      {/* <FAQ/> */}
+      <FAQ/> 
       {/* <Subscribe/>  */}
     </main>
 

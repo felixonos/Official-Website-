@@ -1,0 +1,17 @@
+.pensionHeroSection{
+    margin-top: 114px
+}
+.pWidth{
+    width: 65%
+}
+.textColorGradient{
+background: linear-gradient(91deg, #FFA500 -1.94%, rgba(83, 194, 115, 0.94) 95.01%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent
+}
+@media (max-width: 768px) {
+   .pWidth{
+    width: 90%
+}
+}

@@ -1,6 +1,6 @@
 
 import Articles from './components/Home/Articles/Articles'
-import Calculator from './components/Home/Calculator/Calculator'
+import Calculator from './components/Common/Calculator/Calculator'
 import FAQ from './components/Home/FAQ/FAQ'
 import HowItWorks from './components/Home/HowItWorks/HowItWorks'
 import PentionerEligibility from './components/Home/PensionerEligibility/PentionerEligibility'

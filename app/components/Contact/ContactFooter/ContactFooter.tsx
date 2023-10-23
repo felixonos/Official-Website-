@@ -5,6 +5,7 @@ import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
 import instagram from "../../../../public/assets/images/socials/instagram.svg";
 import twitter from "../../../../public/assets/images/socials/twitter.svg";
 import Image from "next/image";
+import { Container } from "react-bootstrap/lib/Tab";
 
 const {
   footerHeader,
@@ -18,7 +19,7 @@ const {
 } = styles;
 const ContactFooter = () => {
   return (
-    <section className={sectionCt}>
+    <Container className={sectionCt}>
       <div className={`row `}>
         <div className={`col-sm-3 ${social}`}>
           <div className="row">
@@ -61,7 +62,7 @@ const ContactFooter = () => {
           <p className={`${footerBody} mt-2`}>01-4544827</p>
         </div>
       </div>
-    </section>
+    </Container>
   );
 };
 

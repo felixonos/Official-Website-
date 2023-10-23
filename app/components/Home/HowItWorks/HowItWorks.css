@@ -1,0 +1,32 @@
+.infoTabContainer {
+	display:flex;
+  	border: none
+}
+.infoTabContainer  .nav-item .nav-link{
+  	border: none;
+    color: var(--penaid-grey-g-70);
+     border-bottom: 4px solid var(--penaid-grey-g-30);
+}
+
+.infoTabContainer .nav-item .nav-link.active {
+  color: var(--penaid-green-g-300);
+  border-bottom: 4px solid var(--penaid-green-g-300);
+}
+
+
+
+.infoTabContainer.nav-tabs{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background: none;
+
+}
+
+.infoTabContainer.nav-tabs .nav-link {
+  border-radius: 0px;
+}
+
+.infoTabContainer.nav-tabs .nav-link.active{
+  background: none;
+}

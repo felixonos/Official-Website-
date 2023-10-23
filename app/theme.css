@@ -50,6 +50,15 @@ p{
   margin-bottom: 16px !important;
 }
 
+p.description{
+  color: var(--penaid-grey-g-700);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px
+}
+
+
 h1{
   font-size: 56px;
   font-style: normal;
@@ -193,5 +202,11 @@ font-weight: 400;
    h1 em::before,h1 em.typeTwo::before{
     width: 100px;
    }
+<<<<<<< HEAD
   
+=======
+   .penButton{
+    padding: 10px 19px;
+   }
+>>>>>>> 1fcad7588a10913b8fe0ce9aad920631b7bddf25
 }

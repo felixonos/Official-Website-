@@ -6,7 +6,7 @@
     font-style: normal;
     font-weight: 700;
     line-height: 80px;
-    letter-spacing: -1.92px;  
+    letter-spacing: -1.92px;
 }
 .inputControl{
     padding: 20px 20px 20px 32px;
@@ -15,11 +15,11 @@
     width: 100%;
     align-self: stretch;
     border-radius: 50px;
-    border: 1px solid #CCCCCB;  
+    border: 1px solid #CCCCCB;
 }
 .formContainer{
-  display: flex;  
-  flex-direction: row;  
+  display: flex;
+  flex-direction: row;
 }
 .inputButton{
   display: flex;  
@@ -35,6 +35,7 @@
     text-align: center;
     font-size: 14px;
     font-style: normal;
+<<<<<<< HEAD:app/components/Common/Subscribe/Subscribe.module.css
     font-weight: 400;
     line-height: 24px;
  } 
@@ -50,4 +51,17 @@
     padding:10px;
     margin-bottom: 2px;
    }
+=======
+    font-weight: 700;
+    line-height: 48px;
+   }
+}
+
+@media (max-width:728){
+    .sectionTitle{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+    }
+>>>>>>> 1fcad7588a10913b8fe0ce9aad920631b7bddf25:app/components/Student/Subscribe/Subscribe.module.css
 }

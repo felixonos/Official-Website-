@@ -32,7 +32,7 @@ const PentionerEligibility = () => {
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
         </Col>
 
-        <Col xs={12} md={11} className="text-center">
+        <Col xs={12} md={11} className="text-center mt-4">
           <h2>
             All you need to have to qualify for a loan. <br /> No{" "}
             <em className="typeTwo"> hidden</em> fees.

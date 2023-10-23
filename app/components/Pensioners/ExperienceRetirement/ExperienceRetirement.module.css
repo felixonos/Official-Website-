@@ -1,3 +1,11 @@
 .txtWidth{
     width: 70%
 }
+.iframeHeight {
+  height: 630px;
+}
+@media (max-width: 768px) {
+  .iframeHeight {
+    height: 400px; 
+  }
+}

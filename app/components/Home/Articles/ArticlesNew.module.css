@@ -67,3 +67,8 @@ line-height: 22px; /* 183.333% */
     color: var(--penaid-orange-o-400, #B37300);
   text-align: right;
   }
+  @media (max-width: 728){
+    .cl{
+      gap: 32.888px;
+    }
+  }

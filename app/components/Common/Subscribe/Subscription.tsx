@@ -38,8 +38,13 @@ function Subscription() {
                       </InputGroup> 
                   </Col>
                 </Row>
+<<<<<<< HEAD:app/components/Common/Subscribe/Subscription.tsx
             {/* /* </div> */}
             
+=======
+            </div>
+
+>>>>>>> 1fcad7588a10913b8fe0ce9aad920631b7bddf25:app/components/Student/Subscribe/Subscription.tsx
       </Container>
     </>
   );

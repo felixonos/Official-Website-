@@ -7,7 +7,7 @@ import gbStyle  from '../../common.module.css';
 const Articles = () => {
   return (
     // <div>Articles</div>
-    <Container>
+    <Container className="mt-5">
       <Row className={style.pen_topdiv}>
         <Col xs={12} md={7} className={style.pen_bigtext}>
           <h2>
@@ -18,7 +18,7 @@ const Articles = () => {
 
         <Col xs={12} md={5} className={style.threeIcons}>
           <div className={style.point}>
-            <h6 className={style.cl}>
+            <h6 className={`${style.cl} d-none d-md-block`}>
               {" "}
               See all{" "}
               <span>

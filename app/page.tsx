@@ -16,16 +16,16 @@ export default function Home() {
   return (
     <main>
       <PensionVideo/>
-    {/* <Calculator/> */}
+    <Calculator/>
      <Pensioners/>
       <PentionerEligibility/>
       <Students/>
       <StudentEligibility/>
-      {/* <HowItWorks/> */}
+      <HowItWorks/>
       <Articles/>
       <Testimonials/>
-      <FAQ/> 
-      {/* <Subscribe/>  */}
+      <FAQ/>
+      <Subscribe/>
     </main>
 
   )

@@ -39,7 +39,7 @@ function Subscription() {
                   </Col>
                 </Row>
             </div>
-            
+
       </Container>
     </>
   );

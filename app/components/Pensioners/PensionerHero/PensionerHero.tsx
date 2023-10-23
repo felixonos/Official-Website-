@@ -10,7 +10,7 @@ const PensionerHero = () => {
      return (
       <Container className={styles.pensionHeroSection}>
             <Row className="mb-4">
-                <Col xs={12} md={7}>
+                <Col xs={12} md={7} className={styles.mbSize}>
                     <div className='d-flex justify-content-between'>
 
                         <p className={`${badgeStyle.homeChip} ${styles.chipPadding}`}> 
@@ -29,7 +29,7 @@ const PensionerHero = () => {
                     </Button>
                 </Col>
                 <Col xs={12} md={5} className="">
-                     <Image src={pensionHeroWoman} alt="Pensioner"  className='w-100' />
+                     <Image src={pensionHeroWoman} alt="Pensioner"  width={500} height={500} className='w-100 h-100' />
                 </Col>
             </Row>
         </Container>

@@ -21,7 +21,6 @@ const Pensioners = () => {
       <HowItWorkSection/>
       <WhyChooseUs/>
       <PentionerEligibility />
-      <Subscription/>     
       <Testimonials/>
       <Subscription/>  
     </main>

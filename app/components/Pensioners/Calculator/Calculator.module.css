@@ -22,6 +22,7 @@
       .loanCalculatorSection{
        width: -webkit-fill-available;
        margin-top: 40rem;
+       padding: 0;
     }
     .calculatorContent {
         display: flex !important; 

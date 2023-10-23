@@ -1,6 +1,6 @@
 'use client'
 import React from 'react'
-import { ListGroup } from 'react-bootstrap'
+import { Card, ListGroup } from 'react-bootstrap'
 import { Col, Container, Image, Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
 import gbStyle from "../../common.module.css"
@@ -25,10 +25,19 @@ const Pensioners = () => {
   return (
     <Container>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
-        {/* <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
-    <img src="/assets/images/common/pensionStar.svg" alt="" className={style.r3} /> */}
+         <Row>
+        <Col xs={10} md={10} className="d-flex justify-content-end top-3 position-absolute">
+        <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
+        </Col>
+      </Row>
+
         <Col xs={12} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENSIONERS</p>
+        </Col>
+
+      <Row className=''>
+        <Col xs={2} md={1} className={`${style.r3} position-absolute top-5`}>
+        <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} />
         </Col>
 
         <Col xs={12} className="text-center">
@@ -38,12 +47,11 @@ const Pensioners = () => {
           </h2>
         </Col>
       </Row>
+      </Row>
 
       {/* container to text and image */}
-      <Row className="justify-content-between">
-        <Col
-          xs={12}
-          md={5}
+      <Row className="justify-content-between gap-2">
+        <Col xs={12} md={5}
           className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
         >
           <h3>Access affordable pension loans with ease 👌🏽</h3>
@@ -102,46 +110,56 @@ const Pensioners = () => {
               <h6>Build up your credit-worthiness.</h6>
             </ListGroup.Item>
           </ListGroup>
+
+          <div className='d-flex justify-content-start gap-3 mt-4'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                   Learn More
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                  </a>
+          </div>
         </Col>
 
-        <Col xs={12} md={5} className={style.pensionList2}>
+        <Col xs={12} md={5} className="flex-grow-1">
+          <Card style={{border:'none'}}>
+
           <div>
             <Image
               src="/assets/images/common/pensionAward.svg"
               alt="pensionAward"
-              sizes="100vw"
               style={{
                 width: "100%",
-                height: "auto",
               }}
             />
           </div>
 
           <Row className="d-flex justify-between">
-            <Col xs={12} md={6}>
+            <Col xs={6} md={6}>
               <Image
                 src="/assets/images/common/loanDisbursed.svg"
                 alt="loan-disbursed"
-                sizes="100vw"
                 style={{
                   width: "100%",
-                  height: "auto",
                 }}
               />
             </Col>
 
-            <Col xs={12} md={6}>
+            <Col xs={6} md={6}>
               <Image
                 src="/assets/images/common/HappyBeneficiary.svg"
                 alt="beneficiary"
-                sizes="100vw"
                 style={{
                   width: "100%",
-                  height: "auto",
                 }}
               />
             </Col>
           </Row>
+
+          </Card>
         </Col>
       </Row>
     </Container>

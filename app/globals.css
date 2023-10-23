@@ -93,9 +93,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
     grid-template-rows: 95px 1fr 868px;
   }
 
- section, header{
-   margin: 0 15px
- }
+
 }
 
 /* Larger Mobile devices (321px - 480px) */

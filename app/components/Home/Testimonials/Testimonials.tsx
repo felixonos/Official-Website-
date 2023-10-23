@@ -9,8 +9,8 @@ const Testimonials = () => {
   return (
     // <div>Testimonials</div>
     <>
-      <Container className="d-flex flex-column justify-content-end align-items-center gap-5 p-3">
-        <Row className="d-flex flex-column align-items-center gap-3">
+      <Container className="d-flex flex-column justify-content-end align-items-center mt-5 gap-5 p-3">
+        <Row className="d-flex flex-column align-items-center gap-3 ">
           <Col
             xs={12}
             md={3}
@@ -43,12 +43,12 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage1.svg"
-                className="img-fluid rounded-start"
+                className="img-fluid rounded-start w-100"
                 alt="..."
               />
             </div>
-            <div className="col-md-7"style={{height:'219px'}}>
-              <div className="card-body gap-1 ">
+            <div className="col-md-7">
+              <div className="card-body p-md-3 gap-1 ">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -57,7 +57,7 @@ const Testimonials = () => {
                   you might not get the right loan for your dream school? Penaid
                   is here for you. We aim to provide the{" "}
                 </h6>
-                <h5 className="card-text">Stephen Benson</h5>
+                <h5 className="card-text"style={{color: '#575654'}}>Stephen Benson</h5>
               </div>
             </div>
           </div>
@@ -79,12 +79,12 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage2.svg"
-                className="img-fluid rounded-start"
+                className="img-fluid rounded-start w-100"
                 alt="..."
               />
             </div>
-            <div className="col-md-7" style={{height:'219px'}}>
-              <div className="card-body gap-1">
+            <div className="col-md-7">
+              <div className="card-body p-md-3 gap-1">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -93,7 +93,7 @@ const Testimonials = () => {
                   you might not get the right loan for your dream school? Penaid
                   is here for you. We aim to provide the{" "}
                 </h6>
-                <h5 className="card-text">Stephen Benson</h5>
+                <h5 className="card-text"style={{color: '#575654'}}>Mustapha Ahmed</h5>
               </div>
             </div>
           </div>
@@ -115,12 +115,12 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage3.svg"
-                className="img-fluid rounded-start"
+                className="img-fluid rounded-start w-100"
                 alt="..."
               />
             </div>
-            <div className="col-md-7" style={{height:'219px'}}>
-              <div className="card-body">
+            <div className="col-md-7">
+              <div className="card-body p-md-3">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -129,11 +129,14 @@ const Testimonials = () => {
                   you might not get the right loan for your dream school? Penaid
                   is here for you. We aim to provide the{" "}
                 </h6>
-                <h5 className="card-text">Stephen Benson</h5>
+                <h5 className="card-text"style={{color: '#575654'}}>Kolapo Adejola</h5>
               </div>
             </div>
           </div>
         </div>
+
+
+
 
 
         {/* read more */}

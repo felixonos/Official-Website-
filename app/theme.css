@@ -50,6 +50,15 @@ p{
   margin-bottom: 16px !important;
 }
 
+p.description{
+  color: var(--penaid-grey-g-700);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px
+}
+
+
 h1{
   font-size: 56px;
   font-style: normal;
@@ -66,6 +75,15 @@ background-clip: text;
 -webkit-text-fill-color: transparent;
 font-style: normal;
 }
+
+@media (max-width: 768px) {
+  h1 em::before,h1 em.typeTwo::before{
+    left: 0;
+    margin-top: 5rem;
+    margin-left: 5rem;
+  }
+}
+
 
 h1 em::before,h1 em.typeTwo::before{
   content: 'a';
@@ -153,6 +171,8 @@ font-style: normal;
 font-weight: 400;
 }
 
+
+
 @media (max-width: 768px) {
    .headerTitle{
     font-size: 24px;
@@ -167,5 +187,22 @@ font-weight: 400;
     font-size: 28px;
     font-weight: 900;
     line-height: 40px
+   }
+   h2{
+    font-size: 20px;
+    line-height: 32px;
+   }
+   h1{
+    font-size:28px;
+    line-height: 40px;
+   }
+   h2 em::before,h1 em.typeTwo::before{
+    width:60px;
+   }
+   h1 em::before,h1 em.typeTwo::before{
+    width: 100px;
+   }
+   .penButton{
+    padding: 10px 19px;
    }
 }

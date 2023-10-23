@@ -1,3 +1,15 @@
-
+@media (max-width:768px){
+  .r3{
+    position: relative;
+    margin-top: -45px;
+    left: 10px;
+  }
+  .p1{
+    font-size: 12px;
+  }
+  /* .P5{
+    font-size: 12px;
+  } */
+}
 
 

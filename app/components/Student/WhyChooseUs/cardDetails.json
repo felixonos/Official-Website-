@@ -1,0 +1,22 @@
+
+[
+  {
+    "image": "studenCard1",
+    "label": "pension",
+    "title": "Loans as per your pension",
+    "description": "At Penaid, we have the right loan to suit your monthly pension. Our loan calculator shows you your eligibility to apply and the duration of your repayment."
+  },
+  {
+    "image": "studenCard2",
+    "label": "no collateral",
+    "title": "No Collateral",
+    "description": "Applying for a loan at a bank mostly requires that you provide collateral but with us, it's not the case. All we need is your bank statement and a few documents."
+  },
+  {
+    "image": "studenCard3",
+    "label": "low rates",
+    "title": "Low-interest rates",
+    "description": "Penaid monthly interest rates go as low as 4% with no extra charges. Interest rates like these are hard to come by these days."
+  }
+
+]

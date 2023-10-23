@@ -18,7 +18,7 @@ const Articles = () => {
 
         <Col xs={12} md={5} className={style.threeIcons}>
           <div className={style.point}>
-            <h6 className={style.cl}>
+            <h6 className={`${style.cl} d-none d-md-block`}>
               {" "}
               See all{" "}
               <span>

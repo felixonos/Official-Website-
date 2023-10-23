@@ -35,7 +35,7 @@ const Pensioners = () => {
           <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENSIONERS</p>
         </Col>
 
-      <Row className=''>
+      <Row className='mt-4'>
         <Col xs={2} md={1} className={`${style.r3} position-absolute top-5`}>
         <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} />
         </Col>
@@ -137,8 +137,8 @@ const Pensioners = () => {
             />
           </div>
 
-          <Row className="d-flex justify-between">
-            <Col xs={6} md={6}>
+          <Row className="d-flex gap-2">
+            <Col xs={5} md={5} className="flex-grow-1">
               <Image
                 src="/assets/images/common/loanDisbursed.svg"
                 alt="loan-disbursed"
@@ -148,7 +148,7 @@ const Pensioners = () => {
               />
             </Col>
 
-            <Col xs={6} md={6}>
+            <Col xs={5} md={5} className="flex-grow-1">
               <Image
                 src="/assets/images/common/HappyBeneficiary.svg"
                 alt="beneficiary"

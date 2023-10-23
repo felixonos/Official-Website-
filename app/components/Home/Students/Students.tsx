@@ -30,7 +30,7 @@ const Students = () => {
       <Container>
         <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
 
-        <Row>
+        <Row className='mb-4'>
           <Col xs={10} md={4} className="position-absolute">
           <img src="/assets/images/common/studentStar.svg" alt="" className={style.r3} style={{width:' 5%'}} />
           </Col>

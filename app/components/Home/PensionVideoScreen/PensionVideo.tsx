@@ -3,11 +3,22 @@ import {Col, Container, Row,Image , Button} from 'react-bootstrap';
 import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
+interface VideoCardProps {
+  videoSrc: string;
+}
 
 
+// const convertYouTubeUrl = (url:any) => {
+//   if (!url || typeof url !== 'string') return null;
+//   const videoId = url.split('v=')[1]?.split('&')[0];
+//   if (!videoId) return null;
+//   return `https://www.instagram.com/reel/CkxgzVrj56F/ `;
+// };
 
 
-const PensionVideo = () => {
+const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
+  // const processedVideoSrc = convertYouTubeUrl(videoSrc)
+
   return (
     // <h1 className={style.set}>I love you</h1>
     <>
@@ -61,13 +72,21 @@ const PensionVideo = () => {
         <Col xs={12} md={4} className="text-center">
          <div className={style.videoLayer2}>
           <div className={style.videoLayer}>
-            <div >Video here</div>
+            {/* <div >Video here</div> */}
+            {/* {processedVideoSrc && (
+                  <iframe
+                    src={processedVideoSrc}
+                    width="100%"
+                    allow="autoplay; encrypted-media"
+                    allowFullScreen
+                  ></iframe>
+                )} */}
           </div>
-
+{/*  */}
          </div>
         </Col>
       </Row>
-
+{/*https://www.instagram.com/reel/CkxgzVrj56F/  */}
       </Container>
 
 

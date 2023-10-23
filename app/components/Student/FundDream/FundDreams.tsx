@@ -24,7 +24,7 @@ export const FundDreams = () => {
           <Row><Col xs={12} md={4} className="d-flex  justify-content-end" ><Image src={fundDreamSVG} style={{ width:'10%' }} className="d-flex  img-fluid w-5"  alt="" /></Col></Row>
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
-                  <Col xs={10} md={6}>
+                  <Col xs={8} md={6}>
                   <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive} w-xs-100 text-center letter-spacing-0`}>
                     Get affordable loans like never before!🥳
                   </span>

@@ -11,7 +11,7 @@ function Team() {
     <>
       <Container>
           <Row className="d-flex text-center mt-5 pt-5 justify-content-center">
-                <Col xs={12} md={2}>
+                <Col xs={4} md={2}>
                     <span className={`${gbStyle.titleChipSmall} justify-content-center mb-5`}>THE TEAM</span>
                 </Col>
           </Row>
@@ -19,7 +19,7 @@ function Team() {
             <Col xs={12} md={3} className="flex-grow-1">
               <Card className={styles.cooCardStyle}>
               <Card.Body>
-                <Col xs={12} md={3}>
+                <Col xs={4} md={3}>
                 <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCOO} justify-content-center`}>COO</span></Card.Title>
                 </Col>
                 <Card.Text>
@@ -33,7 +33,7 @@ function Team() {
             <Col xs={12} md={3} className="flex-grow-1">
               <Card className="border-0">
               <Card.Body>
-                <Col xs={12} md={3}>
+                <Col xs={4} md={3}>
                   <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCEO} justify-content-center`}>CEO</span></Card.Title>
                 </Col>
                 <Card.Text>
@@ -47,7 +47,7 @@ function Team() {
             <Col xs={12} md={3} className="flex-grow-1">
               <Card className="border-0">
               <Card.Body>
-                <Col xs={12} md={3}>
+                <Col xs={4} md={3}>
                   <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCTO} justify-content-center`}>CTO</span></Card.Title>
                 </Col>
                 <Card.Text>

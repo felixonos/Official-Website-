@@ -1,5 +1,5 @@
 .pensionHeroSection{
-    margin-top: 114px
+    margin-top: 114px,
 }
 .pWidth{
     width: 65%
@@ -19,4 +19,11 @@ background-clip: text;
    .pWidth{
     width: 90%
 }
+.mbSize{
+    margin-bottom: 71px
+}
+.pensionHeroSection{
+    margin-top: 50px
+}
+
 }

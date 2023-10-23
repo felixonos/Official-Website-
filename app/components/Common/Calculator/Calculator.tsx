@@ -74,7 +74,7 @@ function LoanCalculator() {
               </Col>
             </Row>
             <Row className="gap-md-5">
-              <Col xs={12} md={5}>
+              <Col xs={12} md={5} >
                 <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                 <ul>
                   <li className="list-group-item">
@@ -111,10 +111,10 @@ function LoanCalculator() {
                 </Row>
                 
                 <Row>
-                  <Col xs={12} md={5} className="mb-2">
+                  <Col xs={12} md={5} className="mb-2 text-center text-md-start">
                     <span className={styles.smallTitle}>You can get a loan up to</span>
                   </Col>
-                  <Col xs={12} md={10} className="mb-3">
+                  <Col xs={12} md={10} className="mb-3 text-center text-md-start">
                   <span className={styles.amountStyle}>{`₦${calculateValue}`}</span>
                   </Col>
                 </Row>

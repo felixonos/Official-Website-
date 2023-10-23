@@ -25,7 +25,7 @@ function WhyChooseUs() {
               
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
                 <h2 className={`${styles.fwBolder} ${styles.fwMobile}  mt-5`}>
-                    Here's why we are the ultimate choice for <span className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</span> pension loans
+                    Here's why we are the ultimate choice for <em className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</em> pension loans
                 </h2>
             </Col>
             <Col>

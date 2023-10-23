@@ -1,0 +1,18 @@
+@media (max-width: 768px) {
+    .titleResponsive{
+        padding: 6px 16px !important;
+        font-size: 12px !important;
+    }
+    .bgTextMobile{
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 40px;
+    }
+    .subTitleMobile{
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;  
+    }
+}

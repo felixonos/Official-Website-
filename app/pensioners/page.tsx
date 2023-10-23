@@ -1,14 +1,15 @@
 import React from 'react'
-import LoanCalculator from '../components/Student/Calculator/Calculator'
-import PentionerEligibility from '../components/Home/PensionerEligibility/PentionerEligibility'
+import LoanCalculator from '../components/Common/Calculator/Calculator'
 import FundDreams from '../components/Student/FundDream/FundDreams'
 import PartnerSection from '../components/Student/Partners/Partners'
-import WhyChooseUs from '../components/Student/WhyChooseUs/WhyChooseUs'
-import HowItWorkSection from '../components/Student/HowItWorks/HowItWorkSection'
-import Subscription from '../components/Student/Subscribe/Subscription'
+import WhyChooseUs from '../components/Common/WhyChooseUs/WhyChooseUs'
+import HowItWorkSection from '../components/Common/HowItWorks/HowItWorkSection'
+import Subscription from '../components/Common/Subscribe/Subscription'
 import Testimonials from '../components/Home/Testimonials/Testimonials'
 import ExperienceRetirement from '../components/Pensioners/ExperienceRetirement/ExperienceRetirement'
 import PensionerHero from '../components/Pensioners/PensionerHero/PensionerHero'
+import PentionerEligibility from '../components/Home/PensionerEligibility/PentionerEligibility'
+
 const Pensioners = () => {
   return (
   <main>
@@ -21,6 +22,8 @@ const Pensioners = () => {
       <WhyChooseUs/>
       <PentionerEligibility />
       <Subscription/>     
+      <Testimonials/>
+      <Subscription/>  
     </main>
   )
 }

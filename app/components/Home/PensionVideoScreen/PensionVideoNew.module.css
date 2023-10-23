@@ -27,13 +27,15 @@
 }
 
 .videoLayer{
- width: 486px;
+ /* width: 486px; */
+ width: 100%;
  height: 603px;
  border-radius: 29.732px;
 background: var(--penaid-grey-g-40, #E4E4E4);
 }
 .videoLayer2{
-    width: 466px;
+    /* width: 466px; */
+    width: 100%;
 height: 579px;
 padding-top: 11.99px 12.1px 12px;
 border-radius: 28.549px;

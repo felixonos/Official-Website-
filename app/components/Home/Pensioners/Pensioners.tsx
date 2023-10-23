@@ -121,7 +121,7 @@ const Pensioners = () => {
                    Learn More
                     <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
-                </div>
+          </div>
         </Col>
 
         <Col xs={12} md={5} className="flex-grow-1">

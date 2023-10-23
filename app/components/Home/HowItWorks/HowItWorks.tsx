@@ -45,6 +45,7 @@ const HowItWorks = () => {
                 justify
                 justify-content='space between'
               >
+
                 <Tab
                   eventKey="home"
                   title={
@@ -80,6 +81,7 @@ const HowItWorks = () => {
                     > Students</span>
                   }
                 >
+
                   {/* Tab content for Students */}
                   {/* <HowItWorkSection></HowItWorkSection> */}
                   <div className={style.hwItWkMainSection}>

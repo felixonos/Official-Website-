@@ -31,14 +31,7 @@ export const studentFAQs = [
       question: "What happens if my loan application is denied?",
       answer: "If your loan application is denied, you can contact the customer service team via email (Penaid@........) to ask for an explanation of why you were denied. You may also want to check your credit report to see if there are any errors or issues that need to be addressed."
     },
-    {
-      question: "How do I check the status of my loan application?",
-      answer: ""
-    },
-    {
-      question: "How long till I get to know the outcome of my application",
-      answer: ""
-    },
+  
     {
       question: "Can I apply for a loan if I am self-employed or have irregular income?",
       answer: "Yes, you can apply for a loan if you are self-employed. Your financials will be reviewed based on our credit risk acceptance criteria."

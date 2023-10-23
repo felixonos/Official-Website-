@@ -184,7 +184,11 @@ gap: 6px;
 
 @media (max-width: 768px){
   .primaryButtonGradient{
-    padding: 7px;
+    /* padding: 7px; */
+    font-size: 12px;
+  }
+  .typeColor{
+    font-size: 20px;
   }
 }
 .strokeColor{

@@ -1,220 +1,57 @@
-
-
-* .root{
-	padding: 0;
-	margin: 0;
-	text-decoration: none;
-	box-sizing: border-box;
-	list-style-type: none;
-}
-
-.pensionlayout{
-  width: 100%;
- height: 1077px;
- background: #FFF;
- /* border: 1px red solid; */
- }
-
- .pensioners {
-	width: 100%;
-	height: 100%;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	position: relative;
-	background: white;
-	padding: 0 46px;
-}
-.pen_topdiv {
-	padding: 20px;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-}
-.pensioners_text_container {
-	/* padding-left: 20px;
-	padding-right: 20px;
-	padding-top: 12px; */
-	/* padding-bottom: 12px; */
-  /* background: var(--penaid-grey-g-20, #F7F7F7); */
-  background: var(--penaid-orange-o-50, #FFF6E6);
-	border-radius: 20px;
-	/* justify-content: flex-start; */
-	/* align-items: flex-start; */
-	gap: 8px;
-	/* display: inline-flex;
-	width: 156px; */
-
-  display: flex;
-padding: 12px 20px;
-align-items: flex-start;
-gap: 8px;
-}
-.pensioners_text {
-	text-align: center;
-	font-size: 14px;
-	font-weight: 500;
-	letter-spacing: 3.36px;
-  color: var(--penaid-orange-o-300, #FFA500);
-	word-wrap: break-word;
-}
-.pen_bigtext {
-	margin: 0 auto;
-color: var(--penaid-grey-g-800, #3C3B39);
-text-align: center;
-
-font-size: 48px;
-font-style: normal;
-font-weight: 700;
-line-height: 72px;
-}
-.pen_bigtext2{
-	position: absolute;
-  top: -5px;
-  left: 5px;
-	content: "";
-	width: 170.01px;
-	height: 10.99px;
-}
-
-.threeIcons {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 32px;
-  }
-
-
-
-	/* -------------------------RE-USESABLE COMPONENT */
-
-.learnMore{
-	display: flex;
-	position: relative;
-	left: 22rem;
-	cursor: pointer;
-	top: 1rem;
-	border-bottom: 1px solid;
-	width: fit-content;
-
-	color: var(--penaid-grey-g-900, #32312F);
-	
-	font-size: 16px;
-	font-style: normal;
-	font-weight: 400;
-	line-height: normal;
-	cursor: pointer;
-	text-decoration-line: underline;
-
- }
-.learnMoreIcon{
-	position: relative;
-	left: .5rem;
- }
-.howItWorksBtn {
+.smallChip{
 	display: flex;
 	padding: 12px 20px;
 	align-items: flex-start;
 	gap: 8px;
-	border: none;
 	border-radius: 20px;
+	background:  #FFF6E6;
+	color:  #FFA500;
+	text-align: center;
 	font-size: 14px;
 	font-style: normal;
 	font-weight: 500;
 	line-height: normal;
-	color: var(--penaid-orange-o-300, #FFA500);
 	letter-spacing: 3.36px;
-	background: var(--penaid-orange-o-50, #FFF6E6);
 }
-.howItWorksTxt {
-	color: var(--penaid-grey-g-800, #3C3B39);
+.bgHeader{
+	color:  #3C3B39;
 	text-align: center;
 	font-size: 48px;
 	font-style: normal;
-	font-family: 'Satoshi medium';
 	font-weight: 700;
 	line-height: 72px;
 }
-.btnTextSection{
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 12px;
-	position: relative;
-	top: 52px;
+.buttomElement{
+display: flex;
+position: relative;
+top: 4rem;
 }
-.hwItWkMainSection {
-	display: flex;
-	gap: 5rem;
-	margin-top: 10rem;
+.columnsGap{
+margin-bottom: 6rem;
 }
-.stepTxtLg {
-	color: var(--penaid-grey-g-900, #32312F);
-	font-size: 16px;
+
+@media (max-width:768px) {
+.headerMobile{
+	font-size: 20px;
 	font-style: normal;
-	font-weight: 500;
-	line-height: 24px;
+	font-weight: 700;
+	line-height: 32px;
 }
-.stepTxtSm {
-	color: var(--penaid-grey-g-200, #848382);
-	font-family: 'Satoshi light';
+.columnsGap{
+	margin-bottom: 3rem;
+}
+
+.buttomElement{
+	top: 2rem;
+}
+.buttonMobile{
+	font-size: 12px;
+}
+.fontMobile{
 	font-size: 14px;
-	width: 255px;
-	font-style: normal;
-	font-weight: 400;
-}
-.stepOneInst {
-	display: flex;
-	flex-direction: column;
-	gap: 0.5rem;
-}
-.stepsOne {
-	color: var(--penaid-grey-g-60, #BFBFBF);
-	font-family: 'Satoshi';
-	font-size: 16px;
 	font-style: normal;
 	font-weight: 400;
 	line-height: normal;
+	width: 100%;
 }
-.steps {
-	display: flex;
-	flex-direction: column;
-	gap: 5rem;
-}
-.stepsContainer{
-	display: flex;
-	flex-direction: column;
-	margin: 0 3rem;
-	gap: 72px;
-}
-.stepsDetails {
-	display: flex;
-	flex-direction: column;
-	gap: 1rem;
-	transition: all 0.3s ease-in-out 0.1s;
-}
-.stepsDetails:hover {
-	transform: scale(1.1);
-}
-.getLoanStepsBtn{
-margin: 0 3.5rem;
-}
-.leftImg{
- position: relative;
- top: -3.5rem;
-}
-.getLoanBtn {
-	display: flex;
-	padding: 16px 48px;
-	align-items: flex-start;
-	gap: 8px;
-	color: #FFF;
-	font-family: 'Satoshi medium';
-	border: none;
-	position: relative;
-	top: 64px;
-	cursor: pointer;
-	border-radius: 40px;
-	background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
 }

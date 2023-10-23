@@ -43,12 +43,13 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage1.svg"
-                className="img-fluid rounded-start"
+                className="rounded-start w-100"
                 alt="..."
+                style={{borderRadius:'20px'}}
               />
             </div>
-            <div className="col-md-7"style={{height:'219px'}}>
-              <div className="card-body p-0 gap-1 ">
+            <div className="col-md-7">
+              <div className="card-body p-md-3 gap-1 ">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -79,12 +80,12 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage2.svg"
-                className="img-fluid rounded-start"
+                className="img-fluid rounded-start w-100"
                 alt="..."
               />
             </div>
-            <div className="col-md-7" style={{height:'219px'}}>
-              <div className="card-body p-0 gap-1">
+            <div className="col-md-7">
+              <div className="card-body p-md-3 gap-1">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -115,12 +116,12 @@ const Testimonials = () => {
             <div className="col-md-4">
               <img
                 src="/assets/images/common/testyImage3.svg"
-                className="img-fluid rounded-start"
+                className="img-fluid rounded-start w-100"
                 alt="..."
               />
             </div>
-            <div className="col-md-7" style={{height:'219px'}}>
-              <div className="card-body p-0">
+            <div className="col-md-7">
+              <div className="card-body p-md-3">
                 <img src="/assets/images/common/testIcon.svg" alt="" />
                 <h6 className="card-text">
                   {" "}
@@ -134,6 +135,9 @@ const Testimonials = () => {
             </div>
           </div>
         </div>
+
+
+
 
 
         {/* read more */}

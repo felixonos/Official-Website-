@@ -30,6 +30,8 @@ padding: 8px 0px;
   border: none
 }
 
+
+
 .nav-tabs .nav-link {
   display:flex;
   gap:12px;
@@ -106,7 +108,7 @@ padding: 8px 0px;
    .nav-link {
        width:100%;
     }
-   
+
     .nav-item{
       margin-bottom:0;
       padding: 8px 0px 8px 8px;

@@ -18,7 +18,7 @@ const convertYouTubeUrl = (url: string) => {
 
 
 const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
-  const processedVideoSrc = convertYouTubeUrl(videoSrc)
+  const processedVideoSrc :any= convertYouTubeUrl(videoSrc)
   return (
     <Container>
       <Row className="justify-content-center mt-5">

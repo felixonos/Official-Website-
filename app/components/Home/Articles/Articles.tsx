@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import React from 'react'
 import { Card, Col, Row } from 'react-bootstrap'
 import { Container } from 'react-bootstrap'

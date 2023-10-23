@@ -6,7 +6,10 @@
   	border: none;
     color: var(--penaid-grey-g-70);
      border-bottom: 4px solid var(--penaid-grey-g-30);
+
 }
+
+
 
 .infoTabContainer .nav-item .nav-link.active {
   color: var(--penaid-green-g-300);
@@ -24,9 +27,15 @@
 }
 
 .infoTabContainer.nav-tabs .nav-link {
-  border-radius: 0px;
+  /* border-radius: 0px;
+  width: ; */
 }
 
 .infoTabContainer.nav-tabs .nav-link.active{
   background: none;
+  border-radius: 0px;
+   display:block;
+  gap:0;
+  width: 100%;
+  text-align: center;
 }

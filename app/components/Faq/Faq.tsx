@@ -33,8 +33,8 @@ console.log(activeTab, 'activeTab')
         { showTabs && (
           <Col md={3}>
             <div className="tabs-container">
-                <Tabs 
-                    activeKey={activeTab} 
+                <Tabs
+                    activeKey={activeTab}
                     onSelect={(k) => k ? setActiveTab(k) : void 0}
                     className=""
                   >
@@ -64,9 +64,9 @@ console.log(activeTab, 'activeTab')
                         </div>
                       </Accordion.Header>
                         <Accordion.Body className="pt-0">
-                          
+
                             {faq.answer}
-                          
+
                       </Accordion.Body>
                     </Accordion.Item>
                   ))}
@@ -83,7 +83,7 @@ console.log(activeTab, 'activeTab')
                       </Accordion.Body>
                     </Accordion.Item>
                   ))}
-                
+
                 </Accordion>
               </div>
         </Col>

@@ -9,9 +9,9 @@ function LoanCalculator() {
   const svgRef = useRef<any>(null);
   const [inputAmount, setInputAmount] = useState(0);
 
-  
+
   useEffect(() => {
-    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');    
+    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;

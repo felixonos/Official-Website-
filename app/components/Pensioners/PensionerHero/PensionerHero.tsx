@@ -11,12 +11,12 @@ const PensionerHero = () => {
                 <Col xs={12} md={7} className={styles.mbSize}>
                     <div className='d-flex justify-content-between'>
 
-                        <p className={`${badgeStyle.homeChip} ${styles.chipPadding}`}> 
-                            Now, pensioners can access affordable loans! 🥳 
+                        <p className={`${badgeStyle.homeChip} ${styles.chipPadding}`}>
+                            Now, pensioners can access affordable loans! 🥳
                          </p>
                         {/* <img src="/assets/images/common/Frame.svg"> */}
                      </div>
-                     
+
                     <h1 className="text-start">Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>
                     <p className={`${styles.pWidth} description`}>We provide social and economic safety nets to pensioners to help them achieve their life-long dreams.</p>
                      <Button className={`${gbStyle.primaryButtonGradient} penButton  d-none d-md-inline-block`}>

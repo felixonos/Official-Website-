@@ -15,7 +15,7 @@ import Testimonials from './components/Home/Testimonials/Testimonials'
 export default function Home() {
   return (
     <main>
-      <PensionVideo videoSrc={''}/>
+      <PensionVideo/>
     <Calculator/>
      <Pensioners/>
       <PentionerEligibility/>

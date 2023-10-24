@@ -33,14 +33,14 @@ function HowItWorkSection() {
           <Row>
              <Col xs={12} md={6}>
                 <div className={styles.leftImgsc}>
-                  <img className={styles.leftImg} 
+                  <img className={styles.leftImg}
                    style={{
                     width: '90%',
                     height:'100%'
                   }}
                   src="/assets/images/students/StudentLadypix.svg" alt="" />
                 </div>
-             </Col> 
+             </Col>
              <Col xs={12} md={6} className="mt-5">
                 <Container className={styles.stepsContainer}>
                   <Row className="gap-5">
@@ -59,25 +59,25 @@ function HowItWorkSection() {
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Fill in your pension and loan details
                         </span>
-                      </Row> 
+                      </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
                           Tell us your monthly pension and choose the loan
                           structure.
                         </span>
-                      </Row>    
+                      </Row>
                     </Col>
                     <Col className="gap-md-5">
                       <Row>
                         <Col  xs={12} md={8} className="d-flex">
                         <span className={`${gbStyle.fontSixTeen} ${styles.lightGreBg} mb-3`}>STEP 2</span>
                         </Col>
-                      </Row>  
+                      </Row>
                       <Row>
                         <Col  xs={12} md={4}>
                           <img src="/assets/images/students/studentStep2.svg" className="mb-3" alt="" />
                         </Col>
-                      </Row>  
+                      </Row>
                       <Row>
                       <span className={`${gbStyle.fontSixTeen} mb-3`}>
                         Fill in your details and documentation
@@ -106,14 +106,14 @@ function HowItWorkSection() {
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
                           Register modes of payment
                         </span>
-                        </Row>   
+                        </Row>
                         <Row>
                           <span className={`${gbStyle.p1}`}>
                             After your loan gets approved in principle, verify
                             your mode of repayment.
                           </span>
                         </Row>
-                          
+
                     </Col>
                     <Col className="gap-md-5">
                       <Row>
@@ -157,16 +157,16 @@ function HowItWorkSection() {
                       <img
                         src="/assets/images/students/studentArrow-forward.svg"
                         alt=""
-                      /> 
+                      />
                     </span>
                   </a>
                   </Col>
                 </Row>
-                
+
              </Col>
-          </Row>  
+          </Row>
       </Container>
-      
+
     </>
   );
 }

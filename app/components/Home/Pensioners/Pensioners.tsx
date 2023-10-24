@@ -2,7 +2,7 @@
 'use client'
 import React from 'react'
 import { Card, ListGroup } from 'react-bootstrap'
-import { Col, Container, img, Row } from 'react-bootstrap'
+import { Col, Container,Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
 import gbStyle from "../../common.module.css"
 

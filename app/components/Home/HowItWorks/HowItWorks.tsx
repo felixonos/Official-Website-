@@ -4,14 +4,14 @@ import style from './HowItWorksNew.module.css'
 import Tabs from '@/node_modules/react-bootstrap/esm/Tabs'
 import { Col, Container, Row, Tab } from '@/node_modules/react-bootstrap/esm/index'
 import HowItWorkSection from '../../Common/HowItWorks/HowItWorkSection'
-import StudentLadypix from "../../../../public/assets/images/students/StudentLadypix.svg";
-import pensionWoman from "../../../../public/assets/images/common/pensionWoman.svg";
-import Step1Icon from "../../../../public/assets/images/students/studentStep1.svg";
-import Step12con from "../../../../public/assets/images/students/studentStep2.svg";
-import Step13con from "../../../../public/assets/images/students/studentStep3.svg";
-import Step14con from "../../../../public/assets/images/students/studentStep4.svg";
+import StudentLadypix from "../../../../assets/images/students/StudentLadypix.svg";
+import pensionWoman from "../../../../assets/images/common/pensionWoman.svg";
+import Step1Icon from "../../../../assets/images/students/studentStep1.svg";
+import Step12con from "../../../../assets/images/students/studentStep2.svg";
+import Step13con from "../../../../assets/images/students/studentStep3.svg";
+import Step14con from "../../../../assets/images/students/studentStep4.svg";
 import './HowItWorks.css'
-import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
+import arrowIcon from "../../../../assets/images/students/studentArrow-forward.svg";
 import gblStyle from '../../common.module.css';
 import gbStyle from "../../common.module.css";
 import img from "next/image";
@@ -83,7 +83,7 @@ const HowPensionWorks = () => {
                     width: '90%',
                     height:'100%'
                   }}
-                  src={pensionWoman} alt="" />
+                  src="/assets/images/common/pensionWoman.svg" alt="" />
                 </div>
              </Col>
              <Col xs={12} md={6} className="mt-5">
@@ -97,7 +97,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <img src={Step1Icon} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep1.svg" className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
@@ -120,7 +120,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col  xs={12} md={4}>
-                          <img src={Step12con} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep2.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                       <Row>
@@ -144,7 +144,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <img src={Step13con} className="mb-3" alt="" />
+                         <img src="/assets/images/students/studentStep3.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
@@ -168,7 +168,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <img src={Step14con} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep4.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -229,7 +229,7 @@ const HowStudentWorks = () => {
                     width: '90%',
                     height:'100%'
                   }}
-                  src={StudentLadypix} alt="" />
+                  src="/assets/images/students/StudentLadypix.svg" alt="" />
                 </div>
              </Col>
              <Col xs={12} md={6} className="mt-5">
@@ -243,18 +243,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <img src={Step1Icon} className="mb-3" alt="" />
+                          <img src="/assets/images/common/gradIcon.svg" className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Fill in your pension and loan details
+                        Browse Universities and Courses
                         </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Tell us your monthly pension and choose the loan
-                          structure.
+                        Select University Course & Configure Loan Amount
                         </span>
                       </Row>
                     </Col>
@@ -266,17 +265,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col  xs={12} md={4}>
-                          <img src={Step12con} className="mb-3" alt="" />
+                          <img src="/assets/images/common/gradIcon2.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                       <Row>
                       <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                        Fill in your details and documentation
+                        Fill Student and Sponsor Details
                       </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Fill out all your details and upload your documents.
+                        Fill out details for the sponsor as well as the student.
                         </span>
                       </Row>
                     </Col>
@@ -290,18 +289,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <img src={Step13con} className="mb-3" alt="" />
+                         <img src="/assets/images/common/gradIcon3.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Register modes of payment
+                        Submit Documents
                         </span>
                         </Row>
                         <Row>
                           <span className={`${gbStyle.p1}`}>
-                            After your loan gets approved in principle, verify
-                            your mode of repayment.
+                          Submit sponsor and student documents then await verification.
                           </span>
                         </Row>
 
@@ -314,7 +312,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <img src={Step14con} className="mb-3" alt="" />
+                          <img src="/assets/images/students/studentStep4.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -325,8 +323,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Your loan gets approved and disbursed after
-                          verification of your repayment method.
+                        Verify your mode of repayments, upload proof of deposit, and the loan gets disbursed.
                         </span>
                       </Row>
                     </Col>

@@ -16,7 +16,7 @@ function WhyChooseUs() {
               <img src="/assets/images/students/studentShape.svg" alt="Burst Icon" className="mb-3" />
           </Col>
             <Col xs={11} className="text-center w-100">
-              
+
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
                 <h2 className={`${styles.fwBolder} ${styles.fwMobile}  mt-5`}>
                     Here's why we are the ultimate choice for <em className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</em> pension loans
@@ -96,7 +96,7 @@ function WhyChooseUs() {
 
     </Container>
     </>
-   
+
   )
 }
 

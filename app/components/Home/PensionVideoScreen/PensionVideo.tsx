@@ -1,11 +1,9 @@
 import React from 'react';
-import {Col, Container, Row,img , Button} from 'react-bootstrap';
+import {Col, Container, Row, Button} from 'react-bootstrap';
 import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
-interface VideoCardProps {
-  videoSrc: string;
-}
+
 
 
 // const convertYouTubeUrl = (url:any) => {
@@ -16,11 +14,13 @@ interface VideoCardProps {
 // };
 
 
-const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
-  // const processedVideoSrc = convertYouTubeUrl(videoSrc)
+
+
+
+const PensionVideo = () => {
+  const processedVideoSrc = "https://www.youtube.com/watch?v=eVISodZLB1s "
 
   return (
-    // <h1 className={style.set}>I love you</h1>
     <>
 
       <Container>
@@ -39,20 +39,20 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
 
 
           <h1 >
-            Turn your <em >pension </em> into
+            Turn your <em>pension </em> into
             possibilities with customized loan solutions
           </h1>
 
           <p >
             ​We exist to help pensioners and students turn their retirement and
             educational dreams into reality.{" "}
-            <span >It’s that easy!</span>
+            <span className={style.easy}>It’s that easy!</span>
           </p>
 
 
           <Row className='d-flex gap-3 mt-4'>
             <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} penButton w-100 text-center`}>
+          <Button className={`${gbStyle.primaryButtonGradient} ${style.btnTxt} penButton w-100 text-center`}>
           Get a Loan in less than 5 minutes
           </Button>
             </Col>
@@ -73,20 +73,18 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
          <div className={style.videoLayer2}>
           <div className={style.videoLayer}>
             {/* <div >Video here</div> */}
-            {/* {processedVideoSrc && (
                   <iframe
-                    src={processedVideoSrc}
+                    // src={processedVideoSrc}
                     width="100%"
-                    allow="autoplay; encrypted-media"
+                    loading="lazy"
+                    height="315"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
-                  ></iframe>
-                )} */}
+                  />
           </div>
-{/*  */}
          </div>
         </Col>
       </Row>
-{/*https://www.instagram.com/reel/CkxgzVrj56F/  */}
       </Container>
 
 

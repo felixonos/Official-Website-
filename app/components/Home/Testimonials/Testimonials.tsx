@@ -26,7 +26,7 @@ const Testimonials = () => {
           </Col>
         </Row>
 
-        {/* Image card sections with text */}
+        {/* img card sections with text */}
       <Col>
         <div
           className="card mb-3 "

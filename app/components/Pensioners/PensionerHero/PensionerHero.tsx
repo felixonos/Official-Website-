@@ -14,7 +14,7 @@ const PensionerHero = () => {
                         <p className={`${badgeStyle.homeChip} ${styles.chipPadding}`}> 
                             Now, pensioners can access affordable loans! 🥳 
                          </p>
-                        {/* <Image src="/assets/images/common/Frame.svg"> */}
+                        {/* <img src="/assets/images/common/Frame.svg"> */}
                      </div>
                      
                     <h1 className="text-start">Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>

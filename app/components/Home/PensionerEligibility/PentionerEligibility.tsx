@@ -3,7 +3,7 @@
 'use client'
 import React from 'react'
 import style from './PentionerEligibilityNew.module.css'
-import { img, ListGroup} from 'react-bootstrap';
+import {ListGroup} from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';

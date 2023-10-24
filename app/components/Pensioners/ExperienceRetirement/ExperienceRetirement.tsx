@@ -2,7 +2,6 @@
 
 import React from 'react'
 import {Container, Row, Col,Button, Card,} from 'react-bootstrap';
-import img from "next/image";
 import styles from "./ExperienceRetirement.module.css";
 import commonStyle from '../../common.module.css'
 

@@ -1,12 +1,6 @@
 import React from 'react'
 import './Footer.css'
 import styles from './Footer.module.css'
-import img from 'next/image'
-import logo from '../../../public/assets/images/common/logo.svg'
-import facebook from '../../../public/assets/images/socials/facebook.svg'
-import linkedin from '../../../public/assets/images/socials/linkedin.svg'
-import instagram from '../../../public/assets/images/socials/instagram.svg'
-import twitter from '../../../public/assets/images/socials/twitter.svg'
 import { Container, Row , Col} from 'react-bootstrap'
 
 const Footer = () => {
@@ -14,13 +8,13 @@ const Footer = () => {
     <Container>
       <Row className="justify-content-between">
      <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
-            <img src={logo}  alt="Penaid logo"/>
+            <img src="/assets/images/common/logo.svg"  alt="Penaid logo"/>
             <p className='para-width'>Providing social and economic safety nets to pensioners, students and other underserved communities across Africa</p>
             <div className="social-icons">
-                <img src={linkedin} alt="LinkedIn" className="mr-2" />
-                <img src={twitter} alt="Twitter" className="mr-2" />
-                <img src={instagram} alt="Instagram" className="mr-2" />
-                <img src={facebook} alt="Facebook" />
+                <img src="/assets/images/socials/linkedin.svg" alt="LinkedIn" className="mr-2" />
+                <img src="/assets/images/socials/twitter.svg" alt="Twitter" className="mr-2" />
+                <img src="/assets/images/socials/instagram.svg" alt="Instagram" className="mr-2" />
+                <img src="/assets/images/socials/facebook.svg" alt="Facebook" />
             </div>
         </Col>
         <Col xs={6} md={2} className="mb-3 mb-md-0 order-1 order-md-1 max-content-xs">

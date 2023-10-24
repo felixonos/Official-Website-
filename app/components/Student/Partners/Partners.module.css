@@ -46,7 +46,7 @@
     line-height: 32px;
   }
   .stroke::before {
-    width: 100px; 
+    width: 60px; 
   }
   .chipMobile{
     padding: 12px 20px !important;

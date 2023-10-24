@@ -1,9 +1,6 @@
 "use client";
 import React from "react";
-import fundDreamImg from "../../../../public/assets/images/students/student_fimg.svg";
-import fundDreamSVG from "../../../../public/assets/images/students/K9.svg";
 import styles from "./FundDreams.module.css";
-import img from "next/image";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
@@ -21,11 +18,11 @@ export const FundDreams = () => {
     <>
         <Container className="d-flex">
           <Row className="align-item-center mt-5">
-          <Row><Col xs={12} md={4} className="d-flex  justify-content-end" ><img src={fundDreamSVG} style={{ width:'10%' }} className="d-flex  img-fluid w-5"  alt="" /></Col></Row>
+          <Row><Col xs={12} md={4} className="d-flex  justify-content-end" ><img src="/assets/images/students/K9.svg" style={{ width:'10%' }} className="d-flex  img-fluid w-5"  alt="" /></Col></Row>
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
                   <Col xs={8} md={6}>
-                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive} w-xs-100 text-center letter-spacing-0`}>
+                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive}  text-center letter-spacing-0`}>
                     Get affordable loans like never before!🥳
                   </span>
                   </Col>
@@ -45,7 +42,7 @@ export const FundDreams = () => {
                     </span>
                   </Col>
                 </Row>
-                 <Row className="text-center justify-content-center">
+                 <Row>
                     <Col xs={11} md={7}>
                     <Button
                       onClick={scrollToLoanCalculator}
@@ -58,14 +55,16 @@ export const FundDreams = () => {
             </Col>
             <Col xs={12} md={6} className="align-item-center w-xs-100">
                 <img
-                  src={fundDreamImg}
+                  src="/assets/images/students/student_fimg.svg"
                   alt="image here"
-                   style={{
-                     width: '100%',
+                  style={{
+                    width: '100%',
                      height:'100%',
                      objectFit: 'cover',
                      position: 'relative'
                    }}
+                   
+                  
                 />
             </Col>
           </Row>

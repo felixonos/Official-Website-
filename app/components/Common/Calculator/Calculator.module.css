@@ -93,7 +93,7 @@
 }
 @media (min-width: 768px) {
     .imgMobile{
-        width: 70% !important;  
+        width: 100% !important;  
         position: relative;
         top: 3rem;
         

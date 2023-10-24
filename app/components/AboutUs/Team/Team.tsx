@@ -1,9 +1,5 @@
 import React from "react";
-import img from "next/image";
 import styles from "./Team.module.css";
-import teamMPImage1 from "../../../../public/assets/images/aboutus/aboutusImg5.svg";
-import teamMPImage2 from "../../../../public/assets/images/aboutus/aboutusImg6.svg";
-import teamMPImage3 from "../../../../public/assets/images/aboutus/aboutusImg7.svg";
 import { Card, Col, Container, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 function Team() {

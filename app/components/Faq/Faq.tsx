@@ -4,15 +4,8 @@ import React, { useState } from 'react'
 import { AiFillMinusCircle, AiFillPlusCircle } from 'react-icons/ai';
 import {Container, Row, Col, Accordion, Button, Card, Tab, Tabs } from 'react-bootstrap';
 import './Faq.css'
-// import img from 'next/image'
 import { studentFAQs } from './student';
 import {pensionerFAQs} from './pensioners'
-import activeuser from '../../../public/assets/images/faq/user-active.svg'
-import activeMobileUser from '../../../public/assets/images/faq/mobileuser-active.svg'
-import nonactiveuser from '../../../public/assets/images/faq/user-not-active.svg'
-import nonactivecap from '../../../public/assets/images/faq/graduation-cap-not-active.svg'
-import activecap from '../../../public/assets/images/faq/graduation-cap-active.svg'
-import wave from '../../../public/assets/images/faq/faq-wavy.svg'
 import gbStyle  from '../common.module.css';
 import styles from './Faq.module.css'
 const { faqSubHeading, width, customRight, faqFooterMargin, haveAQuestion, reachOutText } = styles
@@ -32,7 +25,7 @@ console.log(activeTab, 'activeTab')
                     <h4 className={`${width} faqSubTitle`}>We have answered any questions that you may have. If there are more, Please reach out to us.</h4>
                 </Col>
           </Row>
-          <img src={wave} className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/>
+          <img src="/assets/images/faq/faq-wavy.svg" className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/> 
         </div>
         )
        }
@@ -47,14 +40,13 @@ console.log(activeTab, 'activeTab')
                   >
                     <Tab eventKey="pensioners" title={
                     <>
-                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? activeMobileUser : nonactiveuser } alt="pensioners"/>
-                      <img className="d-none d-md-block" src={activeTab === 'pensioners'? activeuser: nonactiveuser } alt="pensioners"/> Pensioner
+                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? "/assets/images/faq/mobileuser-active.svg" : "/assets/images/faq/user-not-active.svg" } alt="pensioners"/> 
+                      <img className="d-none d-md-block" src={activeTab === 'pensioners'? "/assets/images/faq/user-active.svg": "/assets/images/faq/user-not-active.svg" } alt="pensioners"/> Pensioner
                     </>
                   }></Tab>
                 <Tab eventKey="students" title={<>
-                  <img className="d-block d-md-none" src={activeTab === 'students' ? activeMobileUser : nonactivecap} alt="students" />
-
-                  <img  className="d-none d-md-block" src={activeTab === 'students' ? activecap : nonactivecap} alt="students" />
+                  <img className="d-block d-md-none" src={activeTab === 'students' ? "/assets/images/faq/mobileuser-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
+                  <img  className="d-none d-md-block" src={activeTab === 'students' ? "/assets/images/faq/graduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
                   Students</>}></Tab>
                 </Tabs>
             </div>

@@ -16,6 +16,13 @@
     background: var(--penaid-grey-g-20, #F7F7F7);
     margin-top: 47px;
 }
+.headline{
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 72px;
+    margin: 16px 0 !important;
+}
 
 .homeChip{
     display: flex;
@@ -76,6 +83,10 @@ gap: 8px;
 .sectionOne{
     background: none;
 }
+.headline{
+    font-size:28px;
+    line-height: 40px;
+   }
 }
 
 .easy{

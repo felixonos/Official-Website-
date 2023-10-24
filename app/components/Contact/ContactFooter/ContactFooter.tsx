@@ -7,6 +7,7 @@ import twitter from "../../../../public/assets/images/socials/twitter.svg";
 import img from "next/image";
 import { Container } from "react-bootstrap/lib/Tab";
 
+
 const {
   footerHeader,
   socialIcons,

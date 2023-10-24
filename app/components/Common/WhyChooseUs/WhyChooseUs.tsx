@@ -5,6 +5,8 @@ import React from 'react'
 import {Container, Row, Col, Card,} from 'react-bootstrap';
 import waveIcon from "../../../../public/assets/images/students/studentWYCUWave.svg";
 import commonStyle from '../../common.module.css'
+import style from './WhyChooseUs.module.css'
+
 import styles from "./WhyChooseUs.module.css";
 
 function WhyChooseUs() {
@@ -12,14 +14,11 @@ function WhyChooseUs() {
     <>
       <Container className={styles.mainContent}>
         <Row className={styles.rowMarginbottom}>
-          <Col>
-              <img src="/assets/images/students/studentShape.svg" alt="Burst Icon" className="mb-3" />
-          </Col>
-            <Col xs={11} className="text-center w-100">
-
+            <Col xs={11} className="text-center w-100 position-relative">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
-                <h2 className={`${styles.fwBolder} ${styles.fwMobile}  mt-5`}>
-                    Here's why we are the ultimate choice for <em className={`${commonStyle.strokeColor} ${styles.stroke}`}>affordable</em> pension loans
+                 <img src="/assets/images/students/studentShape.svg" alt="Burst Icon" className={`mb-3 position-absolute ${style.starSize}`} />
+                <h2 className={`${styles.whyChooseUs} mt-4`}>
+                    Here's why we are the ultimate choice for <span className={`${styles.stroke} ${commonStyle.strokeColor}`}>affordable</span> pension loans
                 </h2>
             </Col>
             <Col>

@@ -194,7 +194,11 @@ function LoanCalculator() {
                     />
                   </Col>
                 </Row>
-
+                 <Row>
+                      <Button onClick={onGetStarted} className={`${styles.buttonSyle} mt-2 top-0`}>Get Started
+                      <img src="/assets/images/students/studentArrow-forward.svg" className="mt-1" alt=""/>
+                      </Button>
+                  </Row>
             </Col>
 
           </Card>

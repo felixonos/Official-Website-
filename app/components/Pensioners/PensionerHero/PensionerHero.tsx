@@ -1,8 +1,8 @@
 import React from 'react'
 import { Container, Row, Col, Button} from 'react-bootstrap';
-import styles from "./PensionerHero.module.css";
 import badgeStyle from "../../Home/PensionVideoScreen/PensionVideoNew.module.css";
 import gbStyle  from '../../common.module.css';
+import styles from "./PensionerHero.module.css";
 
 const PensionerHero = () => {
      return (

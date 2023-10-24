@@ -2,16 +2,16 @@
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
 import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
-import Image from "next/image";
+import img from "next/image";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
   const svgRef = useRef<any>(null);
   const [inputAmount, setInputAmount] = useState(0);
 
-  
+
   useEffect(() => {
-    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');    
+    const amountTextElement = svgRef?.current?.contentDocument?.getElementById('loanAmountValue');
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
@@ -107,7 +107,7 @@ function LoanCalculator() {
                     <div className={styles.getStartedBtn}>
                       <button className={styles.btnGetStarted}>
                         Get Started
-                        <Image src={arrowIcon} alt="" />
+                        <img src={arrowIcon} alt="" />
                       </button>
                     </div>
                   </div>

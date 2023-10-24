@@ -2,7 +2,7 @@
 
 import React from 'react'
 import {Container, Row, Col,Button, Card,} from 'react-bootstrap';
-import Image from "next/image";
+import img from "next/image";
 import styles from "./ExperienceRetirement.module.css";
 import commonStyle from '../../common.module.css'
 
@@ -42,7 +42,7 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
             </Card.Body>
            </Card>
     </Container>
-    
+
   )
 }
 

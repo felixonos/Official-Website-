@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import Image from "next/image";
+import img from "next/image";
 import { Button, Card } from "react-bootstrap";
 import {  Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
@@ -26,7 +26,7 @@ function LoanCalculator() {
     window.open('https://edu.penaid.co/#/auth/login', '_blank');
   }
 
-  const onAmountChange = (value: any) => {    
+  const onAmountChange = (value: any) => {
     setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
@@ -61,7 +61,7 @@ function LoanCalculator() {
             </Row>
         </Col>
         <Col xs={12} md={6} className="mt-5 flex-grow-1">
-          <Card className="p-4 rounded-4 border-0 d-flex"> 
+          <Card className="p-4 rounded-4 border-0 d-flex">
             <Row className="d-flex text-center justify-content-center">
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.subtitleText} fw-bold`}>Loan Calculator</span>
@@ -78,7 +78,7 @@ function LoanCalculator() {
                 <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                 <ul>
                   <li className="list-group-item">
-                    <input                      
+                    <input
                       className="form-check-input me-1"
                       type="checkbox"
                       value=""
@@ -109,7 +109,7 @@ function LoanCalculator() {
                     />
                   </Col>
                 </Row>
-                
+
                 <Row>
                   <Col xs={12} md={5} className="mb-2 text-center text-md-start">
                     <span className={styles.smallTitle}>You can get a loan up to</span>
@@ -121,7 +121,7 @@ function LoanCalculator() {
                 <Row>
                   <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
                     <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
-                    <Image src={forwardIcon} className="mt-1" alt=""/>
+                    <img src={forwardIcon} className="mt-1" alt=""/>
                     </Button>
                   </Col>
                 </Row>
@@ -140,7 +140,7 @@ function LoanCalculator() {
         </Col>
     </Row>
     </Card>
-      
+
     </>
   );
 }

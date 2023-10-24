@@ -2,7 +2,7 @@
 'use client'
 import React from 'react'
 import { Card, ListGroup } from 'react-bootstrap'
-import { Col, Container, Image, Row } from 'react-bootstrap'
+import { Col, Container, img, Row } from 'react-bootstrap'
 import style from './PensionersNew.module.css'
 import gbStyle from "../../common.module.css"
 
@@ -129,7 +129,7 @@ const Pensioners = () => {
           <Card style={{border:'none'}}>
 
           <div>
-            <Image
+            <img
               src="/assets/images/common/pensionAward.svg"
               alt="pensionAward"
               style={{
@@ -140,7 +140,7 @@ const Pensioners = () => {
 
           <Row className="d-flex gap-2">
             <Col xs={5} md={5} className="flex-grow-1">
-              <Image
+              <img
                 src="/assets/images/common/loanDisbursed.svg"
                 alt="loan-disbursed"
                 style={{
@@ -150,7 +150,7 @@ const Pensioners = () => {
             </Col>
 
             <Col xs={5} md={5} className="flex-grow-1">
-              <Image
+              <img
                 src="/assets/images/common/HappyBeneficiary.svg"
                 alt="beneficiary"
                 style={{

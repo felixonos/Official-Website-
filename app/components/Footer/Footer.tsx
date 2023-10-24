@@ -1,7 +1,7 @@
 import React from 'react'
 import './Footer.css'
 import styles from './Footer.module.css'
-import Image from 'next/image'
+import img from 'next/image'
 import logo from '../../../public/assets/images/common/logo.svg'
 import facebook from '../../../public/assets/images/socials/facebook.svg'
 import linkedin from '../../../public/assets/images/socials/linkedin.svg'
@@ -14,13 +14,13 @@ const Footer = () => {
     <Container>
       <Row className="justify-content-between">
      <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
-            <Image src={logo}  alt="Penaid logo"/>
+            <img src={logo}  alt="Penaid logo"/>
             <p className='para-width'>Providing social and economic safety nets to pensioners, students and other underserved communities across Africa</p>
             <div className="social-icons">
-                <Image src={linkedin} alt="LinkedIn" className="mr-2" />
-                <Image src={twitter} alt="Twitter" className="mr-2" />
-                <Image src={instagram} alt="Instagram" className="mr-2" />
-                <Image src={facebook} alt="Facebook" />
+                <img src={linkedin} alt="LinkedIn" className="mr-2" />
+                <img src={twitter} alt="Twitter" className="mr-2" />
+                <img src={instagram} alt="Instagram" className="mr-2" />
+                <img src={facebook} alt="Facebook" />
             </div>
         </Col>
         <Col xs={6} md={2} className="mb-3 mb-md-0 order-1 order-md-1 max-content-xs">

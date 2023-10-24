@@ -1,11 +1,9 @@
 import React from 'react';
-import {Col, Container, Row,Image , Button} from 'react-bootstrap';
+import {Col, Container, Row, Button} from 'react-bootstrap';
 import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
-interface VideoCardProps {
-  videoSrc: string;
-}
+
 
 
 // const convertYouTubeUrl = (url:any) => {
@@ -16,11 +14,13 @@ interface VideoCardProps {
 // };
 
 
-const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
-  // const processedVideoSrc = convertYouTubeUrl(videoSrc)
+
+
+
+const PensionVideo = () => {
+  const processedVideoSrc = "https://www.youtube.com/watch?v=eVISodZLB1s "
 
   return (
-    // <h1 className={style.set}>I love you</h1>
     <>
 
       <Container>
@@ -32,7 +32,7 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
                 <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> <span className={style.p1}>Get affordable loans
                 like never before! 🥳</span>
               </p>
-            {/* <Image className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></Image> */}
+            {/* <img className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></img> */}
           </div>
 
 
@@ -59,7 +59,7 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
 
               <Col xs={12} md={5} className={style.play}>
               <div  className="align-self-center mt-3">
-                <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
+                <img src="/assets/images/common/Gridicons_play.svg" alt="" ></img>
                 <span > Play Testimonial Video</span>
               </div>
               </Col>
@@ -73,20 +73,18 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
          <div className={style.videoLayer2}>
           <div className={style.videoLayer}>
             {/* <div >Video here</div> */}
-            {/* {processedVideoSrc && (
                   <iframe
-                    src={processedVideoSrc}
+                    // src={processedVideoSrc}
                     width="100%"
-                    allow="autoplay; encrypted-media"
+                    loading="lazy"
+                    height="315"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
-                  ></iframe>
-                )} */}
+                  />
           </div>
-{/*  */}
          </div>
         </Col>
       </Row>
-{/*https://www.instagram.com/reel/CkxgzVrj56F/  */}
       </Container>
 
 

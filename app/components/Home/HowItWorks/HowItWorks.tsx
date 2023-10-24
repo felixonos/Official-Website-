@@ -243,18 +243,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <img src="/assets/images/students/studentStep1.svg" className="mb-3" alt="" />
+                          <img src="/assets/images/common/gradIcon.svg" className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Fill in your pension and loan details
+                        Browse Universities and Courses
                         </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Tell us your monthly pension and choose the loan
-                          structure.
+                        Select University Course & Configure Loan Amount
                         </span>
                       </Row>
                     </Col>
@@ -266,17 +265,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col  xs={12} md={4}>
-                          <img src="/assets/images/students/studentStep2.svg" className="mb-3" alt="" />
+                          <img src="/assets/images/common/gradIcon2.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                       <Row>
                       <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                        Fill in your details and documentation
+                        Fill Student and Sponsor Details
                       </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Fill out all your details and upload your documents.
+                        Fill out details for the sponsor as well as the student.
                         </span>
                       </Row>
                     </Col>
@@ -290,18 +289,17 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <img src="/assets/images/students/studentStep3.svg" className="mb-3" alt="" />
+                         <img src="/assets/images/common/gradIcon3.svg" className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Register modes of payment
+                        Submit Documents
                         </span>
                         </Row>
                         <Row>
                           <span className={`${gbStyle.p1}`}>
-                            After your loan gets approved in principle, verify
-                            your mode of repayment.
+                          Submit sponsor and student documents then await verification.
                           </span>
                         </Row>
 
@@ -325,8 +323,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Your loan gets approved and disbursed after
-                          verification of your repayment method.
+                        Verify your mode of repayments, upload proof of deposit, and the loan gets disbursed.
                         </span>
                       </Row>
                     </Col>

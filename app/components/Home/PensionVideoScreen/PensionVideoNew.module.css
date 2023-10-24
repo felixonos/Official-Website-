@@ -69,5 +69,19 @@ gap: 8px;
 .videoLayer{
     height: 470.839px;
 }
+.btnTxt{
+    display: flex;
+    justify-content: center;
+}
+.sectionOne{
+    background: none;
+}
+}
+
+.easy{
+    background: linear-gradient(91deg, #CF8908 47.51%, #53C273 72.61%);
+    background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
 }
 

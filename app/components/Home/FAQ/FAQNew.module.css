@@ -1,0 +1,9 @@
+.contact{
+  color: var(--penaid-orange-o-300, #FFA500);
+  font-weight: 700;
+  line-height: 28px;
+  text-decoration-line: underline;
+}
+.moreQ{
+  color: var(--penaid-grey-g-700, #494846);
+}

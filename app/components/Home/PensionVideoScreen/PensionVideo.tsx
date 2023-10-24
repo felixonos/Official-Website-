@@ -38,7 +38,7 @@ const PensionVideo = () => {
 
 
 
-          <h1 >
+          <h1 className={style.headline}>
             Turn your <em>pension </em> into
             possibilities with customized loan solutions
           </h1>

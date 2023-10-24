@@ -1,9 +1,13 @@
+/* eslint-disable @next/next/no-img-element */
 import React from "react";
 import styles from "./ContactFooter.module.css";
-import facebook from "../../../../public/assets/images/socials/facebook.svg";
-import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
-import instagram from "../../../../public/assets/images/socials/instagram.svg";
-import twitter from "../../../../public/assets/images/socials/twitter.svg";
+// import facebook from "../../../../public/assets/images/socials/facebook.svg";
+// import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
+// import instagram from "../../../../public/assets/images/socials/instagram.svg";
+// import twitter from "../../../../public/assets/images/socials/twitter.svg";
+
+
+
 import img from "next/image";
 import { Container } from "react-bootstrap";
 
@@ -26,10 +30,26 @@ const ContactFooter = () => {
             <div className="col-6 col-md-12">
               <h2 className={` ${footerHeader}`}>Social Media</h2>
               <div className={` ${socialIcons}`}>
-                <img src={linkedin} alt="LinkedIn" className={socialIcon} />
-                <img src={twitter} alt="Twitter" className={socialIcon} />
-                <img src={instagram} alt="Instagram" className={socialIcon} />
-                <img src={facebook} alt="Facebook" className={socialIcon} />
+                <img
+                  src={"/assets/images/socials/linkedin.svg"}
+                  alt="LinkedIn"
+                  className={socialIcon}
+                />
+                <img
+                  src={"/assets/images/socials/twitter.svg"}
+                  alt="Twitter"
+                  className={socialIcon}
+                />
+                <img
+                  src={"/assets/images/socials/instagram.svg"}
+                  alt="Instagram"
+                  className={socialIcon}
+                />
+                <img
+                  src={"/assets/images/socials/facebook.svg"}
+                  alt="Facebook"
+                  className={socialIcon}
+                />
               </div>
             </div>
             <div className="col-6 col-md-12">

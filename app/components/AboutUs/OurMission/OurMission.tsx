@@ -33,7 +33,7 @@ function OurMission() {
                     </h3>
                 </Col>
                 <Col xs={12} md={6} className="mt-4">
-                    <img src="/assets/images/aboutus/aboutUsImg3.svg" style={{
+                    <img src="/assets/images/aboutus/aboutusImg3.svg" style={{
                         width: '100%',
                         height:'100%'
                     }} className={styles.contentImg} alt=""/>
@@ -48,7 +48,7 @@ function OurMission() {
             </Row>
               <Row>
                 <Col xs={12} md={6} className="order-2 mt-5 mt-md-0 order-md-1">
-                    <img src="/assets/images/aboutus/aboutUsImg4.svg" style={{
+                    <img src="/assets/images/aboutus/aboutusImg4.svg" style={{
                         width: '100%',
                         height:'100%'
                     }} className={styles.contentImg} alt=""/>

@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+import img from "next/image";
 import styles from "./OurVision.module.css";
 import wave from "../../../../public/assets/images/aboutus/aboutusImg8.svg";
 import { Col, Row } from "react-bootstrap";
@@ -17,7 +17,7 @@ function OurVision() {
        </Row>
       <Row>
         <Col xs={6} md={8} className="flex-grow-1 h-100">
-          <Image src={wave} style={{
+          <img src={wave} style={{
             width: '100%',
             height: '100%'
           }} alt="" />

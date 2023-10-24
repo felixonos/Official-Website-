@@ -1,5 +1,5 @@
 import React from 'react';
-import {Col, Container, Row,Image , Button} from 'react-bootstrap';
+import {Col, Container, Row,img , Button} from 'react-bootstrap';
 import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
@@ -32,7 +32,7 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
                 <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> <span className={style.p1}>Get affordable loans
                 like never before! 🥳</span>
               </p>
-            {/* <Image className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></Image> */}
+            {/* <img className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></img> */}
           </div>
 
 
@@ -59,7 +59,7 @@ const PensionVideo: React.FC<VideoCardProps> = ({ videoSrc })  => {
 
               <Col xs={12} md={5} className={style.play}>
               <div  className="align-self-center mt-3">
-                <Image src="/assets/images/common/Gridicons_play.svg" alt="" ></Image>
+                <img src="/assets/images/common/Gridicons_play.svg" alt="" ></img>
                 <span > Play Testimonial Video</span>
               </div>
               </Col>

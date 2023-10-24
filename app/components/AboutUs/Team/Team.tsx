@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+import img from "next/image";
 import styles from "./Team.module.css";
 import teamMPImage1 from "../../../../public/assets/images/aboutus/aboutusImg5.svg";
 import teamMPImage2 from "../../../../public/assets/images/aboutus/aboutusImg6.svg";

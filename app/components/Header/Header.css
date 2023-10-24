@@ -10,3 +10,7 @@
     color: var(--penaid-orange-o-300);
   }
   
+  .logoSize {
+    width: 100px;
+    height: 18px
+  }

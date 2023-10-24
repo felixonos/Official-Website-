@@ -3,7 +3,7 @@
 'use client'
 import React from 'react'
 import style from './StudentEligibilityNew.module.css'
-import { Image, ListGroup} from 'react-bootstrap';
+import { img, ListGroup} from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
@@ -128,12 +128,12 @@ const PentionerEligibility = () => {
         </Col>
 
         <Col xs={12} md={5} className="flex-grow-1">
-          <Image
+          <img
             src="/assets/images/common/PensionEligibilityImage.svg"
             style={{
               width: "100%",
             }}
-          ></Image>
+          ></img>
         </Col>
       </Row>
     </Container>

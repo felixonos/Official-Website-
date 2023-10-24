@@ -4,7 +4,7 @@ import facebook from "../../../../public/assets/images/socials/facebook.svg";
 import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
 import instagram from "../../../../public/assets/images/socials/instagram.svg";
 import twitter from "../../../../public/assets/images/socials/twitter.svg";
-import Image from "next/image";
+import img from "next/image";
 import { Container } from "react-bootstrap";
 
 const {
@@ -26,10 +26,10 @@ const ContactFooter = () => {
             <div className="col-6 col-md-12">
               <h2 className={` ${footerHeader}`}>Social Media</h2>
               <div className={` ${socialIcons}`}>
-                <Image src={linkedin} alt="LinkedIn" className={socialIcon} />
-                <Image src={twitter} alt="Twitter" className={socialIcon} />
-                <Image src={instagram} alt="Instagram" className={socialIcon} />
-                <Image src={facebook} alt="Facebook" className={socialIcon} />
+                <img src={linkedin} alt="LinkedIn" className={socialIcon} />
+                <img src={twitter} alt="Twitter" className={socialIcon} />
+                <img src={instagram} alt="Instagram" className={socialIcon} />
+                <img src={facebook} alt="Facebook" className={socialIcon} />
               </div>
             </div>
             <div className="col-6 col-md-12">

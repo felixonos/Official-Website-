@@ -4,8 +4,7 @@ import facebook from "../../../../public/assets/images/socials/facebook.svg";
 import linkedin from "../../../../public/assets/images/socials/linkedin.svg";
 import instagram from "../../../../public/assets/images/socials/instagram.svg";
 import twitter from "../../../../public/assets/images/socials/twitter.svg";
-import img from "next/image";
-import { Container } from "react-bootstrap/lib/Tab";
+import { Container } from "react-bootstrap";
 
 const {
   footerHeader,

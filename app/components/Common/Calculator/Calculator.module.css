@@ -38,6 +38,28 @@
     border-radius: 40px;
     background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%); 
 }
+
+@media (max-width: 768px) {
+    .bigScreenSection {
+      display: none; 
+    }
+    .smallScreenSection {
+      display: inline-block;
+    }
+}
+@media (min-width:768px) {
+    .smallScreenSection {
+        display: none; 
+    }
+    .bigScreenSection{
+      display: block;  
+    }
+}
+  
+   
+
+  
+  
 @media (max-width:768px) {
     .buttonSyle{
         width: 100%;
@@ -102,4 +124,5 @@
           position: relative;
           top: 0rem;
     }
+    
 }

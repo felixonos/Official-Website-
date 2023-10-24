@@ -22,7 +22,7 @@ export const FundDreams = () => {
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
                   <Col xs={8} md={6}>
-                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive} w-xs-100 text-center letter-spacing-0`}>
+                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive}  text-center letter-spacing-0`}>
                     Get affordable loans like never before!🥳
                   </span>
                   </Col>

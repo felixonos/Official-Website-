@@ -36,7 +36,7 @@ function PartnerSection() {
             </Row>
             <div className="d-flex justify-content-center">
               <h2 className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}>
-                Now you can touch your <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are<br/>
+                Now you can touch your <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are
                 partners with leading institutions.
               </h2>
             </div>

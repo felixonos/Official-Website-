@@ -19,8 +19,8 @@ function HowItWorkSection() {
     <>
       <Container>
           <Row className="text-center justify-content-center">
-              <Col xs={8} md={2}>
-                <span className={`${styles.smallChip} p-xs-2 justify-content-center mb-3 `}>HOW IT WORKS</span>
+              <Col xs={6} md={2}>
+                <span className={`${styles.smallChip} justify-content-center mb-3 `}>HOW IT WORKS</span>
               </Col>
           </Row>
           <Row className="text-center justify-content-center mb-5">
@@ -141,8 +141,8 @@ function HowItWorkSection() {
                     </Col>
                   </Row>
                 </Container>
-                <Row className="mt-3">
-                  <Col xs={6} md={3} className="flex-grow-1">
+                <Row className="mt-3 gap-1">
+                  <Col xs={7} md={3} className="flex-grow-1">
                     <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </Button>

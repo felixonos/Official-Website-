@@ -36,8 +36,8 @@ const PentionerEligibility = () => {
 
         <Col xs={12} md={11} className="text-center mt-4">
           <h2>
-            All you need to have to qualify for a loan. <br /> No{" "}
-            <em className="typeTwo"> hidden</em> fees.
+            All you need to have to qualify for a loan. No{" "}
+            <span className={style.stroke}> hidden</span> fees.
           </h2>
         </Col>
         <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">

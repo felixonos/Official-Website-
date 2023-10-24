@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react'
 import styles from './Header.module.css'
-import img from 'next/image'
 import logo from '/public/assets/images/logo.png'
 import cancel from '../../../public/assets/images/common/cancel.svg'
 import hamburger from '../../../public/assets/images/common/harmburger.svg'
@@ -43,7 +42,7 @@ const Header = () => {
     <Container>
       <nav className={nav}>
         <Link  href='/'>
-          <img className={gbStyle.pointer} src={logo} width={120} alt="Penaid logo" />
+          <img className={`${gbStyle.pointer} logoSize`} src="/assets/images/logo.png" alt="Penaid logo" loading="lazy"/>
         </Link>
         <div>
           <ul className={navbarClass}>

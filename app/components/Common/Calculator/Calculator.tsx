@@ -72,36 +72,123 @@ function LoanCalculator() {
                   the loan are determined individually.
                 </p>
               </Col>
-            </Row>
-            <Row className="gap-md-5">
-              <Col xs={12} md={5} >
-                <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
-                <ul>
-                  <li className="list-group-item">
+              </Row>
+            <div className="d-none d-sm-inline-block">
+              <Row className="gap-md-5">
+                <Col md={5} >
+                  <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
+                  <ul>
+                    <li className="list-group-item">
+                      <input
+                        className="form-check-input me-1"
+                        type="checkbox"
+                        value=""
+                        aria-label="..."
+                      />
+                      <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I need a tuition loan</span>
+                    </li>
+                    <li className="list-group-item">
+                      <input
+                        className="form-check-input me-1"
+                        type="checkbox"
+                        value=""
+                        aria-label="..."
+                      />
+                      <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I am a pensioner</span>
+                    </li>
+                  </ul>
+
+                  <Row>
+                    <Col xs={12} md={10}>
+                    <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>How much do you make monthly?</span>
+                    </Col>
+                    <Col xs={12} md={8} className="mt-3 mb-3">
                     <input
-                      className="form-check-input me-1"
-                      type="checkbox"
-                      value=""
-                      aria-label="..."
-                    />
-                    <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I need a tuition loan</span>
-                  </li>
-                  <li className="list-group-item">
-                    <input
-                      className="form-check-input me-1"
-                      type="checkbox"
-                      value=""
-                      aria-label="..."
-                    />
-                    <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I am a pensioner</span>
-                  </li>
-                </ul>
-                <Row>
-                  <Col xs={12} md={10}>
-                  <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>How much do you make monthly?</span>
+                        onChange={(e)=> onAmountChange(e.target.value)}
+                        placeholder="Enter an amount"
+                        className={styles.formInput}
+                        type="text"
+                      />
+                    </Col>
+                  </Row>
+
+                  <Row className="">
+                    <Col xs={12} md={5} className="mb-2 text-center text-md-start">
+                      <span className={styles.smallTitle}>You can get a loan up to</span>
+                    </Col>
+                    <Col xs={12} md={10} className="mb-3 text-center text-md-start">
+                    <span className={styles.amountStyle}>{`₦${calculateValue}`}</span>
+                    </Col>
+                  </Row>
+
+
+                    <Row>
+                    <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
+                      <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
+                      <img src={forwardIcon} className="mt-1" alt=""/>
+                      </Button>
+                    </Col>
+                  </Row>
                   </Col>
-                  <Col xs={12} md={8} className="mt-3 mb-3">
-                  <input
+                <Col md={4} className="">
+                    <object
+                      data="/assets/images/students/hero-pie-chart.svg"
+                      type="image/svg+xml"
+                      ref={svgRef}
+                      className={`${styles.imgMobile} w-100`}
+                    >
+                  </object>
+                </Col>
+              </Row>
+            </div>
+
+              <Col className="gap-md-5 d-md-none">
+                <Row>
+                        <Col xs={12} className="mb-2 text-center text-md-start">
+                          <span className={styles.smallTitle}>You can get a loan up to</span>
+                        </Col>
+                        <Col xs={12} className="mb-3 text-center text-md-start">
+                        <span className={styles.amountStyle}>{`₦${calculateValue}`}</span>
+                        </Col>
+                        <Col xs={12} className="mb-3 text-center text-md-start">
+                            <object
+                              data="/assets/images/students/hero-pie-chart.svg"
+                              type="image/svg+xml"
+                              ref={svgRef}
+                              className={`${styles.imgMobile} top-0 w-100`}
+                              >
+                              </object>
+                        </Col>
+                  </Row>
+                  <Row>
+                          <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
+                          <ul>
+                            <li className="list-group-item">
+                              <input
+                                className="form-check-input me-1"
+                                type="checkbox"
+                                value=""
+                                aria-label="..."
+                              />
+                              <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I need a tuition loan</span>
+                            </li>
+                            <li className="list-group-item">
+                              <input
+                                className="form-check-input me-1"
+                                type="checkbox"
+                                value=""
+                                aria-label="..."
+                              />
+                              <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I am a pensioner</span>
+                            </li>
+                          </ul>
+                  </Row>
+                <Row>
+                    <Col xs={12}>
+                    <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>How much do you make monthly?</span>
+                    </Col>
+                    <Col xs={12} className="mt-3 mb-3">
+                    <input
                       onChange={(e)=> onAmountChange(e.target.value)}
                       placeholder="Enter an amount"
                       className={styles.formInput}
@@ -110,32 +197,8 @@ function LoanCalculator() {
                   </Col>
                 </Row>
 
-                <Row>
-                  <Col xs={12} md={5} className="mb-2 text-center text-md-start">
-                    <span className={styles.smallTitle}>You can get a loan up to</span>
-                  </Col>
-                  <Col xs={12} md={10} className="mb-3 text-center text-md-start">
-                  <span className={styles.amountStyle}>{`₦${calculateValue}`}</span>
-                  </Col>
-                </Row>
-                <Row>
-                  <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
-                    <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
-                    <img src={forwardIcon} className="mt-1" alt=""/>
-                    </Button>
-                  </Col>
-                </Row>
-              </Col>
-              <Col xs={12} md={4} className="text-center justify-content-center mt-5 w-md-50 h-100">
-                  <object
-                    data="/assets/images/students/hero-pie-chart.svg"
-                    type="image/svg+xml"
-                    ref={svgRef}
-                    className={`${styles.imgMobile} w-100`}
-                  >
-                </object>
-              </Col>
-            </Row>
+            </Col>
+
           </Card>
         </Col>
     </Row>

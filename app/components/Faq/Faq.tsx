@@ -4,7 +4,7 @@ import React, { useState } from 'react'
 import { AiFillMinusCircle, AiFillPlusCircle } from 'react-icons/ai';
 import {Container, Row, Col, Accordion, Button, Card, Tab, Tabs } from 'react-bootstrap';
 import './Faq.css'
-import img from 'next/image'
+// import img from 'next/image'
 import { studentFAQs } from './student';
 import {pensionerFAQs} from './pensioners'
 import activeuser from '../../../public/assets/images/faq/user-active.svg'
@@ -53,6 +53,7 @@ console.log(activeTab, 'activeTab')
                   }></Tab>
                 <Tab eventKey="students" title={<>
                   <img className="d-block d-md-none" src={activeTab === 'students' ? activeMobileUser : nonactivecap} alt="students" />
+
                   <img  className="d-none d-md-block" src={activeTab === 'students' ? activecap : nonactivecap} alt="students" />
                   Students</>}></Tab>
                 </Tabs>

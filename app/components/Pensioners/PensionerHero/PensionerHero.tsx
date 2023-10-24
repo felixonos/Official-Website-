@@ -2,9 +2,7 @@ import React from 'react'
 import { Container, Row, Col, Button} from 'react-bootstrap';
 import styles from "./PensionerHero.module.css";
 import badgeStyle from "../../Home/PensionVideoScreen/PensionVideoNew.module.css";
-import Image from "next/image";
 import gbStyle  from '../../common.module.css';
-import pensionHeroWoman from "../../../../public/assets/images/pensioners/pensioner-hero.svg";
 
 const PensionerHero = () => {
      return (
@@ -29,7 +27,7 @@ const PensionerHero = () => {
                     </Button>
                 </Col>
                 <Col xs={12} md={5} className="">
-                     <Image src={pensionHeroWoman} alt="Pensioner"  width={500} height={500} className='w-100 h-100' />
+                     <img src="/assets/images/pensioners/pensioner-hero.svg" alt="Pensioner"  width={500} height={500} className='w-100 h-100' />
                 </Col>
             </Row>
         </Container>

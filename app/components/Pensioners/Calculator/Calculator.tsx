@@ -1,8 +1,6 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import arrowIcon from "../../../../public/assets/images/students/ion_arrow-forward.svg";
-import Image from "next/image";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
@@ -107,7 +105,7 @@ function LoanCalculator() {
                     <div className={styles.getStartedBtn}>
                       <button className={styles.btnGetStarted}>
                         Get Started
-                        <Image src={arrowIcon} alt="" />
+                        <img src="/assets/images/students/ion_arrow-forward.svg" alt="" />
                       </button>
                     </div>
                   </div>

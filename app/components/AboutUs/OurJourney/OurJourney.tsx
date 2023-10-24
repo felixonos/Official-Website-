@@ -22,7 +22,7 @@ function OurJourney() {
             </Col>
            </Row>
            <Row>
-              <Col xs={12} md={11}>
+              <Col xs={12} md={12}>
                 <span className={`${gbStyle.h1LightWeight} ${styles.smallScreenFont}`}>
                     Since 2018, our mission has been to actively seek out underserved communities and provide them with social and economic safety nets.
                 </span>

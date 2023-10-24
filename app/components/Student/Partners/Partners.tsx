@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import styles from "./Partners.module.css";
 import UniversityList from "./UniversityList";
 import Universities from "./Universities";
-import { Card, Col, Container, Row } from "react-bootstrap";
+import {  Col, Container, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 
 function PartnerSection() {
@@ -26,33 +26,33 @@ function PartnerSection() {
 
   return (
     <>
-      <Container>
-        <Row className="justify-content-md-center text-center mt-5">
-          <Col xs={12} md={12} className="text-md-left mb-3 mb-md-0"> 
-            <Row className="text-center justify-content-center">
-              <Col xs={6} md={2}>
-              <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile} p-1 justify-content-center mb-3`}>OUR PARTNERS</span>
-              </Col>
-            </Row>
-            <div className="d-flex justify-content-center">
-              <h2 className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}>
+      <Container className={styles.ourPartnerContainer}>
+        <Row className="justify-content-md-center text-center">
+          <Col xs={4} md={2} className="text-md-left mb-3 mb-md-0"> 
+            <span className={`${gbStyle.titleChipSmall} ${gbStyle.orangeHeader} ${styles.chipMobile}  justify-content-center mb-3`}>OUR PARTNERS</span>
+          </Col>
+        </Row>
+        <Row className="text-center justify-content-center">
+          <Col  xs={12} md={10} className="d-flex justify-content-center">
+            <h2 className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}>
                 Now you can touch your <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are
                 partners with leading institutions.
               </h2>
-            </div>
-          </Col>
+            </Col>
         </Row>
-        <Card className="mt-5 rounded-3">
         <Row className="text-center justify-content-center">
           <Col xs={11} md={9} className="text-md-left mt-5 mb-md-0">
             <form action="">
-              <div className="mt-5 mb-5">
+              <div className={`${styles.inputContainer} mt-5 mb-5`}>
                 <input
                   type="text"
                   placeholder="Search for an institution..."
                   onChange={(event) => filterUniversity(event.target.value)}
                   className={`${styles.formInput} form-control mb-5`}
                 />
+                <span className={styles.iconContainer}>
+                  <img src="/assets/images/students/search-normal.svg" alt="" />
+                </span>
               </div>
             </form>
           </Col>
@@ -65,7 +65,6 @@ function PartnerSection() {
               </button>
             </Col>
            </Row>
-        </Card>
       </Container>
     </>
   );

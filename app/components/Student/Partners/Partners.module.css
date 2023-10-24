@@ -6,6 +6,18 @@
   border-radius: 40px;
   border: 1px solid  #CCCCCB; 
 }
+.inputContainer{
+  display: flex;
+  align-items: center;
+}
+.iconContainer {
+  position: relative;
+  right: 2.5rem;
+  top: -1.5rem;
+}
+.ourPartnerContainer{
+  margin-top: 93px;
+}
 .uniApplyLink{
   color: #54C174;
   font-size: 16px;

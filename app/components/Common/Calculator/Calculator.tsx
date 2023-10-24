@@ -5,6 +5,7 @@ import img from "next/image";
 import { Button, Card } from "react-bootstrap";
 import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
+import arrow from "../../../../public/assets/images/students/ion_arrow-forward.svg";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
@@ -37,7 +38,7 @@ function LoanCalculator() {
   };
   return (
     <>
-      <Card className={`${styles.calculatorCard} w-100 mt-md-5 mb-5 rounded-0`}>
+      <Card className={`${styles.calculatorCard} w-100 mt-md-5 border-0 mb-5 rounded-0`}>
         <Row
           id="LonCalculator"
           className={`${styles.content} mt-md-2 d-flex justify-content-center`}
@@ -80,7 +81,7 @@ function LoanCalculator() {
                   </span>
                 </Col>
                 <Col xs={12} md={9}>
-                  <p className={gbStyle.fontFourTeen}>
+                  <p className={`${gbStyle.fontFourTeen} fw-normal`}>
                     The calculated amount is an approximate. The exact terms of
                     the loan are determined individually.
                   </p>
@@ -94,11 +95,12 @@ function LoanCalculator() {
                       Choose an option
                     </span>
                     <ul>
-                      <li className="list-group-item">
+                      <li className="list-group-item mb-3 mt-3">
                         <input
-                          className="form-check-input me-1"
-                          type="checkbox"
+                          className="form-check-input me-1 "
+                          type="radio"
                           value=""
+                          id="radio1" 
                           aria-label="..."
                         />
                         <span
@@ -107,11 +109,12 @@ function LoanCalculator() {
                           I need a tuition loan
                         </span>
                       </li>
-                      <li className="list-group-item">
+                      <li className="list-group-item mb-5">
                         <input
                           className="form-check-input me-1"
-                          type="checkbox"
+                          type="radio"
                           value=""
+                          id="radio2" 
                           aria-label="..."
                         />
                         <span
@@ -123,18 +126,18 @@ function LoanCalculator() {
                     </ul>
 
                     <Row>
-                      <Col xs={12} md={10}>
+                      <Col xs={12} md={12}>
                         <span
-                          className={`${gbStyle.fontSixTeen} fw-normal mt-2`}
+                          className={`${gbStyle.fontSixTeen} fw-normal`}
                         >
                           How much do you make monthly?
                         </span>
                       </Col>
-                      <Col xs={12} md={8} className="mt-3 mb-3">
+                      <Col xs={12} md={12} className="mt-4 mb-3">
                         <input
                           onChange={(e) => onAmountChange(e.target.value)}
                           placeholder="Enter an amount"
-                          className={styles.formInput}
+                          className={`${styles.formInput} w-100 mb-4`}
                           type="text"
                         />
                       </Col>
@@ -143,8 +146,8 @@ function LoanCalculator() {
                     <Row className="">
                       <Col
                         xs={12}
-                        md={5}
-                        className="mb-2 text-center text-md-start"
+                        md={6}
+                        className="mb-3 text-center text-md-start"
                       >
                         <span className={styles.smallTitle}>
                           You can get a loan up to
@@ -153,7 +156,7 @@ function LoanCalculator() {
                       <Col
                         xs={12}
                         md={10}
-                        className="mb-3 text-center text-md-start"
+                        className="mb-5 text-center text-md-start"
                       >
                         <span
                           className={styles.amountStyle}
@@ -172,7 +175,7 @@ function LoanCalculator() {
                         >
                           Get Started
                           <img
-                            src="/assets/images/students/studentArrow-forward.svg"
+                            src="/assets/images/students/ion_arrow-forward.svg"
                             className="mt-1"
                             alt=""
                           />
@@ -262,7 +265,7 @@ function LoanCalculator() {
                         >
                         Get Started
                        <img
-                          src="/assets/images/students/studentArrow-forward.svg"
+                          src="/assets/images/students/ion_arrow-forward.svg"
                           className="mt-1"
                           alt=""
                           />

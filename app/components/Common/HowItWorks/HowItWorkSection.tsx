@@ -11,7 +11,7 @@ import Step14con from "../../../../public/assets/images/students/studentStep4.sv
 import styles from "./HowItWorks.module.css";
 import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
 import gbStyle from "../../common.module.css";
-import Image from "next/image";
+import img from "next/image";
 import  Button  from "react-bootstrap/Button";
 
 
@@ -40,7 +40,7 @@ function HowItWorkSection() {
           <Row>
              <Col xs={12} md={6}>
                 <div className={styles.leftImgsc}>
-                  <Image className={styles.leftImg} 
+                  <img className={styles.leftImg} 
                    style={{
                     width: '90%',
                     height:'100%'
@@ -59,7 +59,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} className="mb-3" alt="" />
+                          <img src={Step1Icon} className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
@@ -82,7 +82,7 @@ function HowItWorkSection() {
                       </Row>  
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} className="mb-3" alt="" />
+                          <img src={Step12con} className="mb-3" alt="" />
                         </Col>
                       </Row>  
                       <Row>
@@ -106,7 +106,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} className="mb-3" alt="" />
+                         <img src={Step13con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
@@ -130,7 +130,7 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} className="mb-3" alt="" />
+                          <img src={Step14con} className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -161,7 +161,7 @@ function HowItWorkSection() {
                   >
                     <span className={`${styles.fontMobile}`}>
                       Learn more
-                      <Image
+                      <img
                         src={arrowIcon}
                         alt=""
                       /> 

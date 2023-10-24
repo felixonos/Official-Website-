@@ -1,5 +1,5 @@
 import React from 'react';
-import Image from "next/image";
+import img from "next/image";
 import Image3 from "../../../../public/assets/images/aboutus/aboutusImg3.svg";
 import Image4 from "../../../../public/assets/images/aboutus/aboutusImg4.svg";
 import icon1 from "../../../../public/assets/images/aboutus/aboutusIcon1.svg";
@@ -25,9 +25,9 @@ function OurMission() {
             </Row>
             <Row className="text-center mt-md-5 mb-md-5  pb-5 justify-content-center">
                 <Col xs={12} md={6} className="d-flex justify-content-center gap-5">
-                    <Image src={icon1} alt=""/>
-                    <Image src={icon2} alt=""/>
-                    <Image src={icon3} alt=""/>
+                    <img src={icon1} alt=""/>
+                    <img src={icon2} alt=""/>
+                    <img src={icon3} alt=""/>
                 </Col>
             </Row>
             <Row>
@@ -39,7 +39,7 @@ function OurMission() {
                     </h3>
                 </Col>
                 <Col xs={12} md={6} className="mt-4">
-                    <Image src={Image3} style={{
+                    <img src={Image3} style={{
                         width: '100%',
                         height:'100%'
                     }} className={styles.contentImg} alt=""/>
@@ -47,14 +47,14 @@ function OurMission() {
             </Row>
             <Row className="text-center mt-md-5 mb-md-5 pt-5 pb-5 justify-content-center">
                 <Col xs={12} md={6} className="d-flex justify-content-center gap-5">
-                    <Image src={icon1} alt=""/>
-                    <Image src={icon2} alt=""/>
-                    <Image src={icon3} alt=""/>
+                    <img src={icon1} alt=""/>
+                    <img src={icon2} alt=""/>
+                    <img src={icon3} alt=""/>
                 </Col>
             </Row>  
               <Row>
                 <Col xs={12} md={6} className="order-2 mt-5 mt-md-0 order-md-1">
-                    <Image src={Image4} style={{
+                    <img src={Image4} style={{
                         width: '100%',
                         height:'100%'
                     }} className={styles.contentImg} alt=""/>

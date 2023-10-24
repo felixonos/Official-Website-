@@ -14,7 +14,7 @@ import './HowItWorks.css'
 import arrowIcon from "../../../../public/assets/images/students/studentArrow-forward.svg";
 import gblStyle from '../../common.module.css';
 import gbStyle from "../../common.module.css";
-import Image from "next/image";
+import img from "next/image";
 import { Button } from 'react-bootstrap'
 
 const HowItWorks = () => {
@@ -78,7 +78,7 @@ const HowPensionWorks = () => {
           <Row>
              <Col xs={12} md={6}>
                 <div className={style.leftImgsc}>
-                  <Image className={style.leftImg}
+                  <img className={style.leftImg}
                    style={{
                     width: '90%',
                     height:'100%'
@@ -97,7 +97,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} className="mb-3" alt="" />
+                          <img src={Step1Icon} className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
@@ -120,7 +120,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} className="mb-3" alt="" />
+                          <img src={Step12con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                       <Row>
@@ -144,7 +144,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} className="mb-3" alt="" />
+                         <img src={Step13con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
@@ -168,7 +168,7 @@ const HowPensionWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} className="mb-3" alt="" />
+                          <img src={Step14con} className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -199,7 +199,7 @@ const HowPensionWorks = () => {
                   >
                     <span className={`${style.fontMobile}`}>
                       Learn more
-                      <Image
+                      <img
                         src={arrowIcon}
                         alt=""
                       />
@@ -224,7 +224,7 @@ const HowStudentWorks = () => {
           <Row>
              <Col xs={12} md={6}>
                 <div className={style.leftImgsc}>
-                  <Image className={style.leftImg}
+                  <img className={style.leftImg}
                    style={{
                     width: '90%',
                     height:'100%'
@@ -243,7 +243,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                       <Col xs={12} md={4}>
-                          <Image src={Step1Icon} className="mb-3" alt="" />
+                          <img src={Step1Icon} className="mb-3" alt="" />
                       </Col>
                       </Row>
                       <Row>
@@ -266,7 +266,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col  xs={12} md={4}>
-                          <Image src={Step12con} className="mb-3" alt="" />
+                          <img src={Step12con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                       <Row>
@@ -290,7 +290,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                         <Image src={Step13con} className="mb-3" alt="" />
+                         <img src={Step13con} className="mb-3" alt="" />
                         </Col>
                       </Row>
                        <Row>
@@ -314,7 +314,7 @@ const HowStudentWorks = () => {
                       </Row>
                       <Row>
                         <Col xs={12} md={4}>
-                          <Image src={Step14con} className="mb-3" alt="" />
+                          <img src={Step14con} className="mb-3" alt="" />
                         </Col>
                       </Row>
 
@@ -345,7 +345,7 @@ const HowStudentWorks = () => {
                   >
                     <span className={`${style.fontMobile}`}>
                       Learn more
-                      <Image
+                      <img
                         src={arrowIcon}
                         alt=""
                       />

@@ -12,13 +12,13 @@ function OurJourney() {
             <Row className="mt-5">
               <Col className="d-flex justify-content-center" xs={12} md={5}>
                  <img src={Icon1} alt="" />
-              </Col> 
+              </Col>
 
               <Col xs={12} md={10} className="d-flex justify-content-end">
                 <img src={Icon2} alt="" />
               </Col>
             </Row>
-                    
+
            <Row className="mt-5">
             <Col xs={12} md={4} className='mb-4 mt-3'>
                 <span className={`${gbStyle.titleChip} ${gbStyle.orangeHeader} `}>OUR JOURNEY</span>
@@ -27,7 +27,7 @@ function OurJourney() {
            <Row>
               <Col xs={12} md={11}>
                 <span className={`${gbStyle.h1LightWeight} ${styles.smallScreenFont}`}>
-                    Since 2018, our mission has been to actively seek out underserved communities and provide them with social and economic safety nets. 
+                    Since 2018, our mission has been to actively seek out underserved communities and provide them with social and economic safety nets.
                 </span>
                 </Col>
            </Row>
@@ -42,7 +42,7 @@ function OurJourney() {
                         <Card.Img variant="top" src="/assets/images/aboutus/aboutUsImg1.svg" />
                     </Card>
                 </Col>
-                
+
                 <Col xs={12} md={3} className="flex-grow-1">
                     <Card>
                         <Card.Img variant="top" src="/assets/images/aboutus/aboutUsImg2.svg" />

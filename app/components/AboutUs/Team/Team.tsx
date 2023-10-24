@@ -57,7 +57,7 @@ function Team() {
               <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg7.svg" />
               </Card>
             </Col>
-          </Row>        
+          </Row>
       </Container>
     </>
   );

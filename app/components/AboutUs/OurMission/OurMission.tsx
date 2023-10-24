@@ -33,8 +33,8 @@ function OurMission() {
             <Row>
                 <Col xs={12} md={6}>
                      <h3 className={`${styles.smallScreenFont} mt-md-5 pt-md-5`}>
-                        We hope to become the most impactful specialist consumer 
-                        lender in West Africa by providing best-in-class products and services 
+                        We hope to become the most impactful specialist consumer
+                        lender in West Africa by providing best-in-class products and services
                         to underserved segments of the economy via direct retail lending and strategic partnerships
                     </h3>
                 </Col>
@@ -51,7 +51,7 @@ function OurMission() {
                     <img src={icon2} alt=""/>
                     <img src={icon3} alt=""/>
                 </Col>
-            </Row>  
+            </Row>
               <Row>
                 <Col xs={12} md={6} className="order-2 mt-5 mt-md-0 order-md-1">
                     <img src={Image4} style={{
@@ -61,7 +61,7 @@ function OurMission() {
                 </Col>
                 <Col xs={11} md={6} className="order-1 order-md-2">
                      <h3 className={`${styles.smallScreenFont} mt-md-5 pt-md-5`}>
-                        We aim to provide tangible support to pensioners, 
+                        We aim to provide tangible support to pensioners,
                         students and underserved communities in Nigeria, Africa and other continents.
                     </h3>
                 </Col>

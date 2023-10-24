@@ -42,7 +42,7 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
             </Card.Body>
            </Card>
     </Container>
-    
+
   )
 }
 

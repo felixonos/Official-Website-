@@ -24,7 +24,7 @@ function OurVision() {
         </Col>
       </Row>
     </>
-        
+
   );
 }
 

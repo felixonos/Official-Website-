@@ -54,7 +54,7 @@ export const FundDreams = () => {
                       Get loan in less than 5 minutes
                     </Button>
                     </Col>
-                  </Row> 
+                  </Row>
             </Col>
             <Col xs={12} md={6} className="align-item-center w-xs-100">
                 <img

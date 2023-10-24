@@ -2,18 +2,19 @@
 	display:flex;
   	border: none
 }
-.infoTabContainer  .nav-item .nav-link{
+.infoTabContainer.nav-item.nav-link{
   	border: none;
     color: var(--penaid-grey-g-70);
      border-bottom: 4px solid var(--penaid-grey-g-30);
-
+     /* background: none; */
 }
 
 
 
 .infoTabContainer .nav-item .nav-link.active {
-  color: var(--penaid-green-g-300);
+  color: var(--penaid-grey-g-70, #B5B5B4);
   border-bottom: 4px solid var(--penaid-green-g-300);
+
 }
 
 
@@ -29,13 +30,15 @@
 .infoTabContainer.nav-tabs .nav-link {
   /* border-radius: 0px;
   width: ; */
+  background: none;
+  gap:0;
+  width: 100%;
 }
 
 .infoTabContainer.nav-tabs .nav-link.active{
   background: none;
   border-radius: 0px;
    display:block;
-  gap:0;
-  width: 100%;
+
   text-align: center;
 }

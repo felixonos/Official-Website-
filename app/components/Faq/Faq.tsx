@@ -32,7 +32,7 @@ console.log(activeTab, 'activeTab')
                     <h4 className={`${width} faqSubTitle`}>We have answered any questions that you may have. If there are more, Please reach out to us.</h4>
                 </Col>
           </Row>
-          <img src={wave} className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/> 
+          <img src={wave} className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/>
         </div>
         )
        }
@@ -40,20 +40,20 @@ console.log(activeTab, 'activeTab')
         { showTabs && (
           <Col md={3}>
             <div className="tabs-container">
-                <Tabs 
-                    activeKey={activeTab} 
+                <Tabs
+                    activeKey={activeTab}
                     onSelect={(k) => k ? setActiveTab(k) : void 0}
                     className=""
                   >
                     <Tab eventKey="pensioners" title={
                     <>
-                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? activeMobileUser : nonactiveuser } alt="pensioners"/> 
+                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? activeMobileUser : nonactiveuser } alt="pensioners"/>
                       <img className="d-none d-md-block" src={activeTab === 'pensioners'? activeuser: nonactiveuser } alt="pensioners"/> Pensioner
                     </>
                   }></Tab>
                 <Tab eventKey="students" title={<>
                   <img className="d-block d-md-none" src={activeTab === 'students' ? activeMobileUser : nonactivecap} alt="students" />
-                  
+
                   <img  className="d-none d-md-block" src={activeTab === 'students' ? activecap : nonactivecap} alt="students" />
                   Students</>}></Tab>
                 </Tabs>
@@ -72,9 +72,9 @@ console.log(activeTab, 'activeTab')
                         </div>
                       </Accordion.Header>
                         <Accordion.Body className="pt-0">
-                          
+
                             {faq.answer}
-                          
+
                       </Accordion.Body>
                     </Accordion.Item>
                   ))}
@@ -91,7 +91,7 @@ console.log(activeTab, 'activeTab')
                       </Accordion.Body>
                     </Accordion.Item>
                   ))}
-                
+
                 </Accordion>
               </div>
         </Col>

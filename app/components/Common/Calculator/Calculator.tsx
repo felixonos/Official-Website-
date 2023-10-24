@@ -26,7 +26,7 @@ function LoanCalculator() {
     window.open('https://edu.penaid.co/#/auth/login', '_blank');
   }
 
-  const onAmountChange = (value: any) => {    
+  const onAmountChange = (value: any) => {
     setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
@@ -61,7 +61,7 @@ function LoanCalculator() {
             </Row>
         </Col>
         <Col xs={12} md={6} className="mt-5 flex-grow-1">
-          <Card className="p-4 rounded-4 border-0 d-flex"> 
+          <Card className="p-4 rounded-4 border-0 d-flex">
             <Row className="d-flex text-center justify-content-center">
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.subtitleText} fw-bold`}>Loan Calculator</span>
@@ -79,7 +79,7 @@ function LoanCalculator() {
                   <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                   <ul>
                     <li className="list-group-item">
-                      <input                      
+                      <input
                         className="form-check-input me-1"
                         type="checkbox"
                         value=""
@@ -97,7 +97,7 @@ function LoanCalculator() {
                       <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>I am a pensioner</span>
                     </li>
                   </ul>
-                    
+
                   <Row>
                     <Col xs={12} md={10}>
                     <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>How much do you make monthly?</span>
@@ -111,7 +111,7 @@ function LoanCalculator() {
                       />
                     </Col>
                   </Row>
-                  
+
                   <Row className="">
                     <Col xs={12} md={5} className="mb-2 text-center text-md-start">
                       <span className={styles.smallTitle}>You can get a loan up to</span>
@@ -141,7 +141,7 @@ function LoanCalculator() {
                 </Col>
               </Row>
             </div>
-              
+
               <Col className="gap-md-5 d-md-none">
                 <Row>
                         <Col xs={12} className="mb-2 text-center text-md-start">
@@ -164,7 +164,7 @@ function LoanCalculator() {
                           <span className={`${gbStyle.fontSixTeen} fw-normal`}>Choose an option</span>
                           <ul>
                             <li className="list-group-item">
-                              <input                      
+                              <input
                                 className="form-check-input me-1"
                                 type="checkbox"
                                 value=""
@@ -196,14 +196,14 @@ function LoanCalculator() {
                     />
                   </Col>
                 </Row>
-  
+
             </Col>
-          
+
           </Card>
         </Col>
     </Row>
     </Card>
-      
+
     </>
   );
 }

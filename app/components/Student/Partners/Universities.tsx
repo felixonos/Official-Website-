@@ -15,7 +15,7 @@ function Universities({ item }: any) {
         {item.map((value: any) => (
           <Col key={value.id} xs={6} md={4} className="justify-content-md-center">
             <div className="text-center">
-              <img src={value.img} 
+              <img src={value.img}
                   sizes="100vw"
                   style={{
                   width: '50%',

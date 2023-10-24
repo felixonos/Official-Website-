@@ -42,7 +42,7 @@ export const FundDreams = () => {
                     </span>
                   </Col>
                 </Row>
-                 <Row className="text-center justify-content-center">
+                 <Row>
                     <Col xs={11} md={7}>
                     <Button
                       onClick={scrollToLoanCalculator}

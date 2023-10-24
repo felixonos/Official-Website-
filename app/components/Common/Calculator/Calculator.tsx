@@ -123,7 +123,7 @@ function LoanCalculator() {
                     <Row>
                     <Col xs={{ order: 'last' }} className={`${styles.buttonMobile}`}>
                       <Button onClick={onGetStarted} className={styles.buttonSyle}>Get Started
-                      <img src={forwardIcon} className="mt-1" alt=""/>
+                      <img src="/assets/images/students/studentArrow-forward.svg" className="mt-1" alt=""/>
                       </Button>
                     </Col>
                   </Row>

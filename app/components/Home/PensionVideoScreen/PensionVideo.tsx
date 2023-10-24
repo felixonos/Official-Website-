@@ -39,20 +39,20 @@ const PensionVideo = () => {
 
 
           <h1 >
-            Turn your <em >pension </em> into
+            Turn your <em>pension </em> into
             possibilities with customized loan solutions
           </h1>
 
           <p >
             ​We exist to help pensioners and students turn their retirement and
             educational dreams into reality.{" "}
-            <span >It’s that easy!</span>
+            <span className={style.easy}>It’s that easy!</span>
           </p>
 
 
           <Row className='d-flex gap-3 mt-4'>
             <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} penButton w-100 text-center`}>
+          <Button className={`${gbStyle.primaryButtonGradient} ${style.btnTxt} penButton w-100 text-center`}>
           Get a Loan in less than 5 minutes
           </Button>
             </Col>

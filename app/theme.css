@@ -153,6 +153,9 @@ h2{
   color:white;
   border-style: none;
 }
+.penButton:hover{
+  background: #FFA500;
+}
 
 .headerTitle{
 font-size: 32px;

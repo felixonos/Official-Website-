@@ -25,6 +25,7 @@
     background:  #F7F7F7; 
 }
 .calculatorCard{
+    margin-top: 103px !important;
     background: #F7F7F7;  
 }
 .content{
@@ -35,8 +36,13 @@
     padding: 16px 24px;
     align-items: center;
     gap: 8px;
+    border-color: aliceblue;
+    border-style: none;
     border-radius: 40px;
     background: linear-gradient(94deg, #FFA500 25.45%, rgba(83, 194, 115, 0.94) 114.93%); 
+}
+.buttonSyle:hover{
+background: #FFA500;
 }
 
 @media (max-width: 768px) {

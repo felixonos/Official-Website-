@@ -21,22 +21,22 @@ export const FundDreams = () => {
           <Row><Col xs={12} md={4} className="d-flex  justify-content-end" ><img src="/assets/images/students/K9.svg" style={{ width:'10%' }} className="d-flex  img-fluid w-5"  alt="" /></Col></Row>
             <Col xs={12} md={6} className="text-md-left mb-3 mb-md-0">
                 <Row>
-                  <Col xs={8} md={6}>
-                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive}  text-center letter-spacing-0`}>
-                    Get affordable loans like never before!🥳
+                  <Col xs={8} md={7}>
+                  <span className={`${gbStyle.titleChipSmall} ${styles.titleResponsive} fw-normal text-center letter-spacing-0`}>
+                    Get affordable loans like never before! 🥳
                   </span>
                   </Col>
                 </Row>
                 <Row>
                   <Col xs={12}>
-                    <h1 className={`${styles.fdsBgTxt} ${styles.bgTextMobile}`}>
+                    <span className={`${styles.bgTextMobile}`}>
                       Fund your dreams, build your future
-                    </h1>
+                    </span>
                   </Col>
                 </Row>
                 <Row>
                   <Col>
-                    <span className={`${gbStyle.subtitleText} ${styles.subTitleMobile}`}>
+                    <span className={`${styles.subTitleTxt} fw-normal`}>
                       We are committed to make settling tuition fees easy and
                       affordable to students in underserved communities.
                     </span>

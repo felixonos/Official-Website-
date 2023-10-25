@@ -29,6 +29,26 @@
 .columnsGap{
   margin-bottom: 6rem;  
 }
+.fontMobile { 
+  color: black;
+  border-bottom: 1px solid black; 
+}
+@media (min-width:768px) {
+  .columnElement{
+    display: flex; 
+    width: 80%;
+    position: relative;
+    top: -1rem;
+   }
+   .fontMobile{
+    position: relative;
+    right: 7rem;
+    top: -0.5rem;
+   }
+   .columnsGap{
+     margin-bottom: 4rem;  
+   }
+}
 
 @media (max-width:768px) {
   .headerMobile{
@@ -37,6 +57,7 @@
     font-weight: 700;
     line-height: 32px;
   }
+  
   .smallChip{
     padding: 10px
   }

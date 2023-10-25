@@ -15,14 +15,13 @@ function Subscription() {
               </Col>
             </Row>
             <Row  className="text-center justify-content-center">
-              <Col xs={10} md={4} className="mt-3">
-              <span className={`${gbStyle.subtitleText} ${styles.smFontSize}`}>
+              <Col xs={11} md={4} className="mt-3">
+              <span className={`${gbStyle.subtitleText} ${styles.smFontSize} fw-normal`}>
                 Subscribe to our newsletter to get occasional emails from us about
                 our new offerings.
               </span>
               </Col>
             </Row>
-            {/* <div className="d-flex container mt-5 text-center justify-content-center"> */}
                 <Row className="text-center justify-content-center">
                   <Col xs={10} md={5}  className="d-flex text-center justify-content-center">
                        <InputGroup className="mb-5 mt-2">
@@ -38,7 +37,6 @@ function Subscription() {
                       </InputGroup> 
                   </Col>
                 </Row>
-            {/* /* </div> */}
             
       </Container>
     </>

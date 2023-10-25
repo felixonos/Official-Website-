@@ -62,6 +62,11 @@ function PartnerSection() {
             <Col xs={10} md={5} className="d-flex text-center  justify-content-center">
               <button className={`${gbStyle.primaryButtonGradient} mt-5 mb-5 penButton justify-content-center w-100`}>
                   See all institutions
+                  <img
+                    src="/assets/images/students/ion_arrow-forward.svg"
+                    className="mt-1"
+                    alt=""
+                   />
               </button>
             </Col>
            </Row>

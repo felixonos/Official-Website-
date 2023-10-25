@@ -12,7 +12,7 @@ function Universities({ item }: any) {
       <Row className="justify-content-md-center mt-5 align-item-center">
         {item.map((value: any) => (
           <Col key={value.id} xs={6} md={4} className="justify-content-md-center">
-            <div className="text-center">
+            <div className={`${value.id > 3 ? 'mt-5':''} text-center`}>
               <img src={`${value.imgSrc}`} 
                   sizes="100vw"
                   style={{

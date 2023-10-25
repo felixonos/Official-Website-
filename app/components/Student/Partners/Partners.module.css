@@ -63,5 +63,8 @@
   .chipMobile{
     padding: 12px 20px !important;
     font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center !important;
   }
 }

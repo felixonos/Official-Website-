@@ -57,13 +57,12 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Fill in your pension and loan details
+                          Browse Universities and Courses
                         </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Tell us your monthly pension and choose the loan
-                          structure.
+                        Choose a university course and configure the loan amount
                         </span>
                       </Row>
                     </Col>
@@ -80,12 +79,12 @@ function HowItWorkSection() {
                       </Row>
                       <Row>
                       <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                        Fill in your details and documentation
+                        Fill Student and Sponsor Details
                       </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Fill out all your details and upload your documents.
+                          Fill out details for the sponsor as well as the student.
                         </span>
                       </Row>
                     </Col>
@@ -104,13 +103,12 @@ function HowItWorkSection() {
                       </Row>
                        <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                          Register modes of payment
+                          Submit Documents
                         </span>
                         </Row>
                         <Row>
                           <span className={`${gbStyle.p1}`}>
-                            After your loan gets approved in principle, verify
-                            your mode of repayment.
+                           Submit sponsor and student documents then await verification.
                           </span>
                         </Row>
 
@@ -129,20 +127,20 @@ function HowItWorkSection() {
 
                       <Row>
                         <span className={`${gbStyle.fontSixTeen} mb-3`}>
-                            Loan Approved & Disbursed
+                          Loan Approved & Disbursed
                         </span>
                       </Row>
                       <Row>
                         <span className={`${gbStyle.p1}`}>
-                          Your loan gets approved and disbursed after
-                          verification of your repayment method.
+                          Verify your mode of repayments, upload proof of deposit, 
+                          and the loan gets disbursed.
                         </span>
                       </Row>
                     </Col>
                   </Row>
                 </Container>
-                <Row className="mt-3 gap-1">
-                  <Col xs={7} md={3} className="flex-grow-1">
+                <Row className={`${styles.buttonItem} mt-3 gap-1`}>
+                  <Col xs={7} md={3} className={`${styles.columnElement} flex-grow-1`}>
                     <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </Button>
@@ -150,14 +148,14 @@ function HowItWorkSection() {
                   <Col xs={4} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
                     <a
                     onClick={scrollToLoanCalculator}
-                    className="mt-md-5"
+                    className="mt-md-5 text-decoration-none"
                   >
                     <span className={`${styles.fontMobile}`}>
                       Learn more
                       <img
                         src="/assets/images/students/studentArrow-forward.svg"
                         alt=""
-                      />
+                     />
                     </span>
                   </a>
                   </Col>

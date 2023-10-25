@@ -22,27 +22,27 @@ function OurJourney() {
             </Col>
            </Row>
            <Row>
-              <Col xs={12} md={12}>
+              <Col xs={12} md={12} className="mb-3">
                 <span className={`${gbStyle.h1LightWeight} ${styles.smallScreenFont}`}>
                     Since 2018, our mission has been to actively seek out underserved communities and provide them with social and economic safety nets.
                 </span>
                 </Col>
            </Row>
             <Row>
-                <Col xs={12} md={8} className={`${styles.desSmallFont} mb-1`}>
+                <Col xs={12} md={8} className={`${styles.desSmallFont} mb-5`}>
                   <span className={styles.descriptionFont}>We do this by providing free medical checkups, financial, business and health seminars as well as small loans of up to N1,000,000.</span>
                 </Col>
             </Row>
             <Row className="justify-content-center gap-4">
                 <Col xs={12} md={3} className="flex-grow-1">
-                    <Card>
-                        <Card.Img variant="top" src="/assets/images/aboutus/aboutUsImg1.svg" />
+                    <Card className="rounded-5">
+                        <Card.Img variant="top" className="rounded-5" src="/assets/images/aboutus/aboutUsImg1.svg" />
                     </Card>
                 </Col>
 
                 <Col xs={12} md={3} className="flex-grow-1">
-                    <Card>
-                        <Card.Img variant="top" src="/assets/images/aboutus/aboutUsImg2.svg" />
+                    <Card className="rounded-5">
+                        <Card.Img variant="top" className="rounded-5" src="/assets/images/aboutus/aboutUsImg2.svg" />
                     </Card>
                 </Col>
             </Row>

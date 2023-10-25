@@ -40,7 +40,7 @@ const PentionerEligibility = () => {
             <span className={style.stroke}> hidden</span> fees.
           </h2>
         </Col>
-        <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">
+        <Col xs={12} md={1} className="d-flex gap-4 mt-4 align-middle justify-content-center">
           <div>
             <img src="/assets/images/common/A1.svg" alt="A1" />
           </div>
@@ -113,7 +113,7 @@ const PentionerEligibility = () => {
                   </ListGroup.Item>
                 </ListGroup>
 
-                <div className='d-flex justify-content-start gap-3 mt-4'>
+                <div className='d-flex justify-content-start gap-3 mt-1'>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
@@ -121,7 +121,9 @@ const PentionerEligibility = () => {
                   </button>
                   <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
                    Learn More
-                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                   <img
+                      src="/assets/images/students/studentArrow-forward.svg" alt=""
+                    />
                   </a>
                 </div>
 

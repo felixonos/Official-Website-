@@ -1,4 +1,9 @@
 .ourVisionTxtPart{
+    text-align: center;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 72px;
     background: linear-gradient(90deg, #FFA500 16.01%, rgba(83, 194, 115, 0.94) 87.88%);
     background-clip: text;
     -webkit-background-clip: text;

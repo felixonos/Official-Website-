@@ -5,7 +5,6 @@ import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import gbStyle from "../../common.module.css";
-import  Button from "react-bootstrap/Button";
 
 export const FundDreams = () => {
   const scrollToLoanCalculator = () => {
@@ -44,12 +43,12 @@ export const FundDreams = () => {
                 </Row>
                  <Row>
                     <Col xs={11} md={7}>
-                    <Button
+                    <button
                       onClick={scrollToLoanCalculator}
                       className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3 position-relative w-100`}
                     >
                       Get loan in less than 5 minutes
-                    </Button>
+                    </button>
                     </Col>
                   </Row>
             </Col>

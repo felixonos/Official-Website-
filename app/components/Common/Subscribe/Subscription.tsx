@@ -31,9 +31,9 @@ function Subscription() {
                             aria-describedby="basic-addon2"
                             placeholder="Enter your email address here"
                           />
-                          <Button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-2`}>
+                          <button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-2`}>
                               Subscribe
-                          </Button>
+                          </button>
                       </InputGroup> 
                   </Col>
                 </Row>

@@ -40,14 +40,14 @@ function Team() {
               </Card>
             </Col>
 
-            <Col xs={12} md={3} className="flex-grow-1">
+            <Col xs={12} md={3} className="flex-grow-1 ">
               <Card className="border-0">
               <Card.Body>
                 <Col xs={4} md={3}>
                   <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCTO} justify-content-center`}>CTO</span></Card.Title>
                 </Col>
                 <Card.Text>
-                <span className={styles.imgTxt1}>Toheeb Ogunleye</span>
+                <span className={`${styles.imgTxt1} text-bold`}>Toheeb Ogunleye</span>
                 </Card.Text>
               </Card.Body>
               <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg7.svg" />

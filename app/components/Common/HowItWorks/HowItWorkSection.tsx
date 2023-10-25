@@ -5,7 +5,6 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import styles from "./HowItWorks.module.css";
 import gbStyle from "../../common.module.css";
-import  Button  from "react-bootstrap/Button";
 
 
 function HowItWorkSection() {
@@ -141,9 +140,9 @@ function HowItWorkSection() {
                 </Container>
                 <Row className={`${styles.buttonItem} mt-3 gap-1`}>
                   <Col xs={7} md={3} className={`${styles.columnElement} flex-grow-1`}>
-                    <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
+                    <button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
-                    </Button>
+                    </button>
                   </Col>
                   <Col xs={4} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
                     <a

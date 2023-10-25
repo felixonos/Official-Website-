@@ -46,11 +46,13 @@ function OurMission() {
                     <img src="/assets/images/aboutus/aboutusIcon3.svg" alt=""/>
                 </Col>
             </Row>
-              <Row className="gap-2">
-                <Col xs={12} md={3} className="flex-grow-1 text-start order-2 mt-5 mt-md-0 order-md-1">
-                    <img src="/assets/images/aboutus/aboutusImg4.svg"  className="text-start" alt=""/>
+              <Row>
+                <Col xs={12} md={6} className="d-flex text-start order-2 mt-5 mt-md-0 order-md-1">
+                    <img src="/assets/images/aboutus/aboutusImg4.svg" style={{
+                        width: '100%',
+                    }}  className="text-start" alt=""/>
                 </Col>
-                <Col xs={12} md={5} className="order-1 order-md-2">
+                <Col xs={12} md={6} className="order-1 order-md-2">
                      <h3 className={`${styles.smallScreenFont} mt-md-5 pt-md-5`}>
                         We aim to provide tangible support to pensioners,
                         students and underserved communities in Nigeria, Africa and other continents.

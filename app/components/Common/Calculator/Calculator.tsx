@@ -1,11 +1,9 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import img from "next/image";
-import { Button, Card } from "react-bootstrap";
+import {  Card } from "react-bootstrap";
 import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
-import arrow from "../../../../public/assets/images/students/ion_arrow-forward.svg";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState(0);
@@ -15,6 +13,7 @@ function LoanCalculator() {
   useEffect(() => {
     const amountTextElement =
       svgRef?.current?.contentDocument?.getElementById("loanAmountValue");
+      
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
@@ -26,6 +25,7 @@ function LoanCalculator() {
   };
 
   const onAmountChange = (value: any) => {
+    console.log("value",value);
     setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
@@ -169,7 +169,7 @@ function LoanCalculator() {
                         xs={{ order: "last" }}
                         className={`${styles.buttonMobile}`}
                       >
-                        <Button
+                        <button
                           onClick={onGetStarted}
                           className={styles.buttonSyle}
                         >
@@ -179,7 +179,7 @@ function LoanCalculator() {
                             className="mt-1"
                             alt=""
                           />
-                        </Button>
+                        </button>
                       </Col>
                     </Row>
                   </Col>

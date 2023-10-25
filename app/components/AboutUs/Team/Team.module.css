@@ -21,3 +21,11 @@
     background: var(--penaid-grey-g-20, #F7F7F7);  
     letter-spacing: 3.36px;
 }
+.imgTxt1{
+    color:  #494846;
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}

@@ -32,6 +32,7 @@
 .fontMobile { 
   color: black;
   border-bottom: 1px solid black; 
+  cursor: pointer;
 }
 @media (min-width:768px) {
   .columnElement{
@@ -41,12 +42,20 @@
     top: -1rem;
    }
    .fontMobile{
+    display: flex;
     position: relative;
-    right: 7rem;
-    top: -0.5rem;
+    width: max-content !important;
+    right: 3rem !important;
+    top: -1rem !important;
    }
    .columnsGap{
      margin-bottom: 4rem;  
+   }
+}
+@media (min-width:1440px) {
+  .fontMobile{
+    position: relative;
+    left: -10rem;
    }
 }
 
@@ -81,3 +90,4 @@
     top: .5rem;
   }
 }
+

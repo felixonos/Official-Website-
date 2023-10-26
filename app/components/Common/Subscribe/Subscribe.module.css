@@ -12,8 +12,9 @@
   top: 40px;
   margin-bottom: 5rem;
 }
-h4.smFontSize{
-  font-weight: 200px;
+.smFontSize{
+  position: relative;
+  font-weight: 200px !important;
 }
 .inputControl{
     padding: 20px 20px 20px 32px;
@@ -51,7 +52,7 @@ h4.smFontSize{
     text-align: center;
     font-size: 14px;
     font-style: normal;
-    font-weight: 400;
+    font-weight: 200;
     line-height: 24px;
  } 
    .sectionTitle{

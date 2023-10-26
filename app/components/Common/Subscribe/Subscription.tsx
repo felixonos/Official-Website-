@@ -16,7 +16,7 @@ function Subscription() {
             </Row>
             <Row  className="text-center justify-content-center">
               <Col xs={11} md={4} className="mt-3">
-              <h4 className={`${styles.smFontSize}`}>
+              <h4 className={styles.smFontSize}>
                 Subscribe to our newsletter to get occasional emails from us about
                 our new offerings.
               </h4>

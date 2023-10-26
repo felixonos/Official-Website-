@@ -13,10 +13,6 @@ function WhyChooseUs() {
   return (
     <>
       <Container className={styles.mainContent}>
-        {/* <Row>
-          <Col xs={12} md={12} className="d-flex justify-content-end">
-          </Col>
-        </Row> */}
         <Row className={styles.rowMarginbottom}>
             <Col xs={11} className="text-center w-100 position-relative">
                 <div className="d-flex justify-content-end position-relative">

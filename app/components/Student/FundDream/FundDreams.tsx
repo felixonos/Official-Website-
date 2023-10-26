@@ -5,6 +5,7 @@ import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import gbStyle from "../../common.module.css";
+import smallImg from "../../../../public/assets/images/students/studentFSImageSmall.svg";
 
 export const FundDreams = () => {
   const scrollToLoanCalculator = () => {
@@ -28,43 +29,45 @@ export const FundDreams = () => {
                 </Row>
                 <Row>
                   <Col xs={12}>
-                    <span className={`${styles.bgTextMobile}`}>
+                    <h1>
                       Fund your dreams, build your future
-                    </span>
+                    </h1>
                   </Col>
                 </Row>
                 <Row>
-                  <Col>
-                    <span className={`${styles.subTitleTxt} fw-normal`}>
+                  <Col xs={12} md={10}>
+                    <h5 className={`${styles.subTitleTxt}`}>
                       We are committed to make settling tuition fees easy and
                       affordable to students in underserved communities.
-                    </span>
+                    </h5>
                   </Col>
                 </Row>
                  <Row>
                     <Col xs={11} md={7}>
                     <button
                       onClick={scrollToLoanCalculator}
-                      className={`${gbStyle.primaryButtonGradient} penButton justify-content-center mt-5 p-xs-3 position-relative w-100`}
+                      className={`${gbStyle.primaryButtonGradient} ${styles.btnMobileView} penButton justify-content-center mt-5 p-xs-3 position-relative w-100`}
                     >
                       Get loan in less than 5 minutes
                     </button>
                     </Col>
                   </Row>
             </Col>
-            <Col xs={12} md={6} className="align-item-center w-xs-100">
+            <Col xs={12} md={6} className="d-flex justify-content-start">
                 <img
                   src="/assets/images/students/student_fimg.svg"
                   alt="image here"
                   style={{
                     width: '100%',
                      height:'100%',
-                     objectFit: 'cover',
-                     position: 'relative'
-                   }}
-                   
-                  
+                   }}  
+                   className={styles.firstImgDesktop}
                 />
+                <img 
+                style={{
+                    width: '100%',
+                     height:'100%',
+                   }}  className={styles.secondImgMobileView} src="/assets/images/students/studentFSImageSmall.svg" alt="" />
             </Col>
           </Row>
         </Container>

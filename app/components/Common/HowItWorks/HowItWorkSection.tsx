@@ -18,15 +18,15 @@ function HowItWorkSection() {
     <>
       <Container>
           <Row className="text-center justify-content-center">
-              <Col xs={6} md={2}>
-                <span className={`${styles.smallChip} justify-content-center mb-3 `}>HOW IT WORKS</span>
+              <Col xs={8} md={2}>
+                <span className={`${gbStyle.titleChip} ${styles.titleChipExtra} d-flex justify-content-center mb-3 `}>HOW IT WORKS</span>
               </Col>
           </Row>
           <Row className="text-center justify-content-center mb-5">
-            <Col xs={12} md={8} className="mb-5">
-                <span className={`${styles.bgHeader} ${styles.headerMobile} mb-5`}>
+            <Col xs={12} md={8} className="mb-md-5">
+                <h2 className={`${styles.headerMobile} mb-5`}>
                   Get a loan in 4 simple steps
-                </span>
+                </h2>
               </Col>
           </Row>
           <Row>
@@ -139,18 +139,18 @@ function HowItWorkSection() {
                   </Row>
                 </Container>
                 <Row className={`${styles.buttonItem} mt-3 gap-1`}>
-                  <Col xs={7} md={3} className={`${styles.columnElement} flex-grow-1`}>
+                  <Col xs={8} md={3} className={`${styles.columnElement} flex-grow-1`}>
                     <button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </button>
                   </Col>
-                  <Col xs={4} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
+                  <Col xs={2} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
                     <a
                     onClick={scrollToLoanCalculator}
                     className="mt-md-5 text-decoration-none"
                   >
                     <span className={`${styles.fontMobile}`}>
-                      Learn more
+                      <span className={styles.learnMore}>Learn more</span>
                       <img
                         src="/assets/images/students/studentArrow-forward.svg"
                         alt=""
@@ -161,6 +161,19 @@ function HowItWorkSection() {
                 </Row>
 
              </Col>
+          </Row>
+          <Row className="d-md-none">
+            <Col xs={12} md={1} className={`${styles.dividerIcons} d-flex gap-4  align-middle justify-content-center`}>
+              <div>
+                <img src="/assets/images/common/A1.svg" alt="A1" />
+              </div>
+              <div>
+                <img src="/assets/images/common/A2.svg" alt="A2" />
+              </div>
+              <div>
+                <img src="/assets/images/common/A3.svg" alt="A3" />
+              </div>
+            </Col>
           </Row>
       </Container>
 

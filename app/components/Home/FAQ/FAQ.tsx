@@ -9,14 +9,14 @@ import gblStyle from '../../common.module.css'
 const FAQ = () => {
   return (
     // <div>FAQ</div>
-    <Container>
+    <Container style={{marginTop: '115px'}}>
       <Row className="d-flex flex-column align-items-center gap-3 mt-5">
         <Col
           xs={2}
           md={1}
           className={`${gblStyle.titleChip} ${gblStyle.grey}`}
         >
-          FAQ
+          FAQS
         </Col>
         <Col>
           {/* what customer say */}
@@ -28,8 +28,32 @@ const FAQ = () => {
         <FaqBlock showTabs={false} />
       </Card> */}
 
+        <Row>
 
+        <Col xs={10} md={11} xl={11} className="d-flex justify-content-end position-absolute mt-3">
+        <img src="/assets/images/common/greenLeaf.svg
+        " alt="" />
+        </Col>
+        </Row>
+
+      <Row >
+        <Col >
       <FaqBlock showTabs={false} showHeader={false} showFooter={false } />
+        </Col>
+      </Row>
+
+      <Row>
+        {/* <Col>
+        </Col> */}
+
+        <Col xs={10} md={11} xl={10}>
+        <img src="/assets/images/common/redLeaf.svg
+        " alt="" />
+        </Col>
+
+      </Row>
+
+
 
       <Row className='d-flex justify-content-center mt-4'>
         <Col xs={7} md={3}>

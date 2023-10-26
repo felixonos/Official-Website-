@@ -76,9 +76,6 @@ background-clip: text;
 font-style: normal;
 }
 
-@media (max-width: 768px) {
-
-}
 
 
 h1 em::before,h1 em.typeTwo::before{
@@ -123,7 +120,7 @@ h2{
     content: 'a';
     position: absolute;
     color:white;
-    width: 200px;
+    width: 145px;
     background: url('../public/assets/images/common/signature.svg') no-repeat;
   background-position: bottom center;
   }
@@ -131,6 +128,8 @@ h2{
   h2 em.typeTwo::before{
     background: url('../public/assets/images/common/colorSignature.svg') no-repeat;
   background-position:  center;
+  margin-left: -10px;
+    margin-top: 9px;
   }
 
   h2 em.typeTwo{
@@ -154,6 +153,8 @@ h2{
   border-style: none;
 }
 
+
+
 .headerTitle{
 font-size: 32px;
 font-style: normal;
@@ -167,6 +168,21 @@ font-style: normal;
 font-weight: 400;
 }
 
+@media (max-width: 1325px){
+  .penBtn22{
+    display: block;
+    padding: 16px 8px;
+  }
+
+  h2 {
+    font-size: 40px;
+    line-height: 60px;
+}
+  h1 {
+    font-size: 40px;
+    line-height: 60px;
+}
+}
 
 
 @media (max-width: 768px) {
@@ -206,3 +222,4 @@ font-weight: 400;
     padding: 10px 19px;
    }
 }
+

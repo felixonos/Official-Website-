@@ -8,7 +8,7 @@ import gbStyle  from '../../common.module.css';
 const Articles = () => {
   return (
     // <div>Articles</div>
-    <Container className="mt-5">
+    <Container style={{marginTop: '115px'}}>
       <Row className={style.pen_topdiv}>
         <Col xs={12} md={7} className={style.pen_bigtext}>
           <h2>

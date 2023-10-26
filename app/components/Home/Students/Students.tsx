@@ -18,7 +18,7 @@ const listGroupItemStyle = {
 };
 
 const listGroupStyle ={
-  gap:'24px'
+  gap:'18px'
 };
 
 
@@ -28,8 +28,8 @@ const Students = () => {
     <>
 
 
-      <Container>
-        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
+      <Container style={{marginTop: '115px'}}>
+        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4" style={{marginBottom: '40px'}}>
 
         <Row className='mb-4'>
           <Col xs={10} md={4} className="position-absolute">
@@ -44,7 +44,7 @@ const Students = () => {
         </Row>
 
         <Row>
-        <Col xs={10} md={11} className="d-flex justify-content-end position-absolute mt-5">
+        <Col xs={10} md={11} xl={10} className="d-flex justify-content-end position-absolute mt-5" style={{marginTop:'70px'}}>
           <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} style={{width: '5%'}} />
           </Col>
 
@@ -124,7 +124,7 @@ const Students = () => {
               </ListGroup.Item>
             </ListGroup>
 
-            <div className='d-flex justify-content-start gap-3 mt-4'>
+            <div className='d-flex justify-content-start gap-3 mt-1'>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
@@ -132,7 +132,7 @@ const Students = () => {
                   </button>
                   <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
                    Learn More
-                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                    <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
                   </a>
                 </div>
           </Col>

@@ -10,7 +10,7 @@ const Testimonials = () => {
   return (
     // <div>Testimonials</div>
     <>
-      <Container className="d-flex flex-column justify-content-end align-items-center mt-5 gap-5 p-3">
+      <Container className="d-flex flex-column justify-content-end align-items-center gap-5 p-3" style={{marginTop: '115px'}}>
         <Row className="d-flex flex-column align-items-center gap-3 ">
           <Col
             xs={12}

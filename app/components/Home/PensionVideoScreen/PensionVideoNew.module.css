@@ -4,6 +4,7 @@
     align-items: flex-start;
     gap: 8px;
     border-radius: 20px;
+    color: white;
 }
 
 .sectionOne{
@@ -96,3 +97,9 @@ gap: 8px;
 -webkit-text-fill-color: transparent;
 }
 
+.float{
+    display: flex;
+    transform: rotate(-256deg);
+    justify-content: center;
+    margin-top: 20px;
+}

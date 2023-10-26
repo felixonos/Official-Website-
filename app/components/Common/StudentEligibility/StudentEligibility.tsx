@@ -27,12 +27,8 @@ const listGroupItemStyle = {
 
 
 const PentionerEligibility = () => {
-
-  const scrollToLoanCalculator = () =>{
-
-  }
   return (
-    <Container className={style.mainContainer}>
+    <Container>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
@@ -44,7 +40,7 @@ const PentionerEligibility = () => {
             <span className={style.stroke}> hidden</span> fees.
           </h2>
         </Col>
-        <Col xs={12} md={1} className="d-flex gap-4 mt-4 align-middle justify-content-center">
+        <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">
           <div>
             <img src="/assets/images/common/A1.svg" alt="A1" />
           </div>
@@ -57,8 +53,8 @@ const PentionerEligibility = () => {
         </Col>
       </Row>
 
-      <Row>
-        <Col  xs={12} md={5} className={`${gbStyle.listContainer} ${style.containerGap}`}>
+      <Row >
+        <Col xs={12} md={5} className={gbStyle.listContainer}>
 
                 <h3>You qualify for a loan if you can provide these;</h3>
 
@@ -117,39 +113,17 @@ const PentionerEligibility = () => {
                   </ListGroup.Item>
                 </ListGroup>
 
-                {/* <div className='d-flex justify-content-start gap-3 mt-4'>
+                <div className='d-flex justify-content-start gap-3 mt-4'>
                   <button
-                    className={`${gbStyle.primaryButtonGradient} ${style.btnMobile} penButton`}
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
                   <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
                    Learn More
-                   <img
-                      src="/assets/images/students/studentArrow-forward.svg" alt=""
-                    />
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
-                </div> */}
-                <Row onClick={scrollToLoanCalculator} className={`${style.buttonItem} mt-3 gap-1`}>
-                  <Col xs={8} md={3} className={`${style.columnElement} flex-grow-1`}>
-                    <button className={`${gbStyle.primaryButtonGradient} ${style.btnMobile} mb-5 mt-md-5 penButton`}>
-                    Get a Loan in less than 5 minutes
-                    </button>
-                  </Col>
-                  <Col xs={2} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
-                    <a
-                    className="mt-md-5 text-decoration-none"
-                  >
-                    <span className={`${style.fontMobile}`}>
-                      <span className={style.learnMore}>Learn more</span>
-                      <img
-                        src="/assets/images/students/studentArrow-forward.svg"
-                        alt=""
-                     />
-                    </span>
-                  </a>
-                  </Col>
-                </Row>
+                </div>
 
         </Col>
 
@@ -159,7 +133,6 @@ const PentionerEligibility = () => {
             style={{
               width: "100%",
             }}
-            className={style.certificateStyle}
           />
         </Col>
       </Row>

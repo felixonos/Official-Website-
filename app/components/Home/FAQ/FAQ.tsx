@@ -40,6 +40,13 @@ const FAQ = () => {
         <Col >
       <FaqBlock showTabs={false} showHeader={false} showFooter={false } />
         </Col>
+
+
+      <Row className='d-flex justify-content-center mt-4'>
+        <Col xs={7} md={3}>
+        <h6 className={style.moreQ}>More questions? <span className={style.contact}>Contact Us </span></h6>
+        </Col>
+      </Row>
       </Row>
 
       <Row>
@@ -55,11 +62,6 @@ const FAQ = () => {
 
 
 
-      <Row className='d-flex justify-content-center mt-4'>
-        <Col xs={7} md={3}>
-        <h6 className={style.moreQ}>More questions? <span className={style.contact}>Contact Us </span></h6>
-        </Col>
-      </Row>
 
     </Container>
 

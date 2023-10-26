@@ -1,9 +1,5 @@
 import React from "react";
-import img from "next/image";
 import styles from "./Team.module.css";
-import teamMPImage1 from "../../../../public/assets/images/aboutus/aboutusImg5.svg";
-import teamMPImage2 from "../../../../public/assets/images/aboutus/aboutusImg6.svg";
-import teamMPImage3 from "../../../../public/assets/images/aboutus/aboutusImg7.svg";
 import { Card, Col, Container, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 function Team() {
@@ -17,16 +13,16 @@ function Team() {
           </Row>
           <Row className="justify-content-center gap-5">
             <Col xs={12} md={3} className="flex-grow-1">
-              <Card className={styles.cooCardStyle}>
+              <Card className="border-0">
               <Card.Body>
                 <Col xs={4} md={3}>
-                <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCOO} justify-content-center`}>COO</span></Card.Title>
+                <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCOO} justify-content-center`}>CEO</span></Card.Title>
                 </Col>
                 <Card.Text>
                 <span className={styles.imgTxt1}>Akinola Sowemimo</span>
                 </Card.Text>
               </Card.Body>
-              <Card.Img variant="top" className="p-2 rounded-4" src="/assets/images/aboutus/aboutusImg5.svg" />
+              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg5.svg" />
               </Card>
             </Col>
 
@@ -34,7 +30,7 @@ function Team() {
               <Card className="border-0">
               <Card.Body>
                 <Col xs={4} md={3}>
-                  <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCEO} justify-content-center`}>CEO</span></Card.Title>
+                  <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCEO} justify-content-center`}>COO</span></Card.Title>
                 </Col>
                 <Card.Text>
                 <span className={styles.imgTxt1}>Eyitayo Kanadet</span>
@@ -44,14 +40,14 @@ function Team() {
               </Card>
             </Col>
 
-            <Col xs={12} md={3} className="flex-grow-1">
+            <Col xs={12} md={3} className="flex-grow-1 ">
               <Card className="border-0">
               <Card.Body>
                 <Col xs={4} md={3}>
                   <Card.Title><span className={`${gbStyle.titleChipSmall} ${styles.addOnStyleCTO} justify-content-center`}>CTO</span></Card.Title>
                 </Col>
                 <Card.Text>
-                <span className={styles.imgTxt1}>Toheeb Ogunleye</span>
+                <span className={`${styles.imgTxt1} text-bold`}>Toheeb Ogunleye</span>
                 </Card.Text>
               </Card.Body>
               <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg7.svg" />

@@ -41,7 +41,7 @@ h6{
 h4 {
 font-size: 20px;
 font-style: normal;
-font-weight: 400;
+font-weight: 200;
 line-height: 32px
 }
 
@@ -151,6 +151,10 @@ h2{
   border-radius: 40px;
   color:white;
   border-style: none;
+
+}
+.penButton:hover{
+  background: #FFA500;
 }
 
 

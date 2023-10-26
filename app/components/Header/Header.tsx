@@ -2,9 +2,6 @@
 
 import React, { useState } from 'react'
 import styles from './Header.module.css'
-import logo from '/public/assets/images/logo.png'
-import cancel from '../../../public/assets/images/common/cancel.svg'
-import hamburger from '../../../public/assets/images/common/harmburger.svg'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import './Header.css'
@@ -42,7 +39,7 @@ const Header = () => {
     <Container>
       <nav className={nav}>
         <Link  href='/'>
-          <img className={`${gbStyle.pointer} logoSize`} src="/assets/images/logo.png" alt="Penaid logo" loading="lazy"/>
+          <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
         </Link>
         <div>
           <ul className={navbarClass}>
@@ -65,9 +62,9 @@ const Header = () => {
         </div>
         <div className={mobile} onClick={toggleMenu}>
           {menuOpen ? (
-            <img className={icon} src={cancel} alt="Cancel" />
+            <img className={icon} src="/assets/images/common/cancel.svg" alt="Cancel" />
             ) : (
-              <img className={icon} src={hamburger} alt="Menu" />
+              <img className={icon} src="/assets/images/common/harmburger.svg" alt="Menu" />
               )}
         </div>
       </nav>

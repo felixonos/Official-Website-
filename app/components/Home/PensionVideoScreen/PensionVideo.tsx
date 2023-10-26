@@ -32,7 +32,7 @@ const PensionVideo = () => {
                 <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> <span className={style.p1}>Get affordable loans
                 like never before! 🥳</span>
               </p>
-            <img className={style.floatingImage} src="/assets/images/common/curveArrow.svg"></img>
+            <img className="d-flex  d-none d-md-flex" src="/assets/images/common/curveArrow.svg"></img>
           </div>
 
 
@@ -62,6 +62,10 @@ const PensionVideo = () => {
                 <img src="/assets/images/common/Gridicons_play.svg" alt="" ></img>
                 <span > Play Testimonial Video</span>
               </div>
+              </Col>
+
+              <Col xs={12} className={style.float}>
+              <img className="d-flex d-md-none" src="/assets/images/common/curveArrow.svg"></img>
               </Col>
 
           </Row>

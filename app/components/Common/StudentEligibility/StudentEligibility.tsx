@@ -3,7 +3,7 @@
 'use client'
 import React from 'react'
 import style from './StudentEligibilityNew.module.css'
-import {ListGroup} from 'react-bootstrap';
+import { ListGroup} from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
@@ -27,6 +27,10 @@ const listGroupItemStyle = {
 
 
 const PentionerEligibility = () => {
+
+  {/* const scrollToLoanCalculator = () =>{
+
+  } */}
   return (
     <Container style={{marginTop: '115px'}}>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
@@ -35,7 +39,7 @@ const PentionerEligibility = () => {
         </Col>
 
         <Col xs={12} md={11} className="text-center mt-4 mb-4">
-          <h2>
+        <h2>
             All you need to have to qualify for a loan. <br /> No{" "}
             <em className="typeTwo"> hidden</em> fees.
           </h2>
@@ -53,8 +57,8 @@ const PentionerEligibility = () => {
         </Col>
       </Row>
 
-      <Row >
-        <Col xs={12} md={5} className={gbStyle.listContainer}>
+      <Row>
+        <Col  xs={12} md={5} className={`${gbStyle.listContainer} ${style.containerGap}`}>
 
                 <h3>You qualify for a loan if you can provide these;</h3>
 
@@ -124,7 +128,6 @@ const PentionerEligibility = () => {
                     <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
                   </a>
                 </div>
-
         </Col>
 
         <Col xs={12} md={5} className="flex-grow-1">
@@ -133,10 +136,14 @@ const PentionerEligibility = () => {
             style={{
               width: "100%",
             }}
-          ></img>
+            className={style.certificateStyle}
+          />
         </Col>
       </Row>
+
     </Container>
+
+
   );
 }
 

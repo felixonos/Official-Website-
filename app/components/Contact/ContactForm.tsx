@@ -15,9 +15,11 @@ const {
   contactFormSubGroup,
   contactFormError,
   formContainer,
+  successBg,
 } = styles;
 
 const ContactForm: React.FC = () => {
+  const [success, setSuccess] = React.useState(false);
   const initialValues = {
     firstName: "",
     lastName: "",
@@ -41,6 +43,7 @@ const ContactForm: React.FC = () => {
       .then((res) => {
         console.log(res);
         resetForm();
+        setSuccess(true);
       })
       .catch((err) => {
         console.log(err);
@@ -57,7 +60,9 @@ const ContactForm: React.FC = () => {
   const { handleSubmit, isSubmitting } = formik;
 
   return (
-    <div className={`container d-flex justify-content-center align-items-center mt-5 ${formContainer}`}>
+    <div
+      className={`container d-flex justify-content-center align-items-center mt-5 ${formContainer}`}
+    >
       <FormikProvider value={formik}>
         <Form className={` ${contactFormGroup}`} onSubmit={handleSubmit}>
           <div className={`form-group ${contactFormSubGroup}`}>
@@ -128,6 +133,12 @@ const ContactForm: React.FC = () => {
               className={`text-danger ${contactFormError}`}
             />
           </div>
+
+          {success &&
+            <div className={`text-center ${successBg}`}>
+              <p className="text-success">Message sent successfully</p>
+            </div>
+          }
 
           <div className="d-grid gap-2 mt-4">
             <button

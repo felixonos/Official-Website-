@@ -9,42 +9,55 @@
     margin-bottom: 102px
 }
 .mainContent{
-  margin-top: 64px;  
+  margin-top: 80px;  
 }
 .fwBolder{
-    font-weight: 900}
+    font-weight: 900
+}
+
 .stroke {
-	position: relative;
-	display: inline-block;
+    position: relative;
+    display: inline-block;
 }
-
+.starSize{
+	width: 5%;
+    top: 125px;
+    left: 0px;
+}
 .stroke::before {
-	content: ' ';
-	position: absolute;
-	bottom: -5px;
-	left: 0;
-	width: 200px;
-	height: 20px;
-	/* background: url('../../../../public/assets/images/common/signature.svg') no-repeat; */
-	background-position: bottom center;
+    content: ' ';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 200px;
+    height: 20px;
+    background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+    background-position: bottom center;
 }
+
+
 @media (max-width: 768px) {
-	.stroke {
-		font-size: 20px;
-		display: inline;
+	 .whyChooseUs{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+  }
+ 
+	.stroke{
+    font-size: 20px;
+    line-height: 32px;
+  }
+  .stroke::before {
+    width: 80px; 
+  }
+    .fwMobile{
+      line-height: 0;   
+    }
+    .rowMarginbottom{
+        margin-bottom: 32px
+    }
+    .starSize{
+		top: 0px;
 	}
-	.stroke::before {
-		width: 70px;
-		height: 10px;
-		margin-top: -5rem !important;
-	}
-	.fwMobile{
-	  line-height: 0;	
-	}
-	.rowMarginbottom{
-		margin-bottom: 32px
-	}
-	
 }
-
-

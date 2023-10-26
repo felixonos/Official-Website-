@@ -1,21 +1,32 @@
 .sectionTitle{
     color: #32312F;
     text-align: center;
-    font-family: Satoshi;
     font-size: 64px;
     font-style: normal;
     font-weight: 700;
     line-height: 80px;
     letter-spacing: -1.92px;
 }
+.neverMissUpdateSection{
+  position: relative;
+  top: 40px;
+  margin-bottom: 5rem;
+}
+.smFontSize{
+  position: relative;
+  font-weight: 200px !important;
+}
 .inputControl{
     padding: 20px 20px 20px 32px;
     align-items: center;
     gap: 20px;
     width: 100%;
+    position: relative;
     align-self: stretch;
     border-radius: 50px;
     border: 1px solid #CCCCCB;
+    border-top-right-radius: 50px !important;
+    border-bottom-right-radius: 50px !important;
 }
 .formContainer{
   display: flex;
@@ -28,14 +39,20 @@
 .subscribeBtn{
     position: absolute;
 }
+.buttonMobile{
+    border-top-left-radius: 40px !important;
+    border-bottom-left-radius: 40px !important;
+    position: absolute !important;
+    right: 5px;
+    top: 5px;
+}
 
-
-@media (max-width:575px) {
+@media (max-width:768px) {
    .smFontSize{
     text-align: center;
     font-size: 14px;
     font-style: normal;
-    font-weight: 400;
+    font-weight: 200;
     line-height: 24px;
  } 
    .sectionTitle{
@@ -45,6 +62,8 @@
    .buttonMobile{
     width: 100%;
     padding:10px;
+    top: 4rem;
+    padding: 16px 40px;
     border-radius: 40px !important;
    }
    .inputControl{

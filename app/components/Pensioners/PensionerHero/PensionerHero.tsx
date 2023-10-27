@@ -17,7 +17,7 @@ const PensionerHero = () => {
                         {/* <img src="/assets/images/common/Frame.svg"> */}
                      </div>
 
-                    <h1 className="text-start">Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>
+                    <h1 className={`text-start ${styles.fontProps}`}>Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>
                     <p className={`${styles.pWidth} description`}>We provide social and economic safety nets to pensioners to help them achieve their life-long dreams.</p>
                      <Button className={`${gbStyle.primaryButtonGradient} penButton  d-none d-md-inline-block`}>
                         Get a Loan in Less than 5 minutes

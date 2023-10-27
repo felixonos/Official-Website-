@@ -7,3 +7,20 @@
 .moreQ{
   color: var(--penaid-grey-g-700, #494846);
 }
+
+.context{
+  border-radius: 32px;
+background: var(--penaid-grey-g-10, #FBFBFB);
+padding: 20px;
+}
+
+.faqBand{
+  width:70%;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px){
+  .faqBand{
+    width:100%;
+  }
+}

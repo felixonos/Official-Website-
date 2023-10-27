@@ -30,7 +30,7 @@ const Header = () => {
     { path: '/pensioners', label: 'Pensioners' },
     { path: '/about', label: 'About Us' },
     { path: '/faq', label: 'FAQ' },
-    { path: '/contact', label: 'Contact' },
+    { path: '/contact', label: 'Contact Us' },
   ];
 
   return (

@@ -5,11 +5,16 @@
   height: 54px;
   padding: 16px, 48px, 16px, 48px;
   border-radius: 40px;
+  border: none;
   font-weight: 700;
   font-size: 16px;
   gap: 8px;
   font-family: Satoshi Medium;
   background: linear-gradient(93.82deg, #ffa500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
+}
+
+.contactButton:hover {
+  background: #ffa500;
 }
 
 .contactFormLabel {
@@ -54,7 +59,7 @@
 
 .contactFormGroup {
   width: 584px;
-  height: Hug (563px);
+  /* height: Hug (563px); */
   top: 84px;
   left: 733px;
   gap: 40px;
@@ -101,6 +106,15 @@
 
 .formContainer {
   padding-top: 25px;
+}
+.successBg {
+  background: #d6ffeb;
+  padding: 5px;
+  font-family: Satoshi Medium;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18.9px;
+  letter-spacing: 0em;
 }
 
 /* media  queries */

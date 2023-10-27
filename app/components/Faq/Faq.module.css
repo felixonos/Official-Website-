@@ -1,10 +1,10 @@
-.width{
+.fontStyle{
 width: 70%;
 text-align: center;
 }
 
-.faqSubHeading {
-margin-bottom: 64px
+.faqTitleDetails {
+    margin: 92px auto 64px;
 }
 
 .faqFooterMargin{
@@ -13,15 +13,18 @@ margin-bottom: 64px
 
 .reachOutText{
 color: var(--penaid-grey-g-700);
-width: 30%;
+width: 35%;
 line-height: 24px;
 }
 
 .customRight{
-right: 35%
+right: 34.5%
 }
 
 @media (max-width: 768px) {
+    .faqTitleDetails {
+    margin: 63px auto 64px;
+    }
    .faqFooterMargin{
     margin-top: 72px
    }
@@ -31,7 +34,7 @@ right: 35%
    .faqFooterMargin{
     margin-bottom:  0px
 }
-    .width{
+    .fontStyle{
     width: 100%;
     }
 }

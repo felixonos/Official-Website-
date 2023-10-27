@@ -12,7 +12,7 @@ import gbStyle from "../../common.module.css"
 
 
 const listGroupStyle ={
-  gap:'24px'
+  gap:'18px'
 };
 
 const listGroupItemStyle = {
@@ -34,10 +34,10 @@ const PentionerEligibility = () => {
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
         </Col>
 
-        <Col xs={12} md={11} className="text-center mt-4">
-          <h2>
-            All you need to have to qualify for a loan. No{" "}
-            <span className={style.stroke}> hidden</span> fees.
+        <Col xs={12} md={11} className="text-center mt-4 mb-4">
+        <h2>
+            All you need to have to qualify for a loan. <br /> No{" "}
+            <em className="typeTwo"> hidden</em> fees.
           </h2>
         </Col>
         <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">
@@ -50,7 +50,10 @@ const PentionerEligibility = () => {
           <div>
             <img src="/assets/images/common/A3.svg" alt="A3" />
           </div>
-        </Col>
+        </Col> 
+          <Col className='d-flex justify-content-center'>
+                <img src="/assets/images/common/threeStars.svg" alt="A1" />
+              </Col>
       </Row>
 
       <Row >
@@ -119,7 +122,7 @@ const PentionerEligibility = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
@@ -136,7 +139,10 @@ const PentionerEligibility = () => {
           />
         </Col>
       </Row>
+
     </Container>
+
+
   );
 }
 

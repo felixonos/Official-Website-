@@ -1,7 +1,7 @@
 
 .headerNavLink {
     text-decoration: none;
-    color: #000;
+    color: var(--penaid-textlink-color);
     transition: 0.3s ease-in-out;
   }
   

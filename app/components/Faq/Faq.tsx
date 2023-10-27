@@ -8,7 +8,7 @@ import { studentFAQs } from './student';
 import {pensionerFAQs} from './pensioners'
 import gbStyle  from '../common.module.css';
 import styles from './Faq.module.css'
-const { faqTitleDetails, width, customRight, faqFooterMargin, haveAQuestion, reachOutText } = styles
+const { faqTitleDetails, fontStyle, customRight, faqFooterMargin, haveAQuestion, reachOutText } = styles
 
 const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => {
   const [activeTab, setActiveTab] = useState('pensioners');
@@ -22,7 +22,7 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
             <Row className="justify-content-center">
                 <Col xs={12} md={8} className="d-flex flex-column justify-content-center align-items-center">
                     <h1 className='faq'>FAQs</h1>
-                    <h4 className={`${width} faqSubTitle`}>We have answered any questions that you may have. If there are more, Please reach out to us.</h4>
+                    <h4 className={`${fontStyle} faqSubTitle`}>We have answered any questions that you may have. If there are more, Please reach out to us.</h4>
                 </Col>
           </Row>
           <img src="/assets/images/faq/faq-wavy.svg" className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/> 
@@ -62,14 +62,12 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                  <Accordion.Item key={index} eventKey={index.toString()} className="accordion-item-custom">
                       <Accordion.Header onClick={() => setOpenItem(openItem === index.toString() ? '' : index.toString())}>
                         <div className='d-flex justify-content-between align-items-center w-100 header-content'>
-                          {faq.question}
+                          <span style={{ width: '92%' }}>{faq.question}</span>
                           {openItem === index.toString() ? <AiFillMinusCircle className='icon-style' />: <AiFillPlusCircle className='icon-style'/> }
                         </div>
                       </Accordion.Header>
                         <Accordion.Body className="pt-0">
-
-                            {faq.answer}
-
+                            <span style={{ width: '92%' }}> {faq.answer}</span>
                       </Accordion.Body>
                     </Accordion.Item>
                 ))}

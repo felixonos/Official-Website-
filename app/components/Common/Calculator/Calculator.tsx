@@ -46,15 +46,15 @@ function LoanCalculator() {
           <Col
             xs={12}
             md={6}
-            className={`${styles.firstSectionMobile} mt-md-5`}
+            className={`${styles.firstSectionMobile}`}
           >
-            <Row className={`${styles.calPaddingMobile} mt-5`}>
+            <Row className={`${styles.calPaddingMobile}`}>
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.titleChip} ${gbStyle.grey}`}>
                   Calculator
                 </span>
               </Col>
-              <Col xs={12} md={9}>
+              <Col xs={12} md={10}>
                 <h2
                   className={`${styles.calDetailsLgTxt} text-md text-start mt-3`}
                 >
@@ -91,11 +91,11 @@ function LoanCalculator() {
               <div className={styles.bigScreenSection}>
                 <Row className="gap-md-5">
                   <Col md={5}>
-                    <span className={`${gbStyle.fontSixTeen} fw-normal`}>
+                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle} fw-normal`}>
                       Choose an option
                     </span>
                     <ul>
-                      <li className="list-group-item mb-3 mt-3">
+                      <li className={`${styles.listItemSection} list-group-item`}>
                         <input
                           className="form-check-input me-1 "
                           type="radio"
@@ -109,7 +109,7 @@ function LoanCalculator() {
                           I need a tuition loan
                         </span>
                       </li>
-                      <li className="list-group-item mb-5">
+                      <li className="list-group-item">
                         <input
                           className="form-check-input me-1"
                           type="radio"
@@ -126,28 +126,28 @@ function LoanCalculator() {
                     </ul>
 
                     <Row>
-                      <Col xs={12} md={12}>
+                      <Col xs={12} md={12} className={styles.descriptionTitle}>
                         <span
-                          className={`${gbStyle.fontSixTeen} fw-normal`}
+                          className={`${gbStyle.fontSixTeen}  fw-normal`}
                         >
                           How much do you make monthly?
                         </span>
                       </Col>
-                      <Col xs={12} md={12} className="mt-4 mb-3">
+                      <Col xs={12} md={12} className={styles.inputSection}>
                         <input
                           onChange={(e) => onAmountChange(e.target.value)}
                           placeholder="Enter an amount"
-                          className={`${styles.formInput} w-100 mb-4`}
+                          className={`${styles.formInput} w-100`}
                           type="text"
                         />
                       </Col>
                     </Row>
 
-                    <Row className="">
+                    <Row className={styles.amountSection}>
                       <Col
                         xs={12}
                         md={12}
-                        className="mb-3 text-center text-md-start"
+                        className="text-center text-md-start"
                       >
                         <span className={styles.smallTitle}>
                           You can get a loan up to
@@ -156,7 +156,7 @@ function LoanCalculator() {
                       <Col
                         xs={12}
                         md={12}
-                        className="mb-5 text-center text-md-start"
+                        className="text-center text-md-start"
                       >
                         <span
                           className={styles.amountStyle}
@@ -164,10 +164,10 @@ function LoanCalculator() {
                       </Col>
                     </Row>
 
-                    <Row>
+                    <Row className={`${styles.btnSections}`}>
                       <Col
                         xs={{ order: "last" }}
-                        className={`${styles.buttonMobile}`}
+                        
                       >
                         <button
                           onClick={onGetStarted}
@@ -183,7 +183,7 @@ function LoanCalculator() {
                       </Col>
                     </Row>
                   </Col>
-                  <Col md={4} className="">
+                  <Col md={3} className={styles.piechartSection}>
                     <object
                       data="/assets/images/students/hero-pie-chart.svg"
                       type="image/svg+xml"

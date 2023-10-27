@@ -138,17 +138,15 @@ function HowItWorkSection() {
                     </Col>
                   </Row>
                 </Container>
-                <Row className={`${styles.buttonItem} mt-3 gap-1`}>
-                  <Col xs={8} md={3} className={`${styles.columnElement} flex-grow-1`}>
+                <Row className={`${styles.buttonItem} mt-3`}>
+                  <Col xs={12} md={12} className={`${styles.columnElement} d-flex w-100`}>
                     <button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </button>
-                  </Col>
-                  <Col xs={2} md={2} className="text-start mt-md-5 pt-md-2 flex-grow-1">
                     <a
                     onClick={scrollToLoanCalculator}
-                    className="mt-md-5 text-decoration-none"
-                  >
+                    className={`${styles.anchorSection} ms-3  text-decoration-none`}
+                      >
                     <span className={`${styles.fontMobile}`}>
                       <span className={styles.learnMore}>Learn more</span>
                       <img
@@ -156,7 +154,7 @@ function HowItWorkSection() {
                         alt=""
                      />
                     </span>
-                  </a>
+                     </a>
                   </Col>
                 </Row>
 

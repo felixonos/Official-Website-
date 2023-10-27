@@ -21,9 +21,13 @@ function WhyChooseUs() {
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
                 
                  <img src="/assets/images/students/studentShape.svg" alt="Burst Icon" className={`mb-3 position-absolute ${style.starSize}`} />
-                <h2 className={`${styles.whyChooseUs} mt-4`}>
+                <Row className="d-flex text-center justify-content-center">
+                  <Col xs={12} md={8}>
+                  <h2 className={`${styles.whyChooseUs} mt-4`}>
                     Here's why we are the ultimate choice for <span className={`${styles.stroke} ${commonStyle.strokeColor}`}>affordable</span> tuition loans
-                </h2>
+                   </h2>
+                  </Col>
+                </Row>
             </Col>
             <Col>
             </Col>

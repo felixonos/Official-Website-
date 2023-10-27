@@ -27,12 +27,8 @@ const listGroupItemStyle = {
 
 
 const PentionerEligibility = () => {
-
-  {/* const scrollToLoanCalculator = () =>{
-
-  } */}
   return (
-    <Container style={{marginTop: '115px'}}>
+    <Container className={style.mainContent}>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
@@ -44,7 +40,7 @@ const PentionerEligibility = () => {
             <em className="typeTwo"> hidden</em> fees.
           </h2>
         </Col>
-        {/* <Col xs={12} md={1} className="d-flex gap-5 align-middle justify-content-center">
+        <Col xs={12} md={1} className="d-flex gap-4 align-middle justify-content-center">
           <div>
             <img src="/assets/images/common/A1.svg" alt="A1" />
           </div>
@@ -54,14 +50,12 @@ const PentionerEligibility = () => {
           <div>
             <img src="/assets/images/common/A3.svg" alt="A3" />
           </div>
-        </Col> */}
-          <Col className='d-flex justify-content-center'>
-                <img src="/assets/images/common/threeStars.svg" alt="A1" />
-              </Col>
+        </Col> 
+          
       </Row>
 
-      <Row>
-        <Col  xs={12} md={5} className={`${gbStyle.listContainer} ${style.containerGap}`}>
+      <Row >
+        <Col xs={12} md={5} className={gbStyle.listContainer}>
 
                 <h3>You qualify for a loan if you can provide these;</h3>
 
@@ -120,7 +114,7 @@ const PentionerEligibility = () => {
                   </ListGroup.Item>
                 </ListGroup>
 
-                <div className='d-flex justify-content-start gap-3 mt-1'>
+                <div className='d-flex justify-content-start gap-3 mt-4'>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
@@ -128,9 +122,10 @@ const PentionerEligibility = () => {
                   </button>
                   <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
+                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
                   </a>
                 </div>
+
         </Col>
 
         <Col xs={12} md={5} className="flex-grow-1">
@@ -139,7 +134,6 @@ const PentionerEligibility = () => {
             style={{
               width: "100%",
             }}
-            className={style.certificateStyle}
           />
         </Col>
       </Row>

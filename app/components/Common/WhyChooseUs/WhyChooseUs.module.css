@@ -5,11 +5,15 @@
 .cardEffect:hover {
     transform: scale(1.02);
 }
+.whyChooseUs{
+  font-size: 48px;
+  line-height: 72px;
+}
 .rowMarginbottom{
     margin-bottom: 102px
 }
 .mainContent{
-  margin-top: 80px;  
+  margin-top: 145px;  
 }
 .fwBolder{
     font-weight: 900

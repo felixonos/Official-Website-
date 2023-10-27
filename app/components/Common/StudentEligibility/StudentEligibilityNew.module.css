@@ -1,18 +1,37 @@
-.stroke {
+/* .stroke {
 	position: relative;
 	display: inline-block;
+}
+.containerGap{
+ gap: 32px;
+ padding: 0;
+}
+.mainContainer{
+ margin-top: 197px;
+}
+.certificateStyle{
+  margin-top: 7rem;
 }
 
 .stroke::before {
 	content: ' ';
 	position: absolute;
 	bottom: -5px;
-	left: 0;
+	left: -0.5rem;
 	width: 200px;
 	height: 20px;
 	background: url('../../../../public/assets/images/common/colorSignature.svg') no-repeat;
 	margin-bottom: 1.5rem;
 }
+.learnMore{
+	color: black;
+	border-bottom: 1px solid black;
+	cursor: pointer;
+  }
+  .fontMobile{
+	position: relative;
+	left: 1rem;
+  }
 
 @media (max-width: 768px) {
     .stroke::before {
@@ -20,7 +39,38 @@
         height: 15px;
         margin-bottom: .8rem;
 
-    } 
-   
-
+    }
+	.btnMobile{
+		font-size: 12px;
+		padding: 16px 40px;
+	}
+	.mainContainer{
+		margin-top: 80px;
+	}
+	.fontMobile{
+		font-size: 14px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+		display: flex;
+		right: 0rem !important;
+		width: max-content;
+		position: relative;
+		top: .5rem;
+	 }
 }
+@media (min-width:768px) {
+	.columnElement{
+	  display: flex;
+	  width: 80%;
+	  position: relative;
+	  top: -1rem;
+	 }
+	 .fontMobile{
+	  display: flex;
+	  position: relative;
+	  width: max-content !important;
+	  right: 7rem !important;
+	  top: -1rem !important;
+	 }
+  } */

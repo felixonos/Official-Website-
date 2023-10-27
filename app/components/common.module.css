@@ -52,6 +52,7 @@
   display: inline;
 
 }
+
 .fontFourTeen{
   color: #494846;
   text-align: center;
@@ -125,7 +126,7 @@ background: var(--penaid-green-g-50, #EEF9F1);
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 56px;
+  gap: 30px;
   align-self: stretch;
   border-radius: 32px;
   flex-grow: 1;

@@ -1,25 +1,43 @@
 .bgTextMobile{
     color:  #3C3B39;
-    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
     font-size: 56px;
     font-style: normal;
     font-weight: 900;
     line-height: 72px;
 }
 .subTitleTxt{
-    color: #494846;
-    font-size: 20px;
     font-style: normal;
-    font-weight: 400;
-    line-height: 32px;
+    font-weight: 200;
     position: relative;
     top: 16px;
+}
+
+@media (min-width:768px) {
+    .secondImgMobileView{
+        display: none;
+    }  
+    .firstImgDesktop{
+        display:block; 
+    } 
 }
 @media (max-width: 768px) {
     .titleResponsive{
         padding: 6px !important;
+        width: max-content;
         font-size: 12px !important;
     }
+    .btnMobileView{
+        padding: 16px 48px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+    }
+    .firstImgDesktop{
+       display: none; 
+    }
+    .secondImgMobileView{
+        display: block;
+    } 
     .bgTextMobile{
         font-size: 28px;
         font-style: normal;

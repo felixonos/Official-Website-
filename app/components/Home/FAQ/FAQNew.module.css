@@ -7,3 +7,9 @@
 .moreQ{
   color: var(--penaid-grey-g-700, #494846);
 }
+
+.context{
+  border-radius: 32px;
+background: var(--penaid-grey-g-10, #FBFBFB);
+padding: 20px;
+}

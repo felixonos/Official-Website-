@@ -9,10 +9,10 @@ import Link from "next/link";
 function Universities({ item }: any) {
   return (
     <>
-      <Row className="justify-content-md-center mt-5 align-item-center">
+      <Row className="justify-content-center mt-2 align-item-center">
         {item.map((value: any) => (
           <Col key={value.id} xs={6} md={4} className="justify-content-md-center">
-            <div className={`${value.id > 3 ? 'mt-5':''} text-center`}>
+            <div className={`text-center ${value.id > 3 ? 'mt-5' : value.id >=3 ?`${styles.logoMobile}`  :'' }`}>
               <img src={`${value.imgSrc}`} 
                   sizes="100vw"
                   style={{

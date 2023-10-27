@@ -32,7 +32,7 @@ const HowItWorks = () => {
   return (
     // <div>HowItWorks</div>
 
-    <Container>
+    <Container style={{marginTop: '115px'}}>
       <Row className="d-flex flex-column align-items-center gap-3 ">
         <Col
           xs={6}

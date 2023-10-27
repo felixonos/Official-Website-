@@ -6,7 +6,7 @@ import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 
 function LoanCalculator() {
-  const [calculateValue, setCalculateValue] = useState(0);
+  const [calculateValue, setCalculateValue] = useState("1500,000");
   const svgRef = useRef<any>(null);
   const [inputAmount, setInputAmount] = useState(0);
 
@@ -81,10 +81,10 @@ function LoanCalculator() {
                   </span>
                 </Col>
                 <Col xs={12} md={9}>
-                  <p className={`${gbStyle.fontFourTeen} fw-normal`}>
+                  <span className={`${gbStyle.fontFourTeen} fw-1`}>
                     The calculated amount is an approximate. The exact terms of
                     the loan are determined individually.
-                  </p>
+                  </span>
                 </Col>
               </Row>
               {/* big screeen */}
@@ -146,7 +146,7 @@ function LoanCalculator() {
                     <Row className="">
                       <Col
                         xs={12}
-                        md={6}
+                        md={12}
                         className="mb-3 text-center text-md-start"
                       >
                         <span className={styles.smallTitle}>
@@ -155,7 +155,7 @@ function LoanCalculator() {
                       </Col>
                       <Col
                         xs={12}
-                        md={10}
+                        md={12}
                         className="mb-5 text-center text-md-start"
                       >
                         <span
@@ -171,7 +171,7 @@ function LoanCalculator() {
                       >
                         <button
                           onClick={onGetStarted}
-                          className={styles.buttonSyle}
+                          className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
                         >
                           Get Started
                           <img
@@ -261,7 +261,7 @@ function LoanCalculator() {
                   <Col xs={12} className="mt-3 mb-3">
                     <button
                       onClick={onGetStarted}
-                      className={styles.buttonSyle}
+                      className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
                         >
                         Get Started
                        <img

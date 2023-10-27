@@ -26,7 +26,7 @@ function OurMission() {
             </Row>
             <Row>
                 <Col xs={12} md={6}>
-                     <h3 className={`${styles.smallScreenFont} mt-md-5 pt-md-5`}>
+                     <h3 className={`${styles.smallScreenFont} mt-md-5`}>
                         We hope to become the most impactful specialist consumer
                         lender in West Africa by providing best-in-class products and services
                         to underserved segments of the economy via direct retail lending and strategic partnerships

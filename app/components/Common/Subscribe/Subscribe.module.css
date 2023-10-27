@@ -16,18 +16,7 @@
   position: relative;
   font-weight: 200px !important;
 }
-.inputControl{
-    padding: 20px 20px 20px 32px;
-    align-items: center;
-    gap: 20px;
-    width: 100%;
-    position: relative;
-    align-self: stretch;
-    border-radius: 50px;
-    border: 1px solid #CCCCCB;
-    border-top-right-radius: 50px !important;
-    border-bottom-right-radius: 50px !important;
-}
+
 .formContainer{
   display: flex;
   flex-direction: row;
@@ -39,14 +28,31 @@
 .subscribeBtn{
     position: absolute;
 }
-.buttonMobile{
-    border-top-left-radius: 40px !important;
-    border-bottom-left-radius: 40px !important;
-    position: absolute !important;
-    right: 5px;
-    top: 5px;
-}
 
+.borderContainer{
+  border: 1px solid lightgray;
+  padding: 6px;
+  border-radius: 50px;
+  gap:20px;
+  width: 50%;
+}
+.borderContainer>input{
+  border-style: none;
+  font-size: 20px;
+  line-height: 32px;
+  /* flex: 4 1 auto; */
+      align-items: center;
+  border-radius: 50px;
+
+}
+.borderContainer>input:focus{
+  box-shadow: none;
+
+}
+.borderContainer>button{
+      align-items: center;
+
+}
 @media (max-width:768px) {
    .smFontSize{
     text-align: center;
@@ -59,16 +65,21 @@
     font-size: 32px;
     line-height: 3rem;
    }
-   .buttonMobile{
-    width: 100%;
-    padding:10px;
-    top: 4rem;
-    padding: 16px 40px;
-    border-radius: 40px !important;
-   }
-   .inputControl{
-    padding:10px;
-    margin-bottom: 2px;
-    border-radius: 40px !important;
-   }
+   
+.borderContainer{
+  width: 60%;
+}
+}
+@media (max-width:425px) {
+  .borderContainer,.mobileOnlyContainer{
+    width: 90%;
+
+  }
+  .mobileOnlyContainer>button{
+    padding: 14px 0;
+  }
+
+ .mobileOnlyContainer{
+    flex-direction: column !important;
+}
 }

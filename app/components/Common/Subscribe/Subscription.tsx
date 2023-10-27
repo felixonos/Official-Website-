@@ -7,37 +7,42 @@ function Subscription() {
   return (
     <>
       <Container className={styles.neverMissUpdateSection}>
-            <Row className="text-center justify-content-center mt-5">
-              <Col xs={10} md={5}>
-                <span className={`${styles.sectionTitle}`}>
-                  Never miss an update from us!
-                </span>
-              </Col>
-            </Row>
-            <Row  className="text-center justify-content-center">
-              <Col xs={11} md={4} className="mt-3">
-              <h4 className={styles.smFontSize}>
-                Subscribe to our newsletter to get occasional emails from us about
-                our new offerings.
-              </h4>
-              </Col>
-            </Row>
-                <Row className="text-center justify-content-center">
-                  <Col xs={10} md={5}  className="d-flex text-center justify-content-center">
-                       <InputGroup className="mb-5 mt-2">
-                          <Form.Control
-                           className={`${styles.inputControl} mt-2`}
-                            aria-label="Recipient's username"
-                            aria-describedby="basic-addon2"
-                            placeholder="Enter your email address here"
-                          />
-                          <button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center mt-2`}>
-                              Subscribe
-                          </button>
-                      </InputGroup> 
-                  </Col>
-                </Row>
-            
+        <Row className="text-center justify-content-center mt-5">
+          <Col xs={10} md={5}>
+            <span className={`${styles.sectionTitle}`}>
+              Never miss an update from us!
+            </span>
+          </Col>
+        </Row>
+        <Row className="text-center justify-content-center">
+          <Col xs={11} md={4} className="mt-3">
+            <h4 className={styles.smFontSize}>
+              Subscribe to our newsletter to get occasional emails from us about
+              our new offerings.
+            </h4>
+          </Col>
+        </Row>
+        <div className={`d-flex justify-content-center flex-column ${styles.mobileOnlyContainer}`}>
+          <div className={`${styles.borderContainer} d-flex flex-row`}>
+            <Form.Control
+              //  className={`${styles.inputControl} `}
+              aria-label="Recipient's username"
+              aria-describedby="basic-addon2"
+              placeholder="Enter your email address here"
+            />
+            <button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} penButton justify-content-center ${styles.hideOnSmallScreen} d-none d-md-block d-xl-block d-xxl-block`}>
+              Subscribe
+            </button>
+
+          </div>&nbsp;
+
+          <div className={`d-block d-xl-none d-xxl-none d-md-none d-lg-none ${styles.mobileOnlyContainer}`}>
+            <button type="submit" className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} form-control penButton justify-content-center`}>
+              Subscribe
+            </button>
+          </div>
+        </div>
+
       </Container>
     </>
   );

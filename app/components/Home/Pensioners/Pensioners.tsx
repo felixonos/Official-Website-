@@ -118,9 +118,9 @@ const Pensioners = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
         </Col>

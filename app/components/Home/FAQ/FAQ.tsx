@@ -36,7 +36,7 @@ const FAQ = () => {
         </Col>
         </Row>
 
-      <Row >
+      <Row className={style.faqBand}>
         <Col >
       <FaqBlock showTabs={false} showHeader={false} showFooter={false } />
         </Col>

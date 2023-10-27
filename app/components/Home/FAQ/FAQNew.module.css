@@ -13,3 +13,8 @@
 background: var(--penaid-grey-g-10, #FBFBFB);
 padding: 20px;
 }
+
+.faqBand{
+  width:80%;
+  margin: 0 auto;
+}

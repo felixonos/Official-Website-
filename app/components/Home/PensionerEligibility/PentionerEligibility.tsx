@@ -40,7 +40,7 @@ const PentionerEligibility = () => {
             <em className="typeTwo"> hidden</em> fees.
           </h2>
         </Col>
-        <Col xs={12} md={1} className="d-flex gap-5 justify-content-center">
+        {/* <Col xs={12} md={1} className="d-flex gap-5 justify-content-center">
           <div>
             <img src="/assets/images/common/A1.svg" alt="A1" />
           </div>
@@ -50,7 +50,10 @@ const PentionerEligibility = () => {
           <div>
             <img src="/assets/images/common/A3.svg" alt="A3" />
           </div>
-        </Col>
+        </Col> */}
+          <Col className='d-flex justify-content-center'>
+                <img src="/assets/images/common/threeStars.svg" alt="A1" />
+              </Col>
       </Row>
 
       <Row >
@@ -120,9 +123,9 @@ const PentionerEligibility = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
 

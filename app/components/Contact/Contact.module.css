@@ -13,6 +13,10 @@
   background: linear-gradient(93.82deg, #ffa500 25.45%, rgba(83, 194, 115, 0.94) 114.93%);
 }
 
+.contactButton:hover {
+  background: #ffa500;
+}
+
 .contactFormLabel {
   font-family: Satoshi Medium;
   font-size: 14px;
@@ -55,7 +59,7 @@
 
 .contactFormGroup {
   width: 584px;
-  height: Hug (563px);
+  /* height: Hug (563px); */
   top: 84px;
   left: 733px;
   gap: 40px;

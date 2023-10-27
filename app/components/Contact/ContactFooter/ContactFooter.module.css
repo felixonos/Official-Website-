@@ -16,6 +16,7 @@
   letter-spacing: 0em;
   text-align: left;
   margin-right: 10%;
+  margin-top: 12px;
 }
 .footerBody2 {
   /* width: 200px; */
@@ -27,6 +28,19 @@
   letter-spacing: 0em;
   text-align: left;
   margin-right: 20%;
+  margin-top: 12px;
+}
+
+.footerBody3 {
+  color: #494846;
+  font-family: Satoshi;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: left;
+  margin-top: 12px;
+  /* margin-right: 30%; */
 }
 
 .footerHeader {
@@ -73,6 +87,7 @@
     line-height: 18.9px;
     letter-spacing: 0em;
     text-align: left;
+    margin-top: 0px;
   }
   .footerBody2 {
     width: 292px;
@@ -83,6 +98,7 @@
     line-height: 18.9px;
     letter-spacing: 0em;
     text-align: left;
+    margin-top: 0px;
   }
 
   .footerHeader {
@@ -106,5 +122,16 @@
   }
   .social2 {
     padding-left: 0px;
+  }
+  .footerBody3 {
+    width: 292px;
+    color: #494846;
+    font-family: Satoshi;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.9px;
+    letter-spacing: 0em;
+    text-align: left;
+    margin-top: 0px;
   }
 }

@@ -20,6 +20,7 @@ const {
   social,
   sectionCt,
   social2,
+  footerBody3,
 } = styles;
 const ContactFooter = () => {
   return (
@@ -74,7 +75,7 @@ const ContactFooter = () => {
         </div>
         <div className={`col-sm-3 ${social}`}>
           <h2 className={`${footerHeader}`}>Port Harcourt Office</h2>
-          <p className={footerBody2}>
+          <p className={footerBody3}>
             13 G.U Ake Eliozu road beside Benita Oil and Gas Filling Station, Eliozu Port Harcourt,
             Rivers State, Nigeria.{" "}
           </p>

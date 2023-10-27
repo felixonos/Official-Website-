@@ -15,7 +15,7 @@
   --penaid-grey-g-800: #3C3B39;
   --penaid-grey-g-700: #494846;
   --background-color: #fff;
-  --background-color: #fff;
+  --white-background-color: #fff;
   --primary-color: #007bff;
   --secondary-color: #6c757d;
   --success-color: #28a745;
@@ -65,11 +65,12 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 
 }
 
-.flex-container {
+
+/* .flex-container {
   display: flex;
   justify-content: center;
   align-items: center;
-}
+} */
 
 *, *:before, *:after {
   box-sizing: border-box;
@@ -81,6 +82,13 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
     min-height: 100vh;
 }
 
+header{
+  background: var(--white-background-color);
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+}
+
 .main-content {
   flex: 1;
 }
@@ -89,6 +97,14 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   flex-shrink: 0;
 }
 
+.container {
+    max-width: calc(100% - 90px); 
+    @media (min-width: 576px)  { max-width: calc(100% - 40px); }
+    @media (min-width: 768px)  { max-width: calc(100% - 90px); } 
+    @media (min-width: 992px)  { max-width: calc(100% - 90px); } 
+    @media (min-width: 1200px) { max-width: calc(100% - 90px); } 
+    @media (min-width: 1400px) { max-width: calc(100% - 90px); } 
+}
 
 /* iPads, Tablets (481px - 768px) */
 @media (max-width: 768px) {

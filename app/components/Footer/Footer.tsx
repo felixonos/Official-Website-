@@ -1,5 +1,7 @@
 import React from 'react'
 import './Footer.css'
+import Link from 'next/link'
+import gbStyle from '../common.module.css'
 import styles from './Footer.module.css'
 import { Container, Row , Col} from 'react-bootstrap'
 
@@ -8,7 +10,9 @@ const Footer = () => {
     <Container>
       <Row className="justify-content-between">
      <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
-            <img src="/assets/images/common/logo.svg"  alt="Penaid logo"/>
+             <Link  href='/'>
+               <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
+             </Link>
             <p className='para-width'>Providing social and economic safety nets to pensioners, students and other underserved communities across Africa</p>
             <div className="social-icons">
                 <img src="/assets/images/socials/linkedin.svg" alt="LinkedIn" className="mr-2" />
@@ -17,21 +21,21 @@ const Footer = () => {
                 <img src="/assets/images/socials/facebook.svg" alt="Facebook" />
             </div>
         </Col>
-        <Col xs={6} md={2} className="mb-3 mb-md-0 order-1 order-md-1 max-content-xs">
+        <Col xs={6} md={2} className="mb-3 mb-md-0 order-xs-1 order-1 max-content-xs">
           <h5>Products</h5>
           <ul className="list-unstyled">
             <li>Student Loan</li>
             <li>Pensioner Loan</li>
           </ul>
         </Col>
-        <Col xs={6} md={2} className="order-2 order-md-2 max-content-xs">
+        <Col xs={6} md={2} className="order-xs-2 order-3  max-content-xs">
           <h5>Legal</h5>
           <ul className="list-unstyled">
             <li>Terms & Condition</li>
             <li>Privacy Policy</li>
           </ul>
         </Col>
-        <Col xs={12} md={2} className="mb-3 mb-md-0 order-3 order-md-3">
+        <Col xs={12} md={2} className="mb-3 mb-md-0 order-xs-3 order-2">
           <h5>Company</h5>
           <ul className="list-unstyled">
             <li>Our Stories</li>

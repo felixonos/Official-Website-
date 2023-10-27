@@ -3,8 +3,8 @@ width: 70%;
 text-align: center;
 }
 
-.faqSubHeading {
-margin-bottom: 64px
+.faqTitleDetails {
+    margin: 92px auto 64px;
 }
 
 .faqFooterMargin{
@@ -18,10 +18,13 @@ line-height: 24px;
 }
 
 .customRight{
-right: 35%
+right: 34.5%
 }
 
 @media (max-width: 768px) {
+    .faqTitleDetails {
+    margin: 63px auto 64px;
+    }
    .faqFooterMargin{
     margin-top: 72px
    }

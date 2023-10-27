@@ -36,7 +36,6 @@
   --penaid-grey-g-700: #494846;
   ---penaid-grey-g-900: #32312F;
   --penaid-grey-g-600: #575654;
-  --penaid-grey-g-800: #3C3B39;
   --dark-text-color-5: #1E1E1E;
   --dark-text-color-6: #61605F;
   --dark-text-color-6: #90908F;
@@ -82,7 +81,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
     min-height: 100vh;
 }
 
-header{
+.header{
   background: var(--white-background-color);
   position: sticky;
   top: 0;
@@ -99,11 +98,12 @@ header{
 
 .container {
     max-width: calc(100% - 90px); 
+    @media (max-width: 576px)  { max-width: calc(100% - 40px); }
     @media (min-width: 576px)  { max-width: calc(100% - 40px); }
-    @media (min-width: 768px)  { max-width: calc(100% - 90px); } 
-    @media (min-width: 992px)  { max-width: calc(100% - 90px); } 
-    @media (min-width: 1200px) { max-width: calc(100% - 90px); } 
-    @media (min-width: 1400px) { max-width: calc(100% - 90px); } 
+    @media (min-width: 768px)  { max-width: calc(100% - 80px); } 
+    @media (min-width: 992px)  { max-width: calc(100% - 80px); } 
+    @media (min-width: 1200px) { max-width: calc(100% - 80px); } 
+    @media (min-width: 1400px) { max-width: calc(100% - 80px); } 
 }
 
 /* iPads, Tablets (481px - 768px) */

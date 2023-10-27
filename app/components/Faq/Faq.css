@@ -5,7 +5,10 @@ font-weight: 700;
 line-height: 28px;
 padding: 8px 0px;
 }
-
+.faq{
+  color: var(--penaid-grey-g-800);
+  font-size: 54px;
+}
 .icon-style {
   height: 24px;
   width: 24px;
@@ -29,8 +32,6 @@ padding: 8px 0px;
   flex-direction: column;
   border: none
 }
-
-
 
 .nav-tabs .nav-link {
   display:flex;
@@ -92,8 +93,8 @@ padding: 8px 0px;
     .nav-tabs{
       flex-direction: row;
       justify-content: center;
+      background: var(--penaid-grey-g-20);
       align-items: center;
-       background: var(--penaid-grey-g-20);
       font-size: 16px;
       border-radius: 40px;
       margin-bottom: 32px
@@ -102,30 +103,30 @@ padding: 8px 0px;
       width:50%;
     }
     .icon-style {
-      height: 10.2px;
       width: 10.2px;
+      height: 10.2px;
       }
    .nav-link {
        width:100%;
     }
 
     .nav-item{
-      margin-bottom:0;
       padding: 8px 0px 8px 8px;
+      margin-bottom:0;
     }
     .nav-tabs .nav-link.active {
       background: var(--penaid-green-g-300);
-      color: white;
       border-radius: 30px;
+      color: white;
     }
     .header-content {
+      line-height: 11.934px;
       font-size: 12px;
       font-weight: 700;
-      line-height: 11.934px
     }
     .accordion-body {
+      line-height: 18px;
       font-size: 12px;
       font-weight: 400;
-      line-height: 18px
     }
 }

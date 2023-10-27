@@ -8,6 +8,7 @@ import Testimonials from '../components/Home/Testimonials/Testimonials'
 import ExperienceRetirement from '../components/Pensioners/ExperienceRetirement/ExperienceRetirement'
 import PensionerHero from '../components/Pensioners/PensionerHero/PensionerHero'
 import PentionerEligibility from '../components/Home/PensionerEligibility/PentionerEligibility'
+import PensionLoanRequirement from '../components/Pensioners/PensionLoanRequirement/PensionLoanRequirement'
 
 const Pensioners = () => {
   return (
@@ -16,6 +17,7 @@ const Pensioners = () => {
       <ExperienceRetirement 
         videoSrc="https://www.youtube.com/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D" 
       />
+      <PensionLoanRequirement/>
        <LoanCalculator/>
       <HowItWorkSection/>
       <WhyChooseUs/>

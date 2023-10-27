@@ -141,7 +141,14 @@ h2{
   }
 
 
+.textWidth60{
+  width: 60%
+}
 
+.textColor1{
+  color: #3B8751;
+  text-decoration: none
+}
 
 
 .penButton{

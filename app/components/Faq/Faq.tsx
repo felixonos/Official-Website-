@@ -46,7 +46,7 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                     </>
                   }></Tab>
                 <Tab eventKey="students" title={<>
-                  <img className="d-block d-md-none" src={activeTab === 'students' ? "/assets/images/faq/mobileuser-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
+                  <img className="d-block d-md-none" src={activeTab === 'students' ? "/assets/images/faq/mobilegraduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
                   <img  className="d-none d-md-block" src={activeTab === 'students' ? "/assets/images/faq/graduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
                   Students</>}></Tab>
                 </Tabs>
@@ -61,7 +61,7 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                 pensionerFAQs.map((faq, index) => (
                  <Accordion.Item key={index} eventKey={index.toString()} className="accordion-item-custom">
                       <Accordion.Header onClick={() => setOpenItem(openItem === index.toString() ? '' : index.toString())}>
-                        <div className='d-flex justify-content-between align-items-center w-100 header-content'>
+                        <div className='d-flex justify-content-between align-items-start w-100 header-content'>
                           <span style={{ width: '92%' }}>{faq.question}</span>
                           {openItem === index.toString() ? <AiFillMinusCircle className='icon-style' />: <AiFillPlusCircle className='icon-style'/> }
                         </div>
@@ -71,18 +71,20 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                       </Accordion.Body>
                     </Accordion.Item>
                 ))}
-              {activeTab === 'students' &&
-                studentFAQs.map((faq, index) => (
-                  <Accordion.Item key={index} eventKey={index.toString()} className="accordion-item-custom">
-                    <Accordion.Header onClick={() => setOpenItem(index.toString())}>
-                      {/* Your header content */}
-                      {openItem === index.toString() ? <AiFillMinusCircle className='icon-style' /> : <AiFillPlusCircle className='icon-style' />}
-                    </Accordion.Header>
-                    <Accordion.Body className="pt-0">
-                      {/* Your answer content */}
-                    </Accordion.Body>
-                  </Accordion.Item>
-                ))}
+              {activeTab === 'students' && studentFAQs.map((faq, index) => (
+                    <Accordion.Item key={index} eventKey={index.toString()} className="accordion-item-custom">
+                      <Accordion.Header onClick={() => setOpenItem(openItem === index.toString() ? '' : index.toString())}>
+                        <div className='d-flex justify-content-between align-items-center w-100 header-content'>
+                          {faq.question}
+                          {openItem === index.toString() ? <AiFillMinusCircle  className='icon-style'/> : <AiFillPlusCircle className='icon-style'/> }
+                        </div>
+                      </Accordion.Header>
+                      <Accordion.Body className="pt-0">
+                        {faq.answer}
+                      </Accordion.Body>
+                    </Accordion.Item>
+                  ))}
+
             </Accordion>
           </div>
         </Col>
@@ -94,7 +96,7 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
             <Col xs={12} md={8} lg={6} className="text-center">
               <h2 className="headerTitle">Still have questions?</h2>
               <p className={`${reachOutText} mx-auto`}>Reach out to us by clicking the button below.</p>
-              <Button className={`${gbStyle.primaryButtonGradient} penButton mx-auto mt-4 fw-bold`}>Contact Us</Button>
+              <button className={`penButton ${gbStyle.primaryButtonGradient} mx-auto mt-4 fw-bold`}>Contact Us</button>
             </Col>
           </Row>
         </div>

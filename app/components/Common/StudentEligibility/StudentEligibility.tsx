@@ -28,7 +28,7 @@ const listGroupItemStyle = {
 
 const PentionerEligibility = () => {
   return (
-    <Container>
+    <Container className={style.mainContent}>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
@@ -51,9 +51,7 @@ const PentionerEligibility = () => {
             <img src="/assets/images/common/A3.svg" alt="A3" />
           </div>
         </Col> 
-          <Col className='d-flex justify-content-center'>
-                <img src="/assets/images/common/threeStars.svg" alt="A1" />
-              </Col>
+          
       </Row>
 
       <Row >

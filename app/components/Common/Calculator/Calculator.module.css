@@ -5,6 +5,36 @@
     font-weight: 500;
     line-height: normal;  
 }
+.calDetailsLgTxt{
+    font-size: 64px;
+    line-height: 64px;
+}
+.descriptionTitle{
+    margin-top: 31px;
+}
+.amountSection {
+    margin-top: 40px;
+}
+.btnSections{
+    margin-top: 40px; 
+}
+.inputSection{
+    margin-top: 16px;
+}
+.calPaddingMobile{
+   margin-top: 190px; 
+}
+.listItemSection{
+   margin: 16px 0;
+}
+.piechartSection{
+    width: 40%;
+    position: relative;
+    left: 2rem;
+}
+.bigScreenSection{
+  margin-top: 32px;  
+}
 .amountStyle{
     font-size: 40px;
     font-style: normal;
@@ -59,10 +89,6 @@
       display: block;  
     }
 }
-  
-   
-
-  
   
 @media (max-width:768px) {
     .buttonSyle{

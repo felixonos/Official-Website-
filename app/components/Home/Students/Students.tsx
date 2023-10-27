@@ -45,7 +45,7 @@ const Students = () => {
 
         <Row>
         <Col xs={10} md={11} xl={10} className="d-flex justify-content-end position-absolute mt-5" style={{marginTop:'70px'}}>
-          <img src="/assets/images/common/studentStar1.svg" alt="" className={style.d6} style={{width: '5%'}} />
+          <img src="/assets/images/common/newgreenStar.svg" alt="" className={style.d6} style={{width: '5%'}} />
           </Col>
 
         </Row>
@@ -130,9 +130,9 @@ const Students = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
           </Col>

@@ -10,7 +10,7 @@ const Articles = () => {
     // <div>Articles</div>
     <Container style={{marginTop: '115px'}}>
       <Row className={style.pen_topdiv}>
-        <Col xs={12} md={7} className={style.pen_bigtext}>
+        <Col xs={12} md={8} className={style.pen_bigtext}>
           <h2>
             Updates and articles from{" "}
             <span className={gbStyle.typeColor}>Penaid </span>

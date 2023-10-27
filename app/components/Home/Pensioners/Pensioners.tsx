@@ -42,7 +42,7 @@ const Pensioners = () => {
         </Col>
 
         <Col xs={12} className="text-center">
-          <h2>
+          <h2 style={{fontSize: '40px'}}>
             Experience retirement on your terms. Get <br /> <em>pension</em> loans that
             empower you.
           </h2>
@@ -118,9 +118,9 @@ const Pensioners = () => {
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#32312F'}}>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/common/icon_arrow-forward (1).svg" alt="" />
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
         </Col>

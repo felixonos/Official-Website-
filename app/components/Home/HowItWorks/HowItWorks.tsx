@@ -66,6 +66,23 @@ const HowItWorks = () => {
           <HowStudentWorks />
         </Tab>
       </Tabs>
+
+      {/*  */}
+      <Row className="d-flex flex-row align-items-center"style={{marginTop: '150px' }}>
+              <Col className='d-flex justify-content-center'>
+                <img src="/assets/images/common/threeStars.svg" alt="A1" />
+              </Col>
+{/*
+              <Col>
+                {" "}
+                <img src="/assets/images/common/A2.svg" alt="A2" />
+              </Col>
+
+              <Col>
+                <img src="/assets/images/common/A3.svg" alt="A3" />
+              </Col> */}
+            </Row>
+
     </Container>
   );
 }
@@ -185,8 +202,27 @@ const HowPensionWorks = () => {
                       </Row>
                     </Col>
                   </Row>
+
+
+                  <Row className="mt-2">
+                  <Col xs={8} md={3} className="flex-grow-1">
+                  <div className='d-flex justify-content-start gap-3 mt-1'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                   Learn More
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
+                  </a>
+                </div>
+                  </Col>
+                </Row>
+
                 </Container>
-                {/* <Row className="mt-3">
+
+                     {/* <Row className="mt-3">
                   <Col xs={8} md={3} className="flex-grow-1">
                     <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${style.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
@@ -207,6 +243,9 @@ const HowPensionWorks = () => {
                   </a>
                   </Col>
                 </Row> */}
+
+
+
 
              </Col>
           </Row>
@@ -328,6 +367,23 @@ const HowStudentWorks = () => {
                       </Row>
                     </Col>
                   </Row>
+
+                  <Row className="mt-2">
+                  <Col xs={8} md={3} className="flex-grow-1">
+                  <div className='d-flex justify-content-start gap-3 mt-1'>
+                  <button
+                    className={`${gbStyle.primaryButtonGradient} penButton`}
+                  >
+                    Get a Loan in less than 5 minutes
+                  </button>
+                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                   Learn More
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
+                  </a>
+                </div>
+                  </Col>
+                </Row>
+
                 </Container>
                 {/* <Row className="mt-3">
                   <Col xs={8} md={3} className="flex-grow-1">
@@ -353,6 +409,8 @@ const HowStudentWorks = () => {
 
              </Col>
           </Row>
+
+
       </Container>
   </>
   );

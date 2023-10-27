@@ -68,7 +68,7 @@ const HowItWorks = () => {
       </Tabs>
 
       {/*  */}
-      <Row className="d-flex flex-row align-items-center mt-5 ">
+      <Row className="d-flex flex-row align-items-center"style={{marginTop: '150px' }}>
               <Col className='d-flex justify-content-center'>
                 <img src="/assets/images/common/threeStars.svg" alt="A1" />
               </Col>

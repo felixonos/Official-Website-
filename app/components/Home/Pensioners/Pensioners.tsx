@@ -42,7 +42,7 @@ const Pensioners = () => {
         </Col>
 
         <Col xs={12} className="text-center">
-          <h2>
+          <h2 style={{fontSize: '40px'}}>
             Experience retirement on your terms. Get <br /> <em>pension</em> loans that
             empower you.
           </h2>

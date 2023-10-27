@@ -30,7 +30,7 @@ const FAQ = () => {
 
         <Row>
 
-        <Col xs={10} md={11} xl={11} className="d-flex  d-none d-md-flex justify-content-end position-absolute mt-3">
+        <Col xs={10} md={10}  className="d-flex  d-none d-md-flex justify-content-end position-absolute mt-3">
         <img src="/assets/images/common/greenLeaf.svg
         " alt="" />
         </Col>

@@ -4,6 +4,10 @@
 .pWidth{
     width: 65%
 }
+.fontProps{
+    font-size: 56px;
+    font-weight: 900
+}
 .textColorGradient{
 background: linear-gradient(91deg, #FFA500 -1.94%, rgba(83, 194, 115, 0.94) 95.01%);
 background-clip: text;

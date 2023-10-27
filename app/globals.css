@@ -97,13 +97,13 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 }
 
 .container {
-    max-width: calc(100% - 90px); 
-    @media (max-width: 576px)  { max-width: calc(100% - 40px); }
-    @media (min-width: 576px)  { max-width: calc(100% - 40px); }
-    @media (min-width: 768px)  { max-width: calc(100% - 80px); } 
-    @media (min-width: 992px)  { max-width: calc(100% - 80px); } 
-    @media (min-width: 1200px) { max-width: calc(100% - 80px); } 
-    @media (min-width: 1400px) { max-width: calc(100% - 80px); } 
+    max-width: 100%;
+    @media (min-width: 576px)  { max-width: 500px; } 
+    @media (min-width: 768px)  { max-width: 640px; }  
+    @media (min-width: 992px)  { max-width: 880px; }  
+    @media (min-width: 1200px) { max-width: 1060px; } 
+    @media (min-width: 1300px) { max-width: 1170px; } 
+     @media (min-width: 1400px) { max-width: 1200px; } 
 }
 
 /* iPads, Tablets (481px - 768px) */
@@ -111,8 +111,6 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   body{
     grid-template-rows: 95px 1fr 868px;
   }
-
-
 }
 
 /* Larger Mobile devices (321px - 480px) */

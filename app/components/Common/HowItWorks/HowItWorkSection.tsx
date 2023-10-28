@@ -148,7 +148,7 @@ function HowItWorkSection() {
                     className={`${styles.anchorSection} ms-3  text-decoration-none`}
                       >
                     <span className={`${styles.fontMobile}`}>
-                      <span className={styles.learnMore}>Learn more</span>
+                      <span className={styles.learnMore}>Learn More</span>
                       <img
                         src="/assets/images/students/studentArrow-forward.svg"
                         alt=""

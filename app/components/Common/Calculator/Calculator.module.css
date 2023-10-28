@@ -30,7 +30,6 @@
 .piechartSection{
     width: 40%;
     position: relative;
-    left: 2rem;
 }
 .bigScreenSection{
   margin-top: 32px;  
@@ -52,7 +51,8 @@
     display: flex;
     padding: 18px 20px;
     align-items: center;
-    gap: 8px; 
+    gap: 8px;
+    width: 85%; 
     border-radius: 12px;
     border: 1px solid  #EFEFEE;
     background:  #F7F7F7; 
@@ -124,9 +124,6 @@
       position: relative;
       top: -6rem;
     }
-    /* .imgMobileScreen{
-      top: 0rem;
-    } */
     .buttonMobile{
         position: relative;
         top: 15rem;
@@ -146,15 +143,31 @@
     }
    
 }
-@media (min-width: 768px) {
+@media (min-width: 765px) {
     .imgMobile{
         width: 100% !important;  
         position: relative;
-        top: 7rem;
+        top: 1rem;
       }
       .buttonMobile{
           position: relative;
           top: 0rem;
     }
+    
+}
+@media (min-width: 1325px) {
+    .imgMobile{
+        width: 100% !important;  
+        position: relative;
+        top: 7rem;
+      }
+    
+}
+@media (min-width: 2560px) {
+    .imgMobile{
+        width: 90% !important;  
+        position: relative;
+        top: 1rem;
+      }
     
 }

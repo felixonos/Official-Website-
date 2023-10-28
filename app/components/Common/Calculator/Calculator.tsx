@@ -6,17 +6,22 @@ import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 
 function LoanCalculator() {
-  const [calculateValue, setCalculateValue] = useState("1500,000");
-  const svgRef = useRef<any>(null);
+  const [calculateValue, setCalculateValue] = useState("1,500,000");
+  const svgRef = useRef<any>(0);
+  const svgRef2 = useRef<any>(0);
   const [inputAmount, setInputAmount] = useState(0);
 
   useEffect(() => {
     const amountTextElement =
-      svgRef?.current?.contentDocument?.getElementById("loanAmountValue");
-      
+      svgRef?.current?.contentDocument?.getElementById("amountId");
+    const mobileChartAmount = svgRef2?.current?.contentDocument?.getElementById("amountId");     
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
+    }
+    else if (mobileChartAmount){
+      const amount = inputAmount.toLocaleString();
+      mobileChartAmount.textContent = `₦${amount}`;
     }
   }, [inputAmount]);
 
@@ -90,7 +95,7 @@ function LoanCalculator() {
               {/* big screeen */}
               <div className={styles.bigScreenSection}>
                 <Row className="gap-md-5">
-                  <Col md={5}>
+                  <Col md={6}>
                     <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle} fw-normal`}>
                       Choose an option
                     </span>
@@ -137,7 +142,7 @@ function LoanCalculator() {
                         <input
                           onChange={(e) => onAmountChange(e.target.value)}
                           placeholder="Enter an amount"
-                          className={`${styles.formInput} w-100`}
+                          className={`${styles.formInput}`}
                           type="text"
                         />
                       </Col>
@@ -210,7 +215,7 @@ function LoanCalculator() {
                     <object
                       data="/assets/images/students/hero-pie-chart.svg"
                       type="image/svg+xml"
-                      ref={svgRef}
+                      ref={svgRef2}
                       className={`${styles.imgMobile} top-0 w-100`}
                     ></object>
                   </Col>
@@ -223,7 +228,7 @@ function LoanCalculator() {
                     <li className="list-group-item">
                       <input
                         className="form-check-input me-1"
-                        type="checkbox"
+                        type="radio"
                         value=""
                         aria-label="..."
                       />
@@ -234,7 +239,7 @@ function LoanCalculator() {
                     <li className="list-group-item">
                       <input
                         className="form-check-input me-1"
-                        type="checkbox"
+                        type="radio"
                         value=""
                         aria-label="..."
                       />

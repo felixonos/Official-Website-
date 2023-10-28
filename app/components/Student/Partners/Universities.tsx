@@ -22,8 +22,8 @@ function Universities({ item }: any) {
               className="d-inline rounded-3" alt="" />
             </div>
             <Row className="text-center justify-content-center mt-4">
-              <Col xs={12} md={8}>
-              <span className={`${gbStyle.subtitleText} fw-bold lh-0`}>{value.name}</span>
+              <Col xs={8} md={8}>
+              <span className={`${gbStyle.subtitleText} fw-bold`}>{value.name}</span>
               </Col>
 
               <Col xs={12} md={8}>

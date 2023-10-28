@@ -25,7 +25,7 @@ function OurMission() {
                 </Col>
             </Row>
             <Row>
-                <Col xs={12} md={6}>
+                <Col xs={12} md={6} className="mt-4">
                      <h3 className={`${styles.smallScreenFont} mt-md-5`}>
                         We hope to become the most impactful specialist consumer
                         lender in West Africa by providing best-in-class products and services

@@ -28,7 +28,7 @@ const listGroupItemStyle = {
 
 const PentionerEligibility = () => {
   return (
-    <Container className={style.mainContent}>
+    <Container style={{marginTop: '115px'}}>
       <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
         <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
@@ -114,7 +114,7 @@ const PentionerEligibility = () => {
                   </ListGroup.Item>
                 </ListGroup>
 
-                <div className='d-flex justify-content-start gap-3 mt-4'>
+                <div className='d-flex justify-content-start gap-3 mt-1'>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
@@ -122,7 +122,7 @@ const PentionerEligibility = () => {
                   </button>
                   <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
-                    <img src="/assets/images/ion_arrow-forward.svg" alt="" />
+                    <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
 

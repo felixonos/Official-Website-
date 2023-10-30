@@ -370,7 +370,7 @@ const HowStudentWorks = () => {
 
                   <Row className="mt-2">
                   <Col xs={8} md={3} className="flex-grow-1">
-                  <div className='d-flex justify-content-start gap-3 mt-1'>
+                 <div className={`${style.learnSection} d-flex justify-content-start gap-3 mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >

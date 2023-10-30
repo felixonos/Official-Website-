@@ -6,30 +6,36 @@ import styles from "./PensionerHero.module.css";
 
 const PensionerHero = () => {
      return (
-      <Container className={styles.pensionHeroSection}>
-            <Row className="mb-4">
-                <Col xs={12} md={7} className={styles.mbSize}>
-                    <div className='d-flex justify-content-between'>
-
-                        <p className={`${badgeStyle.homeChip} ${styles.chipPadding}`}>
+         <Container className={styles.pensionHeroSection}>
+             <div className={styles.pensionHeroContent}>
+                 <div>
+                      <div className='d-flex justify-content-between mb-0'>
+                        <p className={`${styles.homeChip}`}>
                             Now, pensioners can access affordable loans! 🥳
                          </p>
                         {/* <img src="/assets/images/common/Frame.svg"> */}
                      </div>
-
-                    <h1 className={`text-start ${styles.fontProps}`}>Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>
-                    <p className={`${styles.pWidth} description`}>We provide social and economic safety nets to pensioners to help them achieve their life-long dreams.</p>
-                     <Button className={`${gbStyle.primaryButtonGradient} penButton  d-none d-md-inline-block`}>
+                    <h1 className={`text-start ${styles.fontProps} m-0 mb-3`}>Get instant loans from <span className={styles.textColorGradient}>₦100,000 to ₦1,000,000</span></h1>
+                    <p className={`description ${styles.pWidth}`}>We provide social and economic safety nets to pensioners to help them achieve their life-long dreams.</p>
+                     <button className={`${gbStyle.primaryButtonGradient} penButton fontWeight  ${styles.buttonProp}  d-none d-md-inline-block`}>
                         Get a Loan in Less than 5 minutes
-                    </Button>
-                      <Button className={`${gbStyle.primaryButtonGradient} penButton d-md-none w-100 mx-auto d-block`}>
+                    </button>
+                      {/* <button className={`${gbStyle.primaryButtonGradient} penButton d-md-none w-100 mx-auto d-block`}>
                         Get a Loan in Less than 5 minutes
-                    </Button>
-                </Col>
-                <Col xs={12} md={5} className="">
-                     <img src="/assets/images/pensioners/pensioner-hero.svg" alt="Pensioner"  width={500} height={500} className='w-100 h-100' />
-                </Col>
-            </Row>
+                    </button> */}
+                 </div>
+                 <div className={`${styles.pensionHeroContentLeft}`}>
+                     <img src="/assets/images/pensioners/pensioner-oldwoman.svg" alt="Pensioner" className={styles.backgroundImageContainer} />
+                     <img src="/assets/images/pensioners/green-curvycircle.svg" alt="green curve" className={styles.greenImageCurve} />
+                     <img src="/assets/images/pensioners/rectangular-star.svg" alt="star" className={styles.starImage} />
+                     <img src="/assets/images/pensioners/pension-loancollected.svg" alt="star" className={styles.loanCollectedImage} />
+                     <img src="/assets/images/pensioners/32percentimage.svg" alt="star" className={styles.percentImage} />
+                 </div>
+                 {/* <div className={`${styles.pensionHeroContentLeft} d-md-none w-100 mx-auto d-block`}>
+                     <img src="/assets/images/pensioners/pensioner-hero.svg" alt="Pensioner" className={styles.backgroundImageContainer} />
+                 </div> */}
+             </div>
+          
         </Container>
     );
 

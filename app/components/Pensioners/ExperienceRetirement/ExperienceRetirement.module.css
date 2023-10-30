@@ -11,19 +11,6 @@
   .txtWidth{
     width: 90%
 }
+}
 
-.stroke {
-    position: relative;
-    display: inline-block;
-}
-.stroke::before {
-    content: ' ';
-    position: absolute;
-    bottom: -5px;
-    left: 0;
-    width: 70px;
-    height: 20px;
-    background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
-    background-position: bottom center;
-}
-}
+

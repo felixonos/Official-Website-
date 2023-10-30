@@ -42,10 +42,13 @@ const Pensioners = () => {
         </Col>
 
         <Col xs={12} className="text-center">
-          <h2 style={{fontSize: '40px'}}>
-            Experience retirement on your terms. Get <br /> <em>pension</em> loans that
+          {/* <h2 style={{fontSize: '40px'}}>
+              Experience retirement on your terms. Get  <span className={`${style.stroke} ${gbStyle.strokeColor}`}>pension</span> loans that
             empower you.
-          </h2>
+            </h2> */}
+             <h2 className={`${style.whyChooseUs} mt-4`}>
+                    Here's why we are the ultimate choice for <span className={`${style.stroke} ${gbStyle.strokeColor}`}>affordable</span> tuition loans
+              </h2>
         </Col>
       </Row>
       </Row>

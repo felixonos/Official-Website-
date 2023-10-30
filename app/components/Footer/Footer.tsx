@@ -9,41 +9,65 @@ const Footer = () => {
   return (
     <Container>
       <Row className="justify-content-between">
-     <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
-             <Link  href='/'>
-               <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
-             </Link>
-            <p className='para-width'>Providing social and economic safety nets to pensioners, students and other underserved communities across Africa</p>
-            <div className="social-icons">
-                <img src="/assets/images/socials/linkedin.svg" alt="LinkedIn" className="mr-2" />
-                <img src="/assets/images/socials/twitter.svg" alt="Twitter" className="mr-2" />
-                <img src="/assets/images/socials/instagram.svg" alt="Instagram" className="mr-2" />
-                <img src="/assets/images/socials/facebook.svg" alt="Facebook" />
-            </div>
-        </Col>
-        <Col xs={6} md={2} className="mb-3 mb-md-0  order-1 order-md-1 max-content-xs">
-          <h5>Products</h5>
-          <ul className="list-unstyled">
-            <li>Student Loan</li>
-            <li>Pensioner Loan</li>
-          </ul>
-        </Col>
-        <Col xs={12} md={2} className="mb-3 mb-md-0 order-3 order-md-2">
-           <h5>Legal</h5>
-          <ul className="list-unstyled">
-            <li>Terms & Condition</li>
-            <li>Privacy Policy</li>
-          </ul>
-        </Col>
-        <Col xs={6} md={2} className="order-2 order-md-3 max-content-xs">
-          <h5>Company</h5>
-          <ul className="list-unstyled">
-            <li>Our Stories</li>
-            <li>Contact Us</li>
-            <li>FAQ</li>
-            <li>Career</li>
-          </ul>
-        </Col>
+          <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
+              <Link  href='/'>
+                <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
+              </Link>
+              <p className='para-width'>Providing social and economic safety nets to pensioners, students and other underserved communities across Africa</p>
+              <div className="social-icons">
+                  <img src="/assets/images/socials/linkedin.svg" alt="LinkedIn" className="mr-2" />
+                  <img src="/assets/images/socials/twitter.svg" alt="Twitter" className="mr-2" />
+                  <img src="/assets/images/socials/instagram.svg" alt="Instagram" className="mr-2" />
+                  <img src="/assets/images/socials/facebook.svg" alt="Facebook" />
+              </div>
+          </Col>
+          <Col xs={6} md={2} className="mb-3 mb-md-0  order-1 order-md-1 max-content-xs d-none d-md-block">
+            <h5>Products</h5>
+            <ul className="list-unstyled">
+              <li>Student Loan</li>
+              <li>Pensioner Loan</li>
+            </ul>
+          </Col>
+          <Col xs={12} md={2} className="mb-3 mb-md-0 order-3 order-md-2 d-none d-md-block">
+            <h5>Legal</h5>
+            <ul className="list-unstyled">
+              <li>Terms & Condition</li>
+              <li>Privacy Policy</li>
+            </ul>
+          </Col>
+          <Col xs={6} md={2} className="order-2 order-md-3 max-content-xs d-none d-md-block">
+            <h5>Company</h5>
+            <ul className="list-unstyled">
+              <li>Our Stories</li>
+              <li>Contact Us</li>
+              <li>FAQ</li>
+              <li>Career</li>
+            </ul>
+          </Col>
+          <Col xs={6}  className="mb-3 mb-md-0  order-1 max-content-xs d-block d-md-none">
+            <h5>Products</h5>
+            <ul className="list-unstyled">
+              <li>Student Loan</li>
+              <li>Pensioner Loan</li>
+            </ul>
+          </Col>
+           <Col xs={6} className="mb-3 mb-md-0 order-3 d-block d-md-none m-4rem">
+            <h5>Company</h5>
+            <ul className="list-unstyled">
+              <li>Our Stories</li>
+              <li>Contact Us</li>
+              <li>FAQ</li>
+              <li>Career</li>
+            </ul>
+          </Col>
+          <Col xs={6} className="order-2 max-content-xs d-block d-md-none">
+            <h5>Legal</h5>
+            <ul className="list-unstyled">
+              <li>Terms & Condition</li>
+              <li>Privacy Policy</li>
+            </ul>
+          </Col>
+         
         
       </Row>
       <Row className="justify-content-center copyright">

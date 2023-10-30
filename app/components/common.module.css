@@ -203,3 +203,15 @@ gap: 6px;
   font-weight: 900;
   line-height: 72px;
 }
+
+.strokeTypeA{
+  background: linear-gradient(120deg, #FFA500 0.26%, rgba(83, 177, 115, 0.91) 55.09%);
+  background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+font-family: Satoshi;
+font-size: 3rem;
+font-style: normal;
+font-weight: 700;
+line-height: 4.5rem;
+}

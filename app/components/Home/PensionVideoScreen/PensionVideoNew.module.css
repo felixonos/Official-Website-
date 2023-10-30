@@ -51,45 +51,6 @@ background: var(--penaid-grey-g-30, #EFEFEE);
 
 }
 
-@media (max-width: 768px){
-.p1{
-    /* padding: 0px; */
-    font-size: 12px;
-    align-self: center;
-}
-.homeChip{
-display: flex;
-/* padding: 6px 20px 6px 6px; */
-padding: 0.75rem 1.25rem;
-flex-direction: row;
-align-items: flex-start;
-gap: 8px;
-}
-.sectionOne{
-    padding: 44px 24px 44.665px 24px;
-}
-.play{
-  display :flex;
-  justify-content:center;
-}
-.videoLayer2{
-    height: 470.839px;
-}
-.videoLayer{
-    height: 470.839px;
-}
-.btnTxt{
-    display: flex;
-    justify-content: center;
-}
-.sectionOne{
-    background: none;
-}
-.headline{
-    font-size:28px;
-    line-height: 40px;
-   }
-}
 
 .easy{
     background: linear-gradient(91deg, #CF8908 47.51%, #53C273 72.61%);
@@ -104,3 +65,65 @@ gap: 8px;
     justify-content: center;
     margin-top: 20px;
 }
+
+@media (max-width: 768px){
+    .p1{
+        /* padding: 0px; */
+        font-size: 12px;
+        align-self: center;
+    }
+    .homeChip{
+    display: flex;
+    padding: 6px 20px 6px 6px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+    }
+    .sectionOne{
+        padding: 44px 24px 44.665px 24px;
+    }
+    .play{
+      display :flex;
+      justify-content:center;
+    }
+    .videoLayer2{
+        height: 470.839px;
+    }
+    .videoLayer{
+        height: 470.839px;
+    }
+    .btnTxt{
+        display: flex;
+        justify-content: center;
+    }
+    .sectionOne{
+        background: none;
+    }
+    .headline{
+        font-size:28px;
+        line-height: 40px;
+       }
+    }
+
+
+    @media (max-width: 414px) {
+        .newChip{
+            /* padding: 2px 3px; */
+            padding: 4px 10px;
+            /* align-items: flex-start;
+            gap: 8px;
+            border-radius: 20px;
+            color: white; */
+        }
+    }
+
+    @media (max-width: 360px) {
+        .newChip{
+            padding: 2px 3px;
+            /* padding: 4px 10px; */
+            /* align-items: flex-start;
+            gap: 8px;
+            border-radius: 20px;
+            color: white; */
+        }
+    }

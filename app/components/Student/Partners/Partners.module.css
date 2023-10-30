@@ -106,7 +106,8 @@
     line-height: 32px;
   }
   .stroke::before {
-    width: 60px; 
+    width: 78.5px;
+    height: 8px; 
   }
   .chipMobile{
     font-size: 14px;

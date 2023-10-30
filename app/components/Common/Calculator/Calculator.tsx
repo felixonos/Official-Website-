@@ -96,15 +96,16 @@ function LoanCalculator() {
               <div className={styles.bigScreenSection}>
                 <Row className="gap-md-5">
                   <Col md={6}>
-                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle} fw-normal`}>
+                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}>
                       Choose an option
                     </span>
                     <ul>
                       <li className={`${styles.listItemSection} list-group-item`}>
                         <input
-                          className="form-check-input me-1 "
+                          className={`${styles.radioInput} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          value="option1"
+                          name="radioGroup"
                           id="radio1" 
                           aria-label="..."
                         />
@@ -116,9 +117,10 @@ function LoanCalculator() {
                       </li>
                       <li className="list-group-item">
                         <input
-                          className="form-check-input me-1"
+                          className={`${styles.radioInput} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          name="radioGroup"
+                          value="option2"
                           id="radio2" 
                           aria-label="..."
                         />
@@ -133,7 +135,7 @@ function LoanCalculator() {
                     <Row>
                       <Col xs={12} md={12} className={styles.descriptionTitle}>
                         <span
-                          className={`${gbStyle.fontSixTeen}  fw-normal`}
+                          className={`${gbStyle.fontSixTeen}`}
                         >
                           How much do you make monthly?
                         </span>
@@ -221,11 +223,11 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <span className={`${gbStyle.fontSixTeen} fw-normal`}>
+                  <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}>
                     Choose an option
                   </span>
                   <ul>
-                    <li className="list-group-item">
+                    <li className={`${styles.mobileGap} list-group-item`} >
                       <input
                         className="form-check-input me-1"
                         type="radio"
@@ -249,9 +251,9 @@ function LoanCalculator() {
                     </li>
                   </ul>
                 </Row>
-                <Row>
+                <Row className={styles.lastSection}>
                   <Col xs={12}>
-                    <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>
+                    <span className={`${gbStyle.fontSixTeen} mt-2`}>
                       How much do you make monthly?
                     </span>
                   </Col>
@@ -271,7 +273,7 @@ function LoanCalculator() {
                         Get Started
                        <img
                           src="/assets/images/students/ion_arrow-forward.svg"
-                          className="mt-1"
+                          className={`${styles.iconMobile} mt-md-1`}
                           alt=""
                           />
                     </button>

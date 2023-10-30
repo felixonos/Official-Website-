@@ -10,9 +10,9 @@ const listGroupItemStyle = {
   borderBottom: 'none',
   background: 'none ',
   justifycontent: 'flex-start',
-	alignitems: 'center',
-	gap: '8px',
-	display: 'flex',
+    alignitems: 'center',
+    gap: '8px',
+    display: 'flex',
   padding:'0px'
 };
 

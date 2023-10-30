@@ -4,7 +4,7 @@ import React from 'react'
 import {Container, Row, Col,Button, Card,} from 'react-bootstrap';
 import styles from "./ExperienceRetirement.module.css";
 import commonStyle from '../../common.module.css'
-
+import './ExperienceRetirement.css'
 
 interface VideoCardProps {
   videoSrc: string;
@@ -24,8 +24,9 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
             <div className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>PENSIONERS</div>
                 <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
-                   Experience retirement on your terms. Get <em className={styles.stroke}>pension</em> loans that empower you.
+                   Experience retirement on your terms. Get <span className={`striker ${commonStyle.strokeTypeA}`}>pension</span>  loans that empower you.
                 </h2>
+                
             </div>
         </Row>
 

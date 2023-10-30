@@ -50,13 +50,13 @@ p{
   margin-bottom: 16px !important;
 }
 
-p.description{
+/* p.description{
   color: var(--penaid-grey-g-700);
   font-size: 20px;
   font-style: normal;
   font-weight: 400;
   line-height: 32px
-}
+} */
 
 
 h1{
@@ -158,10 +158,14 @@ h2{
   border-radius: 40px;
   color:white;
   border-style: none;
-
 }
 .penButton:hover{
   background: #FFA500;
+}
+
+.penButton.fontWeight{
+font-weight: 700
+
 }
 
 

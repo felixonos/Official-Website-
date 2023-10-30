@@ -1,6 +1,6 @@
 import React from 'react'
 import FaqBlock from '../components/Faq/Faq'
-import { Container, Row, Col, Button } from 'react-bootstrap';
+import Subscription from '../components/Common/Subscribe/Subscription';
 
 const Faq = () => {
   return (
@@ -8,6 +8,9 @@ const Faq = () => {
       <section>
         <FaqBlock showTabs={true} showHeader={true} showFooter={true} />
       </section>
+      <div className="d-block d-md-none">
+      <Subscription/>   
+      </div>
     </main>
   )
 }

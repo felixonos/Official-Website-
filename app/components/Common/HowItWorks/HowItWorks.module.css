@@ -20,9 +20,12 @@
   margin-bottom: 6rem;  
 }
 .learnMore{
-  color: black;
-  border-bottom: 1px solid black; 
+  color: #3B8751;
+  text-decoration: none;
   cursor: pointer;
+}
+.anchorSection{
+  margin-top: 4rem;
 }
 
 @media (min-width:768px) {
@@ -32,23 +35,15 @@
     position: relative;
     top: -1rem;
    }
-   .fontMobile{
-    display: flex;
-    position: relative;
-    width: max-content !important;
-    right: 7rem !important;
-    top: -1rem !important;
-   }
+   .anchorSection{
+    margin-top: 4rem;
+  }
+
    .columnsGap{
      margin-bottom: 4rem;  
    }
 }
-@media (min-width:1440px) {
-  .fontMobile{
-    position: relative;
-    left: -10rem;
-   }
-}
+
 
 @media (max-width:768px) {
   .headerMobile{
@@ -56,6 +51,9 @@
     font-style: normal;
     font-weight: 700;
     line-height: 32px;
+  }
+  .anchorSection{
+    margin-top: 1rem;
   }
   
   .smallChip{
@@ -77,10 +75,6 @@
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    display: flex;
-    width: max-content;
-    position: relative;
-    top: .5rem;
   }
 }
 

@@ -43,6 +43,11 @@ link.active {
   font-weight: 700;
 }
 
+@media (max-width: 991px){
+      .list{
+        padding-left: 20px;
+      }
+}
 /* iPads, Tablets (481px - 768px) */
 @media (max-width: 768px) {
   .navbar {

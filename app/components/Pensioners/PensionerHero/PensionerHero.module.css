@@ -1,12 +1,26 @@
 .pensionHeroSection{
-    margin-top: 100px
+    margin-top: 100px;
+    margin-bottom: 10rem
+}
+.pensionHeroContent{
+    display: flex;
+}
+
+.pensionHeroContentLeft{
+    position: relative;
+    width: 100%;
+    max-width: 39.8rem;
+    display: flex;
+    justify-content: flex-end;
 }
 .pWidth{
-    width: 65%
+    width: 65%;
+    margin-bottom: 2rem !important
 }
 .fontProps{
-    font-size: 56px;
-    font-weight: 900
+    font-size: 3.2rem;
+    font-weight: 900;
+    line-height: 4.5rem;
 }
 .textColorGradient{
 background: linear-gradient(91deg, #FFA500 -1.94%, rgba(83, 194, 115, 0.94) 95.01%);
@@ -15,8 +29,58 @@ background-clip: text;
 -webkit-text-fill-color: transparent
 }
 
+.backgroundImageContainer{
+    position: relative;
+    width: 28.3rem;
+    height: 25.9rem;
+    margin-right: 3rem;
+    z-index: 1
+}
+
+.percentImage{
+    position: absolute;
+    z-index: 10;
+    top: 6.5rem;
+    right: 0.4rem;
+}
+
+.greenImageCurve {
+    position: absolute;
+    bottom: -1.9rem;
+    right:0rem;
+    height: 8.7rem;
+    width:8.7rem
+}
+.starImage {
+    position: absolute;
+    right: 3rem;
+    z-index: 10;
+    top: -0.5rem;
+}
+.loanCollectedImage{
+    position: absolute;
+    z-index: 10;
+    top: 16.5rem;
+    left: 2.5rem;
+    bottom: 5rem;
+    width: 15rem;
+    height: 4rem
+}
+
 .chipPadding{
     padding: 12px 20px !important
+}
+
+.buttonProp{
+    padding: 1rem 3rem;
+}
+
+.homeChip{
+    padding: 0.75rem 1.25rem;
+     align-items: center;
+    border-radius: 32px;
+    font-size: 0.875rem;
+    background: var(--penaid-grey-g-30, #EFEFEE);
 }
 
 @media (max-width: 768px) {
@@ -28,6 +92,59 @@ background-clip: text;
 }
 .pensionHeroSection{
     margin-top: 50px
+    
+}
 }
 
+@media (max-width: 1299px){
+.greenImageCurve{
+    bottom: 0.2rem
+}
+.loanCollectedImage{
+    left: -2.5rem;
+}
+}
+
+@media (max-width: 991px){
+.pensionHeroContent{
+    flex-direction: column
+}
+.loanCollectedImage{
+    left: -0.2rem;
+    top: 12rem;
+    width: 9rem;
+    height: 2rem
+}
+.pensionHeroContentLeft{
+    margin-top: 4.45rem;
+}
+.fontProps{
+    font-size: 1.75rem;
+    font-weight: 900;
+    line-height: 2.5rem;
+}
+.backgroundImageContainer{
+    width: 24.3rem;
+    height: 17.9rem;
+    margin-right: 0
+}
+.pensionHeroContentLeft{
+    max-width: 25.78rem;
+    justify-content: center;
+}
+.greenImageCurve{
+   width: 5.6rem;
+   height: 5.6rem;
+    right: 30px;
+    bottom: -30px;
+}
+.pWidth{
+    margin-bottom: 0px
+}
+}
+@media screen and (min-width: 1325px) and (max-width: 1325px) {
+    .textColorGradient{
+        display: inline-block;
+        width: max-content
+    }
 }

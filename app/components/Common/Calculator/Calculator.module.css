@@ -5,6 +5,35 @@
     font-weight: 500;
     line-height: normal;  
 }
+.calDetailsLgTxt{
+    font-size: 64px;
+    line-height: 64px;
+}
+.descriptionTitle{
+    margin-top: 31px;
+}
+.amountSection {
+    margin-top: 40px;
+}
+.btnSections{
+    margin-top: 40px; 
+}
+.inputSection{
+    margin-top: 16px;
+}
+.calPaddingMobile{
+   margin-top: 190px; 
+}
+.listItemSection{
+   margin: 16px 0;
+}
+.piechartSection{
+    width: 40%;
+    position: relative;
+}
+.bigScreenSection{
+  margin-top: 32px;  
+}
 .amountStyle{
     font-size: 40px;
     font-style: normal;
@@ -22,7 +51,8 @@
     display: flex;
     padding: 18px 20px;
     align-items: center;
-    gap: 8px; 
+    gap: 8px;
+    width: 85%; 
     border-radius: 12px;
     border: 1px solid  #EFEFEE;
     background:  #F7F7F7; 
@@ -60,10 +90,6 @@
     }
 }
   
-   
-
-  
-  
 @media (max-width:768px) {
     .buttonSyle{
         width: 100%;
@@ -98,9 +124,6 @@
       position: relative;
       top: -6rem;
     }
-    /* .imgMobileScreen{
-      top: 0rem;
-    } */
     .buttonMobile{
         position: relative;
         top: 15rem;
@@ -120,15 +143,31 @@
     }
    
 }
-@media (min-width: 768px) {
+@media (min-width: 765px) {
     .imgMobile{
         width: 100% !important;  
         position: relative;
-        top: 7rem;
+        top: 1rem;
       }
       .buttonMobile{
           position: relative;
           top: 0rem;
     }
+    
+}
+@media (min-width: 1325px) {
+    .imgMobile{
+        width: 100% !important;  
+        position: relative;
+        top: 7rem;
+      }
+    
+}
+@media (min-width: 2560px) {
+    .imgMobile{
+        width: 90% !important;  
+        position: relative;
+        top: 1rem;
+      }
     
 }

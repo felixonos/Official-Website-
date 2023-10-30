@@ -6,6 +6,17 @@
   border-radius: 40px;
   border: 1px solid  #CCCCCB; 
 }
+.listUniSection{
+  margin-top: 60px;
+  margin-bottom: 88px;
+}
+.forwardIcon{
+  margin-top: .3rem;
+}
+.bottomSection{
+  margin-top: 93px;
+  margin-bottom: 82px;
+}
 .titleChipExtra{
   border-radius: 20px;
  background:  #FFF6E6;
@@ -17,9 +28,14 @@
  line-height: normal;
  letter-spacing: 3.36px;
 }
+.ourPartnerHeaderTxt{
+     font-size: 48px;
+    line-height: 72px;
+}
 .inputContainer{
   display: flex;
   align-items: center;
+  margin-top: 44px;
 }
 .iconContainer {
   position: relative;
@@ -27,7 +43,7 @@
   top: -1.5rem;
 }
 .ourPartnerContainer{
-  margin-top: 93px;
+  margin-top: 81px;
 }
 .uniApplyLink{
   color: #54C174;
@@ -61,6 +77,10 @@
     font-style: normal;
     font-weight: 700;
     line-height: 32px;
+  }
+  .listUniSection{
+    margin-top: 32px;
+    margin-bottom: 46px;
   }
   .btnMobileView{
     padding: 16px 48px;

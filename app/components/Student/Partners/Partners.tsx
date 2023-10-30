@@ -29,7 +29,7 @@ function PartnerSection() {
       <Container className={styles.ourPartnerContainer}>
       <Row className="text-center justify-content-center">
               <Col xs={8} md={2}>
-                <span className={`${gbStyle.titleChip} ${styles.titleChipExtra} d-flex justify-content-center mb-3 `}>OUR PARTNERS</span>
+                <span className={`${gbStyle.titleChip} ${styles.titleChipExtra} d-flex justify-content-center mb-2 `}>OUR PARTNERS</span>
               </Col>
       </Row>
         <Row className="text-center justify-content-center">
@@ -40,10 +40,10 @@ function PartnerSection() {
               </h2>
             </Col>
         </Row>
-        <Row className="text-center justify-content-center">
-          <Col xs={11} md={9} className="text-md-left mt-5 mb-md-0">
+        <Row className={`${styles.listUniSection} text-center justify-content-center`}>
+          <Col xs={11} md={9} className="text-md-left mb-md-0">
             <form action="">
-              <div className={`${styles.inputContainer} mt-3 mb-5`}>
+              <div className={`${styles.inputContainer}`}>
                 <input
                   type="text"
                   placeholder="Search for an institution..."
@@ -58,13 +58,13 @@ function PartnerSection() {
           </Col>
         </Row>
         <Universities item={universities} />
-           <Row className="text-center mt-5 mb-5 justify-content-center">
+           <Row className={`${styles.bottomSection} text-center justify-content-center`}>
             <Col xs={10} md={5} className="d-flex text-center  justify-content-center">
-              <button className={`${gbStyle.primaryButtonGradient} ${styles.btnMobileView} mt-5 mb-5 penButton justify-content-center w-100`}>
+              <button className={`${gbStyle.primaryButtonGradient} ${styles.btnMobileView}  penButton justify-content-center w-100`}>
                   See all institutions
                   <img
                     src="/assets/images/students/ion_arrow-forward.svg"
-                    className="mt-1"
+                    className={styles.forwardIcon}
                     alt=""
                    />
               </button>

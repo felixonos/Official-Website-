@@ -9,7 +9,7 @@ import Link from "next/link";
 function Universities({ item }: any) {
   return (
     <>
-      <Row className="justify-content-center mt-2 align-item-center">
+      <Row className="justify-content-center  align-item-center">
         {item.map((value: any) => (
           <Col key={value.id} xs={6} md={4} className="justify-content-md-center">
             <div className={`text-center ${value.id > 3 ? 'mt-5' : value.id >=3 ?`${styles.logoMobile}`  :'' }`}>
@@ -22,12 +22,12 @@ function Universities({ item }: any) {
               className="d-inline rounded-3" alt="" />
             </div>
             <Row className="text-center justify-content-center mt-4">
-              <Col xs={12} md={8}>
-              <span className={`${gbStyle.subtitleText} fw-bold lh-0`}>{value.name}</span>
+              <Col xs={8} md={8}>
+              <span className={`${gbStyle.subtitleText} fw-bold`}>{value.name}</span>
               </Col>
 
               <Col xs={12} md={8}>
-              <Link href="#" className={styles.uniApplyLink}>Apply</Link>
+              <Link href="#" className={`${styles.uniApplyLink} text-decoration-none`}>Apply Now</Link>
                 <img src="/assets/images/students/apply-arrow-right.svg" alt="" />
               </Col>
             </Row>

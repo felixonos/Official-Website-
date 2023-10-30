@@ -37,20 +37,19 @@ const Pensioners = () => {
         </Col>
 
       <Row className='mt-4'>
-        <Col xs={2} md={1} className={`${style.r3} position-absolute top-5`}>
-        <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} />
+        <Col xs={2} md={1} className={`${style.r3} position-relative`}>
+        <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} className={style.starImage} />
         </Col>
 
         <Col xs={12} className="text-center">
           <h2 style={{fontSize: '40px'}}>
-            Experience retirement on your terms. Get <br /> <em>pension</em> loans that
+              Experience retirement on your terms. Get  <em>pension</em> loans that
             empower you.
-          </h2>
+            </h2>
         </Col>
       </Row>
       </Row>
 
-      {/* container to text and image */}
       <Row className="justify-content-between gap-2">
         <Col xs={12} md={5}
           className={`${gbStyle.listContainer} ${gbStyle.listContent}`}

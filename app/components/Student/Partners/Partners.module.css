@@ -6,13 +6,15 @@
   border-radius: 40px;
   border: 1px solid  #CCCCCB; 
 }
+.iconMobile{
+  position: relative;
+  top: 0.35rem;
+}
 .listUniSection{
   margin-top: 60px;
   margin-bottom: 88px;
 }
-.forwardIcon{
-  margin-top: .3rem;
-}
+
 .bottomSection{
   margin-top: 93px;
   margin-bottom: 82px;
@@ -77,6 +79,9 @@
     font-style: normal;
     font-weight: 700;
     line-height: 32px;
+  }
+  .forwardIcon{
+    margin-top: 0;
   }
   .listUniSection{
     margin-top: 32px;

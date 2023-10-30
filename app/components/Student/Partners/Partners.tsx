@@ -64,7 +64,7 @@ function PartnerSection() {
                   See all institutions
                   <img
                     src="/assets/images/students/ion_arrow-forward.svg"
-                    className={styles.forwardIcon}
+                    className={styles.iconMobile}
                     alt=""
                    />
               </button>

@@ -9,7 +9,18 @@ import style from './WhyChooseUs.module.css'
 
 import styles from "./WhyChooseUs.module.css";
 
-function WhyChooseUs() {
+interface Step {
+  title: string;
+  text: string;
+  image: string;
+}
+
+interface WhyChooseUsProps {
+  cardData: Step[];
+}
+
+
+const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData}) => {
   return (
     <>
       <Container className={styles.mainContent}>
@@ -33,7 +44,7 @@ function WhyChooseUs() {
             </Col>
         </Row>
 
-        <Row className="justify-content-center  gap-4">
+        {/* <Row className="justify-content-center  gap-4">
           <Col md={5} xs={12} className="mb-md-4 flex-grow-1">
             <Card className={`${styles.cardEffect}  h-100 rounded-4 border-0`}>
               <Card.Body className="p-3 p-md-4">
@@ -58,9 +69,27 @@ function WhyChooseUs() {
             </Card.Body>
           </Card>
         </Col>
-        </Row>
+        </Row> */}
 
-      <Row className="justify-content-center gap-4">
+       <Row className="justify-content-center gap-4">
+        {cardData.slice(0, 2).map((card, index) => (
+          <Col key={index} md={5} xs={12} className="mb-4 flex-grow-1">
+            <Card className={`${styles.cardEffect} h-100 rounded-4 border-0`}>
+              <Card.Body className="p-3 p-md-4">
+                <Card.Title className="mb-2">
+                  <div role="img" className="mb-3" aria-label={card.title.toLowerCase()}>
+                    <img className={styles.cardImg} src={card.image} alt="" />
+                  </div>
+                  {card.title}
+                </Card.Title>
+                <Card.Text>{card.text}</Card.Text>
+              </Card.Body>
+            </Card>
+          </Col>
+        ))}
+      </Row>
+
+      {/* <Row className="justify-content-center gap-4">
           <Col md={5} xs={12} className="mb-md-4 flex-grow-1">
             <Card className={`${styles.cardEffect}  h-100 rounded-4 border-0`}>
               <Card.Body className="p-3 p-md-4">
@@ -85,8 +114,26 @@ function WhyChooseUs() {
               </Card.Body>
             </Card>
           </Col>
+      </Row> */}
+       <Row className="justify-content-center gap-4">
+        {cardData.slice(2, 4).map((card, index) => (
+          <Col key={index} md={5} xs={12} className="mb-4 flex-grow-1">
+            <Card className={`${styles.cardEffect} h-100 rounded-4 border-0`}>
+              <Card.Body className="p-3 p-md-4">
+                <Card.Title className="mb-2">
+                  <div role="img" className="mb-3" aria-label={card.title.toLowerCase()}>
+                    <img className={styles.cardImg} src={card.image} alt="" />
+                  </div>
+                  {card.title}
+                </Card.Title>
+                <Card.Text>{card.text}</Card.Text>
+              </Card.Body>
+            </Card>
+          </Col>
+        ))}
       </Row>
-      <Row className="justify-content-center gap-4">
+
+      {/* <Row className="justify-content-center gap-4">
         <Col className="col-12 col-md-6">
           <Card className={`${styles.cardEffect} rounded-4 border-0`}>
             <Card.Body className="p-3 p-md-4">
@@ -96,6 +143,22 @@ function WhyChooseUs() {
               <Card.Text>
                 It's more than the loan, it's about being there for you when you need us the most through our value-added services we aim to enrich lives.
               </Card.Text>
+            </Card.Body>
+          </Card>
+        </Col>
+      </Row> */}
+
+      <Row className="justify-content-center gap-4">
+        <Col className="col-12 col-md-6">
+          <Card className={`${styles.cardEffect}  rounded-4 border-0`}>
+            <Card.Body className="p-3 p-md-4">
+              <Card.Title className="mb-2">
+                <div role="img" className="mb-3" aria-label="we truly care about you">
+                  <img className={styles.cardImg} src={cardData[4].image} alt="" />
+                </div>
+                {cardData[4].title}
+              </Card.Title>
+              <Card.Text>{cardData[4].text}</Card.Text>
             </Card.Body>
           </Card>
         </Col>

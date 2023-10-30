@@ -59,7 +59,8 @@ background: var(--penaid-grey-g-30, #EFEFEE);
 }
 .homeChip{
 display: flex;
-padding: 6px 20px 6px 6px;
+/* padding: 6px 20px 6px 6px; */
+padding: 0.75rem 1.25rem;
 flex-direction: row;
 align-items: flex-start;
 gap: 8px;

@@ -61,15 +61,9 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   padding: 0;
   border: 0;
   font-family: Satoshi;
-
 }
 
 
-/* .flex-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-} */
 
 *, *:before, *:after {
   box-sizing: border-box;
@@ -95,16 +89,27 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 .header, .footer {
   flex-shrink: 0;
 }
-
+/* 
 .container {
     max-width: 100%;
     @media (min-width: 576px)  { max-width: 500px; } 
     @media (min-width: 768px)  { max-width: 640px; }  
     @media (min-width: 992px)  { max-width: 880px; }  
     @media (min-width: 1200px) { max-width: 1060px; } 
-    @media (min-width: 1300px) { max-width: 1170px; } 
-     @media (min-width: 1400px) { max-width: 1200px; } 
+    @media (min-width: 1300px) { max-width: 1245px; } 
+     @media (min-width: 1400px) { max-width: 1320px; } 
+} */
+.container {
+    max-width: 100%;
+    @media (max-width: 575px)  { padding: 0 20px } 
+    @media (min-width: 576px)  { max-width: 540px; } 
+    @media (min-width: 768px)  { max-width: 720px; }  
+    @media (min-width: 992px)  { max-width: 960px; }  
+    @media (min-width: 1200px) { max-width: 1140px; } 
+    @media (min-width: 1300px) { max-width: 1260px; } 
+     @media (min-width: 1400px) { max-width: 1320px; } 
 }
+
 
 /* iPads, Tablets (481px - 768px) */
 @media (max-width: 768px) {

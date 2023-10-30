@@ -15,32 +15,9 @@
   font-size: 48px;
   line-height: 72px;
 }
-.stroke {
-    position: relative;
-    display: inline-block;
+
+.starImage{
+  position: relative;
+  top:165px
 }
-.stroke::before {
-    content: ' ';
-    position: absolute;
-    bottom: -5px;
-    left: 0;
-    width: 200px;
-    height: 20px;
-    background: url('/assets/images/common/signature.svg') no-repeat;
-    background-position: bottom center;
-}
-@media (max-width: 768px) {
- .whyChooseUs{
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: 32px;
-  }
-	.stroke{
-    font-size: 20px;
-    line-height: 32px;
-  }
-  .stroke::before {
-    width: 80px; 
-  }
-}
+

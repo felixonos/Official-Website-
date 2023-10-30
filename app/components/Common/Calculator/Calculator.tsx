@@ -17,11 +17,19 @@ function LoanCalculator() {
     const mobileChartAmount = svgRef2?.current?.contentDocument?.getElementById("amountId");     
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
-      amountTextElement.textContent = `₦${amount}`;
+      if(inputAmount > 1000000){
+        amountTextElement.textContent = `₦${1000000+"..."}`;
+      }else{
+        amountTextElement.textContent = `₦${amount}`;
+      }
     }
     else if (mobileChartAmount){
       const amount = inputAmount.toLocaleString();
-      mobileChartAmount.textContent = `₦${amount}`;
+      if(inputAmount > 1000000){
+        mobileChartAmount.textContent = `₦${1000000+"..."}`;
+      }else{
+        mobileChartAmount.textContent = `₦${amount}`;
+      }
     }
   }, [inputAmount]);
 
@@ -167,7 +175,7 @@ function LoanCalculator() {
                       >
                         <span
                           className={styles.amountStyle}
-                        >{`₦${calculateValue}`}</span>
+                        >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
                       </Col>
                     </Row>
 
@@ -211,7 +219,7 @@ function LoanCalculator() {
                   <Col xs={12} className="mb-3 text-center text-md-start">
                     <span
                       className={styles.amountStyle}
-                    >{`₦${calculateValue}`}</span>
+                    >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
                   </Col>
                   <Col xs={12} className="mb-3 text-center text-md-start">
                     <object

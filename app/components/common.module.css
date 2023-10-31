@@ -210,8 +210,9 @@ gap: 6px;
 -webkit-background-clip: text;
 -webkit-text-fill-color: transparent;
 font-family: Satoshi;
-font-size: 3rem;
+font-size: 40px;
 font-style: normal;
 font-weight: 700;
 line-height: 4.5rem;
 }
+

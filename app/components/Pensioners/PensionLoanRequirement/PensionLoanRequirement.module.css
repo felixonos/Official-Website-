@@ -1,0 +1,48 @@
+.textWidth60{
+  width: 60%
+}
+.fontWeight{
+  font-weight: 700
+}
+
+.listGroupItemStyle{
+  border-bottom: none;
+  background: none;
+  justify-content: 'flex-start';
+  align-items: 'center';
+	gap: '8px';
+	display: 'flex';
+  padding:'0px'
+}
+.listGroupStyle{
+    gap:24px
+}
+@media (max-width:1299px) {
+    .reSizePadding{
+        padding: 0;
+    }
+    .textWidth60{
+     width: 100%;
+    font-size: 1.5rem;
+    line-height: 0;
+   }
+
+@media (min-width: 770px) and (max-width: 991px) {
+  .flexVertical {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width:451px) {
+  .textWidth60{
+    font-size: 1.22rem;
+  }
+  .list{
+    font-size: 12px
+  }
+
+  
+}
+
+}

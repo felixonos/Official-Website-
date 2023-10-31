@@ -140,9 +140,7 @@ h2{
   }
 
 
-.textWidth60{
-  width: 60%
-}
+
 
 .textColor1{
   color: #3B8751;
@@ -198,7 +196,14 @@ font-weight: 400;
     line-height: 60px;
 }
 }
+@media(max-width:991px){
 
+  .buttonPensioner{
+    /* font-size: 0.75rem !important; */
+    /* padding: 0px */
+    padding: 16px 48px;
+  }
+}
 
 @media (max-width: 768px) {
    .headerTitle{

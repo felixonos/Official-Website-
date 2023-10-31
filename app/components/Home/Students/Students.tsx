@@ -29,7 +29,19 @@ const Students = () => {
 
 
       <Container style={{marginTop: '115px'}}>
-        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4" style={{marginBottom: '40px'}}>
+        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4" style={{marginBottom: '40px',
+            position: "relative",
+            width: "100%",
+            backgroundPositionX: '100%',
+            backgroundPositionY: '100%',
+            backgroundSize: '80px',
+            backgroundImage:
+              'url("/assets/images/common/newgreenStar.svg")',
+            backgroundRepeat: "no-repeat",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+      }}>
 
         <Row className='mb-4'>
           <Col xs={10} md={4} className="position-absolute">
@@ -44,20 +56,34 @@ const Students = () => {
         </Row>
 
         <Row>
-        <Col xs={10} md={11} xl={10} className="d-flex justify-content-end position-absolute mt-5" style={{marginTop:'70px'}}>
+        {/* <Col xs={10} md={11} xl={10} className="d-flex justify-content-end position-absolute mt-5" style={{marginTop:'70px'}}>
           <img src="/assets/images/common/newgreenStar.svg" alt="" className={style.d6} style={{width: '5%'}} />
-          </Col>
+          </Col> */}
 
         </Row>
 
           <Row>
           <Col xs={12} className="text-center">
             <h2>
+
               Unlock the value of your <em>education.</em> Get affordable loans
               to accelerate your dreams.
             </h2>
           </Col>
-
+          {/* style={{
+          position: "relative",
+          width: "100%",
+           // Set the height as needed
+          backgroundImage:
+            'url("/assets/images/common/newgreenStar.svg")',
+          // backgroundSize: "cover",
+          backgroundPositionX: "100%",
+          backgroundRepeat: "no-repeat",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          // borderRadius: "15px",
+        }} */}
 
           </Row>
         </Row>

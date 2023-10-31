@@ -9,7 +9,10 @@ import gblStyle from '../../common.module.css'
 const FAQ = () => {
   return (
     // <div>FAQ</div>
-    <Container style={{marginTop: '115px'}}>
+    <Container className={style.redStar}>
+      <Row className={`${style.greenStar}`}>
+
+
       <Row className="d-flex flex-column align-items-center gap-3 mt-5">
         <Col
           xs={2}
@@ -30,10 +33,10 @@ const FAQ = () => {
 
         <Row>
 
-        <Col xs={10} md={10}  className="d-flex  d-none d-md-flex justify-content-end position-absolute mt-3">
+        {/* <Col xs={10} md={10}  className="d-flex  d-none d-md-flex justify-content-end position-absolute mt-3">
         <img src="/assets/images/common/greenLeaf.svg
         " alt="" />
-        </Col>
+        </Col> */}
         </Row>
 
       <Row className={style.faqBand}>
@@ -53,15 +56,15 @@ const FAQ = () => {
         {/* <Col>
         </Col> */}
 
-        <Col xs={10} md={11} xl={10} className="d-none d-md-block">
+        {/* <Col xs={10} md={11} xl={10} className="d-none d-md-block">
         <img src="/assets/images/common/redLeaf.svg
         " alt="" />
-        </Col>
+        </Col> */}
 
       </Row>
 
 
-
+      </Row>
 
     </Container>
 

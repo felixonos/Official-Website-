@@ -199,6 +199,15 @@ font-weight: 400;
 }
 }
 
+@media (max-width: 1440px){
+  h2 em.typeTwo::before{
+    margin-top: 9px;
+  }
+
+  h2 em::before,h1 em.typeTwo::before{
+    width: 159px;
+  }
+}
 
 @media (max-width: 768px) {
    .headerTitle{

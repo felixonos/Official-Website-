@@ -25,7 +25,7 @@ const listGroupStyle ={
 const Pensioners = () => {
   return (
     <Container style={{marginTop: '115px'}}>
-      <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
+      <Row className={`${style.header}  d-flex flex-column align-items-center justify-content-center mt-4`}>
          <Row>
         <Col xs={10} md={10} className="d-flex justify-content-end top-3 position-absolute">
         <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
@@ -38,11 +38,11 @@ const Pensioners = () => {
 
       <Row className='mt-4'>
         <Col xs={2} md={1} className={`${style.r3} position-absolute top-5`}>
-        <img src="/assets/images/common/pensionStar.svg" alt="" style={{width:'100%', height:'100%'}} />
+        <img src="/assets/images/common/pensionStar.svg" alt=""  className={style.imgStar} />
         </Col>
 
         <Col xs={12} className="text-center">
-          <h2 style={{fontSize: '40px'}}>
+          <h2 className={style.h2head}>
             Experience retirement on your terms. Get <br /> <em>pension</em> loans that
             empower you.
           </h2>
@@ -55,7 +55,7 @@ const Pensioners = () => {
         <Col xs={12} md={5}
           className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
         >
-          <h3>Access affordable pension loans with ease 👌🏽</h3>
+          <h3 className={style.h3head}>Access affordable pension loans with ease 👌🏽</h3>
 
           <ListGroup variant="flush" style={listGroupStyle}>
             <ListGroup.Item style={listGroupItemStyle}>
@@ -64,7 +64,7 @@ const Pensioners = () => {
                 src="/assets/images/common/tick-circle-solid.svg"
                 alt=""
               />
-              <h6>No collateral required whatsoever</h6>
+              <h6 className={style.h6list}>No collateral required whatsoever</h6>
             </ListGroup.Item>
             <ListGroup.Item style={listGroupItemStyle}>
               {" "}
@@ -73,7 +73,7 @@ const Pensioners = () => {
                 src="/assets/images/common/tick-circle-solid.svg"
                 alt=""
               />
-              <h6>
+              <h6 className={style.h6list}>
                 Amazing support staff ready to answer all of your questions
               </h6>
             </ListGroup.Item>
@@ -84,7 +84,7 @@ const Pensioners = () => {
                 alt=""
               />
 
-              <h6>Smooth and without unnecessary stress</h6>
+              <h6 className={style.h6list}>Smooth and without unnecessary stress</h6>
             </ListGroup.Item>
             <ListGroup.Item style={listGroupItemStyle}>
               <img
@@ -92,7 +92,7 @@ const Pensioners = () => {
                 src="/assets/images/common/tick-circle-solid.svg"
                 alt=""
               />
-              <h6>Sign-up to credit alert takes only 7 working days</h6>
+              <h6 className={style.h6list}>Sign-up to credit alert takes only 7 working days</h6>
             </ListGroup.Item>
             <ListGroup.Item style={listGroupItemStyle}>
               <img
@@ -100,7 +100,7 @@ const Pensioners = () => {
                 src="/assets/images/common/tick-circle-solid.svg"
                 alt=""
               />
-              <h6>Check your repayment balance with USSD</h6>
+              <h6 className={style.h6list}>Check your repayment balance with USSD</h6>
             </ListGroup.Item>
             <ListGroup.Item style={listGroupItemStyle}>
               <img
@@ -108,17 +108,17 @@ const Pensioners = () => {
                 src="/assets/images/common/tick-circle-solid.svg"
                 alt=""
               />
-              <h6>Build up your credit-worthiness.</h6>
+              <h6 className={style.h6list}>Build up your credit-worthiness.</h6>
             </ListGroup.Item>
           </ListGroup>
 
-          <div className='d-flex justify-content-start gap-3 mt-1'>
+          <div className={`${style.btnlayer} d-flex justify-content-start  mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                  <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>

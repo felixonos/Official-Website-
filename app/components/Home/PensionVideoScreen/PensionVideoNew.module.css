@@ -109,7 +109,7 @@ background: var(--penaid-grey-g-30, #EFEFEE);
     @media (max-width: 414px) {
         .newChip{
             /* padding: 2px 3px; */
-            padding: 4px 10px;
+            padding: 4px 4px;
             /* align-items: flex-start;
             gap: 8px;
             border-radius: 20px;

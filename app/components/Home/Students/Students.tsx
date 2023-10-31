@@ -29,19 +29,7 @@ const Students = () => {
 
 
       <Container style={{marginTop: '115px'}}>
-        <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4" style={{marginBottom: '40px',
-            position: "relative",
-            width: "100%",
-            backgroundPositionX: '100%',
-            backgroundPositionY: '100%',
-            backgroundSize: '80px',
-            backgroundImage:
-              'url("/assets/images/common/newgreenStar.svg")',
-            backgroundRepeat: "no-repeat",
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-      }}>
+        <Row className={`${style.greenStudent} d-flex flex-column align-items-center justify-content-center mt-4`}>
 
         <Row className='mb-4'>
           <Col xs={10} md={4} className="position-absolute">
@@ -93,7 +81,7 @@ const Students = () => {
           <Col xs={12} md={5}
             className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
           >
-            <h3> Your dreams are valid. Let’s make them come true! 👨🏽‍🎓</h3>
+            <h3 className={style.h3head}> Your dreams are valid. Let’s make them come true! 👨🏽‍🎓</h3>
 
             <ListGroup variant="flush" style={listGroupStyle}>
               <ListGroup.Item style={listGroupItemStyle}>
@@ -102,7 +90,7 @@ const Students = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>No collateral required whatsoever</h6>
+                <h6 className={style.h6list}>No collateral required whatsoever</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 {" "}
@@ -111,7 +99,7 @@ const Students = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>
+                <h6 className={style.h6list}>
                   Amazing support staff ready to answer all of your questions
                 </h6>
               </ListGroup.Item>
@@ -122,7 +110,7 @@ const Students = () => {
                   alt=""
                 />
 
-                <h6>Smooth and without unnecessary stress</h6>
+                <h6 className={style.h6list}>Smooth and without unnecessary stress</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 <img
@@ -130,7 +118,7 @@ const Students = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>Sign-up to credit alert takes only 7 working days</h6>
+                <h6 className={style.h6list}>Sign-up to credit alert takes only 7 working days</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 <img
@@ -138,7 +126,7 @@ const Students = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>Check your repayment balance with USSD</h6>
+                <h6 className={style.h6list}>Check your repayment balance with USSD</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 <img
@@ -146,17 +134,17 @@ const Students = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>Build up your credit-worthiness.</h6>
+                <h6 className={style.h6list}>Build up your credit-worthiness.</h6>
               </ListGroup.Item>
             </ListGroup>
 
-            <div className='d-flex justify-content-start gap-3 mt-1'>
+            <div className={`${style.btnlayer} d-flex justify-content-start  mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                  <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>

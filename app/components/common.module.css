@@ -191,6 +191,9 @@ gap: 6px;
   .typeColor{
     font-size: 20px;
   }
+  .listContainer{
+    padding: 20px;
+  }
 }
 .strokeColor{
   background: linear-gradient(92deg, #FFA500 19.18%, rgba(83, 194, 115, 0.94) 51.61%);
@@ -210,9 +213,8 @@ gap: 6px;
 -webkit-background-clip: text;
 -webkit-text-fill-color: transparent;
 font-family: Satoshi;
-font-size: 40px;
+font-size: 3rem;
 font-style: normal;
 font-weight: 700;
 line-height: 4.5rem;
 }
-

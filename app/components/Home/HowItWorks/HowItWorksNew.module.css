@@ -29,6 +29,13 @@ top: 4rem;
 .columnsGap{
 margin-bottom: 6rem;
 }
+.contLayer{
+	margin-top:115px;
+}
+.btnlayer{
+  gap:2px;
+}
+
 
 @media (max-width:768px) {
 .headerMobile{
@@ -40,10 +47,20 @@ margin-bottom: 6rem;
 .columnsGap{
 	margin-bottom: 3rem;
 }
+.contLayer{
+	padding: 0px;
+}
+.learn{
+	font-size: 12px;
+}
 
 .buttomElement{
 	top: 2rem;
 }
+.btnlayer{
+	gap: 0px;
+}
+
 .buttonMobile{
 	font-size: 12px;
 }
@@ -54,6 +71,7 @@ margin-bottom: 6rem;
 	line-height: normal;
 	width: 100%;
 }
+
 }
 /* @media (max-width: 1200px){
 	flex-direction: column

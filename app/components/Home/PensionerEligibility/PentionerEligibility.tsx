@@ -29,37 +29,27 @@ const listGroupItemStyle = {
 const PentionerEligibility = () => {
   return (
     <Container style={{marginTop: '115px'}}>
-      <Row className="p-4 d-flex flex-column align-items-center justify-content-center mt-4">
+      <Row className={`${style.greenStudent} d-flex flex-column align-items-center justify-content-center mt-4`}>
         <Col xs={12} md={1} className="text-center">
           <p className={`${gbStyle.titleChip} ${gbStyle.grey}`}>ELIGIBILITY</p>
         </Col>
 
         <Col xs={12} md={11} className="text-center mt-4 mb-4">
-          <h2>
+          <h2 className={style.h2header}>
             All you need to have to qualify for a loan. <br /> No{" "}
             <em className="typeTwo"> hidden</em> fees.
           </h2>
         </Col>
-        {/* <Col xs={12} md={1} className="d-flex gap-5 justify-content-center">
-          <div>
-            <img src="/assets/images/common/A1.svg" alt="A1" />
-          </div>
-          <div>
-            <img src="/assets/images/common/A2.svg" alt="A2" />
-          </div>
-          <div>
-            <img src="/assets/images/common/A3.svg" alt="A3" />
-          </div>
-        </Col> */}
+
           <Col className='d-flex justify-content-center'>
-                <img src="/assets/images/common/threeStars.svg" alt="A1" />
+                <img src="/assets/images/common/threeStars.svg" alt="A1" className={style.imgSize} />
               </Col>
       </Row>
 
       <Row >
         <Col xs={12} md={5} className={gbStyle.listContainer}>
 
-                <h3>You qualify for a loan if you can provide these;</h3>
+                <h3 className={style.h3head}>You qualify for a loan if you can provide these;</h3>
 
                 <ListGroup variant="flush" style={listGroupStyle}>
                   <ListGroup.Item style={listGroupItemStyle}>
@@ -68,7 +58,7 @@ const PentionerEligibility = () => {
                       src="/assets/images/common/tick-circle-solid.svg"
                       alt=""
                     />
-                    <h6>Retirement Letter/Pension Certificate</h6>
+                    <h6 className={style.h6list}>Retirement Letter/Pension Certificate</h6>
                   </ListGroup.Item>
                   <ListGroup.Item style={listGroupItemStyle}>
                     {" "}
@@ -77,7 +67,7 @@ const PentionerEligibility = () => {
                       src="/assets/images/common/tick-circle-solid.svg"
                       alt=""
                     />
-                    <h6>Government Issued ID</h6>
+                    <h6 className={style.h6list}>Government Issued ID</h6>
                   </ListGroup.Item>
                   <ListGroup.Item style={listGroupItemStyle}>
                     <img
@@ -86,7 +76,7 @@ const PentionerEligibility = () => {
                       alt=""
                     />
 
-                    <h6>Recent utility bill</h6>
+                    <h6 className={style.h6list}>Recent utility bill</h6>
                   </ListGroup.Item>
                   <ListGroup.Item style={listGroupItemStyle}>
                     <img
@@ -94,7 +84,7 @@ const PentionerEligibility = () => {
                       src="/assets/images/common/tick-circle-solid.svg"
                       alt=""
                     />
-                    <h6>Passport photograph</h6>
+                    <h6 className={style.h6list}>Passport photograph</h6>
                   </ListGroup.Item>
                   <ListGroup.Item style={listGroupItemStyle}>
                     <img
@@ -102,7 +92,7 @@ const PentionerEligibility = () => {
                       src="/assets/images/common/tick-circle-solid.svg"
                       alt=""
                     />
-                    <h6>Most recent Bank statements (Last 6 Months)</h6>
+                    <h6 className={style.h6list}>Most recent Bank statements (Last 6 Months)</h6>
                   </ListGroup.Item>
                   <ListGroup.Item style={listGroupItemStyle}>
                     <img
@@ -110,20 +100,20 @@ const PentionerEligibility = () => {
                       src="/assets/images/common/tick-circle-solid.svg"
                       alt=""
                     />
-                    <h6>
+                    <h6 className={style.h6list}>
                       Valid ATM Card i.e not expiring soon and activated for
                       online use.
                     </h6>
                   </ListGroup.Item>
                 </ListGroup>
 
-                <div className='d-flex justify-content-start gap-3 mt-1'>
+                <div className={`${style.btnlayer} d-flex justify-content-start  mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                  <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>

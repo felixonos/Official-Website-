@@ -8,7 +8,7 @@
     position: absolute;
     bottom: -5px;
     left: 0;
-    width: 100%;
+    width: 170px;
     height: 20px;
     background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
     background-position: bottom center;
@@ -20,6 +20,6 @@
     line-height: 32px;
   }
   .striker::before {
-    width: 100%; 
+    width: 80px; 
   }
 }

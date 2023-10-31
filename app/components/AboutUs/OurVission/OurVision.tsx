@@ -1,30 +1,26 @@
 import React from "react";
 import styles from "./OurVision.module.css";
+import wave from "../../../../public/assets/images/aboutus/aboutusImg8.svg";
 import { Col, Row } from "react-bootstrap";
 
 function OurVision() {
   return (
     <>
-       <Row className={`${styles.textSection} text-center justify-content-center`}>
-        <Col xs={12} md={10} className="d-flex text-center justify-content-center">
+       <Row className="text-center justify-content-center mt-5">
+        <Col xs={12} md={10} className="mt-md-5 mb-5 mb-md-5 pt-md-5 pb-md-5">
           <h1 className={`${styles.ourVisionTxtPart}`}>
             We are building a platform that makes it easy for pensioners and
             academicians to find affordable loans.
           </h1>
         </Col>
        </Row>
-      <Row className={styles.itemSection}>
-            <Row className={`${styles.secondSection} d-flex text-center justify-content-center`}>
-              <Col className={styles.Icon}><img src="/assets/images/aboutus/gbgIcon.svg" alt="" /></Col>
-              <Col xs={5} md={2}>
-              <span className={`${styles.headingTxt} justify-content-center`}>OUR VISION</span>
-              </Col>
-              <Col xs={8} md={8} className="d-flex text-center justify-content-center">
-              <span className={styles.descriptionTxt}>
-                  Our vision is to become the largest specialist finance company in Africa - delivering customised products and services to specific communities.
-              </span>
-              </Col>
-            </Row>
+      <Row>
+        <Col xs={6} md={8} className="flex-grow-1 h-100">
+          <img src="/assets/images/aboutus/aboutusImg8.svg" style={{
+            width: '100%',
+            height: '100%'
+          }} alt="" />
+        </Col>
       </Row>
     </>
 

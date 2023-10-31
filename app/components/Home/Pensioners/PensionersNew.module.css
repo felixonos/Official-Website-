@@ -1,13 +1,61 @@
+
+
+  /* .P5{
+    font-size: 12px;
+  } */
+
+
+.h2head{
+  font-size: 40px;
+}
+.header{
+  padding: 20px;
+}
+.imgStar{
+  width: 100%;
+}
+.btnlayer{
+  gap:2px;
+}
+
+
+
 @media (max-width:768px){
   .r3{
     position: relative;
-    margin-top: -75px;
+    margin-top: -55px;
     left: 10px;
   }
   .p1{
     font-size: 12px;
   }
-  /* .P5{
-    font-size: 12px;
-  } */
+
+  .h2head{
+    font-size: 18px;
+    margin-bottom: 30px;
+    font-weight: 500;
+    line-height: 30px;
 }
+.h3head{
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 25.557px;
+}
+.h6list{
+  font-size: 12px;
+ }
+ .learn{
+  font-size: 12px;
+}
+
+.header{
+  padding: 0px;
+}
+.imgStar{
+  width: 50%;
+}
+.btnlayer{
+  gap:0px;
+}
+  }

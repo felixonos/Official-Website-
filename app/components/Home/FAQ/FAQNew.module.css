@@ -17,10 +17,50 @@ padding: 20px;
 .faqBand{
   width:70%;
   margin: 0 auto;
+  /* margin-bottom: 40px; */
+}
+
+.greenStar{
+  position: 'relative';
+  width:100%;
+  background-position-x: 100%;
+  background-Position-y: 20%;
+  background-size: 80px;
+  background-image:url("/assets/images/common/greenLeaf.svg");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.redStar{
+  margin-top: 115px;
+  position: 'relative';
+  width:100%;
+  /* background-position-x: 100%; */
+  background-Position-y: 100%;
+  background-size: 80px;
+  background-image:url("/assets/images/common/redLeaf.svg");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 @media (max-width: 768px){
   .faqBand{
     width:100%;
+  }
+  .greenStar{
+    background-image: none;
+  }
+  .redStar{
+    background-image: none;
+  }
+  .moreQ{
+    font-size: 12px;
+  }
+  .contact{
+    font-size: 12px;
   }
 }

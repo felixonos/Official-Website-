@@ -96,7 +96,7 @@ const HowItWorkSection: React.FC<HowItWorkSectionProps> = ({ steps, imagePath })
                     <span className={`${styles.fontMobile}`}>
                       <span className={styles.learnMore}>Learn More</span>
                       <img
-                        src="assets/images/students/greenArrow.svg"
+                        src="/assets/images/students/greenArrow.svg"
                         alt=""
                         className="align-text-bottom"
                      />

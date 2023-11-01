@@ -10,8 +10,9 @@
   margin-top: 60px;
   margin-bottom: 88px;
 }
-.forwardIcon{
-  margin-top: .3rem;
+.iconMobile{
+  position: relative;
+  top: 0.35rem;
 }
 .bottomSection{
   margin-top: 93px;

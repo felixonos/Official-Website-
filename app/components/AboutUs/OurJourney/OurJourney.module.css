@@ -18,6 +18,10 @@
   line-height: 40px; 
   letter-spacing: -0.84px
   }
+  .descriptionFont{
+    font-size: 16px; 
+    line-height: 32px
+  }
   .desSmallFont{
     font-size: 16px;
     font-style: normal;

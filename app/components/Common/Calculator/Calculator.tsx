@@ -18,10 +18,20 @@ function LoanCalculator() {
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
+      if(inputAmount > 1000000){
+        amountTextElement.textContent = `₦${1000000+"..."}`;
+      }else{
+        amountTextElement.textContent = `₦${amount}`;
+      }
     }
     else if (mobileChartAmount){
       const amount = inputAmount.toLocaleString();
       mobileChartAmount.textContent = `₦${amount}`;
+      if(inputAmount > 1000000){
+        mobileChartAmount.textContent = `₦${1000000+"..."}`;
+      }else{
+        mobileChartAmount.textContent = `₦${amount}`;
+      }
     }
   }, [inputAmount]);
 
@@ -96,7 +106,7 @@ function LoanCalculator() {
               <div className={styles.bigScreenSection}>
                 <Row className="gap-md-5">
                   <Col md={6}>
-                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle} fw-normal`}>
+                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}>
                       Choose an option
                     </span>
                     <ul>
@@ -133,7 +143,7 @@ function LoanCalculator() {
                     <Row>
                       <Col xs={12} md={12} className={styles.descriptionTitle}>
                         <span
-                          className={`${gbStyle.fontSixTeen}  fw-normal`}
+                          className={`${gbStyle.fontSixTeen}`}
                         >
                           How much do you make monthly?
                         </span>
@@ -165,7 +175,7 @@ function LoanCalculator() {
                       >
                         <span
                           className={styles.amountStyle}
-                        >{`₦${calculateValue}`}</span>
+                        >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
                       </Col>
                     </Row>
 
@@ -209,7 +219,7 @@ function LoanCalculator() {
                   <Col xs={12} className="mb-3 text-center text-md-start">
                     <span
                       className={styles.amountStyle}
-                    >{`₦${calculateValue}`}</span>
+                    >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
                   </Col>
                   <Col xs={12} className="mb-3 text-center text-md-start">
                     <object
@@ -221,7 +231,7 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <span className={`${gbStyle.fontSixTeen} fw-normal`}>
+                  <span className={`${gbStyle.fontSixTeen}`}>
                     Choose an option
                   </span>
                   <ul>
@@ -251,7 +261,7 @@ function LoanCalculator() {
                 </Row>
                 <Row>
                   <Col xs={12}>
-                    <span className={`${gbStyle.fontSixTeen} fw-normal mt-2`}>
+                    <span className={`${gbStyle.fontSixTeen} mt-2`}>
                       How much do you make monthly?
                     </span>
                   </Col>

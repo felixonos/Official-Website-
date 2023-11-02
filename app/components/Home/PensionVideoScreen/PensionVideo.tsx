@@ -18,7 +18,7 @@ import gbStyle  from '../../common.module.css';
 
 
 const PensionVideo = () => {
-  const processedVideoSrc = "https://www.youtube.com/watch?v=eVISodZLB1s "
+  const processedVideoSrc = "https://www.youtube.com/embed/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D"
 
   return (
     <>
@@ -82,8 +82,8 @@ const PensionVideo = () => {
                     width="100%"
                     loading="lazy"
                     height="315"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
                   />
           </div>
          </div>

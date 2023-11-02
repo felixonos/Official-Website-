@@ -3,7 +3,7 @@
 }
 
 .btnlayer{
-  gap:2px;
+  gap:10px;
 }
 
 @media (max-width: 768px){
@@ -23,7 +23,7 @@
     font-size: 12px;
   }
   .btnlayer{
-    gap: 0px;
+    gap: 10px;
   }
 	.h2header{
 		font-size: 18px;

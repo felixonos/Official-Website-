@@ -89,25 +89,25 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 .header, .footer {
   flex-shrink: 0;
 }
-/* 
+/*
 .container {
     max-width: 100%;
-    @media (min-width: 576px)  { max-width: 500px; } 
-    @media (min-width: 768px)  { max-width: 640px; }  
-    @media (min-width: 992px)  { max-width: 880px; }  
-    @media (min-width: 1200px) { max-width: 1060px; } 
-    @media (min-width: 1300px) { max-width: 1245px; } 
-     @media (min-width: 1400px) { max-width: 1320px; } 
+    @media (min-width: 576px)  { max-width: 500px; }
+    @media (min-width: 768px)  { max-width: 640px; }
+    @media (min-width: 992px)  { max-width: 880px; }
+    @media (min-width: 1200px) { max-width: 1060px; }
+    @media (min-width: 1300px) { max-width: 1245px; }
+     @media (min-width: 1400px) { max-width: 1320px; }
 } */
 .container {
     max-width: 100%;
-    @media (max-width: 575px)  { padding: 0 20px } 
-    @media (min-width: 576px)  { max-width: 540px; } 
-    @media (min-width: 768px)  { max-width: 720px; }  
-    @media (min-width: 992px)  { max-width: 960px; }  
-    @media (min-width: 1200px) { max-width: 1140px; } 
-    @media (min-width: 1300px) { max-width: 1260px; } 
-     @media (min-width: 1400px) { max-width: 1320px; } 
+    @media (max-width: 575px)  { padding: 0 20px }
+    @media (min-width: 576px)  { max-width: 540px; }
+    @media (min-width: 768px)  { max-width: 720px; }
+    @media (min-width: 992px)  { max-width: 960px; }
+    @media (min-width: 1200px) { max-width: 1140px; }
+    @media (min-width: 1300px) { max-width: 1260px; }
+     @media (min-width: 1400px) { max-width: 1320px; }
 }
 
 
@@ -115,6 +115,9 @@ html, body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 @media (max-width: 768px) {
   body{
     grid-template-rows: 95px 1fr 868px;
+  }
+  .container{
+    padding:  0 15px;
   }
 }
 

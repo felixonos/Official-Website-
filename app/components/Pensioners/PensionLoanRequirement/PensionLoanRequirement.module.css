@@ -17,6 +17,9 @@
 .listGroupStyle{
     gap:24px
 }
+.buttonProp{
+    padding: 1rem 3rem;
+}
 @media (max-width:1299px) {
     .reSizePadding{
         padding: 0;
@@ -26,7 +29,7 @@
     font-size: 1.5rem;
     line-height: 0;
    }
-
+  }
 @media (min-width: 770px) and (max-width: 991px) {
   .flexVertical {
     display: flex;
@@ -45,4 +48,3 @@
   
 }
 
-}

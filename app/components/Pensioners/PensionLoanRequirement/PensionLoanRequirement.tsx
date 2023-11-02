@@ -77,7 +77,7 @@ const PensionLoanRequirement = () => {
             </ListGroup>
 
             <div className={`d-flex justify-content-start gap-3 mt-4 ${style.flexVertical}`}>
-                  <button className={`${gbStyle.primaryButtonGradient} penButton ${style.fontWeight} buttonPensioner`}>
+                  <button className={`${gbStyle.primaryButtonGradient} penButton fontWeight ${style.buttonProp} `}>
                     Get a Loan in less than 5 minutes
                   </button>
                   <a href="#" className={`text-center align-self-center textColor1 ${style.list}`}>

@@ -55,14 +55,6 @@
   .anchorSection{
     margin-top: 1rem;
   }
-  .buttonItem{
-    position: relative;
-    top: 2rem;
-  }
-  .dividerIcons{
-    position: relative;
-    top: 65px
-  }
   
   .smallChip{
     padding: 10px
@@ -75,6 +67,7 @@
     top: 2rem; 
   }
   .buttonMobile{
+    font-size: 12px;
     padding: 16px 40px; 
   }
   .fontMobile{

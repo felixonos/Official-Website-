@@ -9,7 +9,7 @@
 .pensionHeroContentLeft{
     position: relative;
     width: 100%;
-    max-width: 35.8rem;
+    max-width: 39.8rem;
     display: flex;
     justify-content: flex-end;
 }
@@ -150,19 +150,9 @@ background-clip: text;
     margin-bottom: 0px
 }
 }
-@media screen and (max-width: 1325px) {
+@media screen and (min-width: 1325px) and (max-width: 1325px) {
     .textColorGradient{
         display: inline-block;
         width: max-content
     }
-   
-}
-@media screen and (max-width: 400px) {
-    .textColorGradient{
-        width: 100%
-    }
-    .pWidth{
-    margin-bottom: 0px 
-  }
-   
 }

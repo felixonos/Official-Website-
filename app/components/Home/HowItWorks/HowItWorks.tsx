@@ -32,7 +32,7 @@ const HowItWorks = () => {
   return (
     // <div>HowItWorks</div>
 
-    <Container style={{marginTop: '115px'}}>
+    <Container className={style.contLayer}>
       <Row className="d-flex flex-column align-items-center gap-3 ">
         <Col
           xs={6}
@@ -72,15 +72,6 @@ const HowItWorks = () => {
               <Col className='d-flex justify-content-center'>
                 <img src="/assets/images/common/threeStars.svg" alt="A1" />
               </Col>
-{/*
-              <Col>
-                {" "}
-                <img src="/assets/images/common/A2.svg" alt="A2" />
-              </Col>
-
-              <Col>
-                <img src="/assets/images/common/A3.svg" alt="A3" />
-              </Col> */}
             </Row>
 
     </Container>
@@ -91,7 +82,7 @@ const HowPensionWorks = () => {
  return (
     // <h1>Pension</h1>
     <>
-       <Container>
+       <Container className={style.contLayer}>
           <Row>
              <Col xs={12} md={6}>
                 <div className={style.leftImgsc}>
@@ -206,13 +197,13 @@ const HowPensionWorks = () => {
 
                   <Row className="mt-2">
                   <Col xs={8} md={3} className="flex-grow-1">
-                  <div className='d-flex justify-content-start gap-3 mt-1'>
+                  <div className={`${style.btnlayer} d-flex justify-content-start  mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                  <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
@@ -259,7 +250,7 @@ const HowStudentWorks = () => {
  return (
   <>
     {/* <h1>Student</h1> */}
-    <Container>
+    <Container className={style.contLayer}>
           <Row>
              <Col xs={12} md={6}>
                 <div className={style.leftImgsc}>
@@ -370,13 +361,13 @@ const HowStudentWorks = () => {
 
                   <Row className="mt-2">
                   <Col xs={8} md={3} className="flex-grow-1">
-                 <div className={`${style.learnSection} d-flex justify-content-start gap-3 mt-1`}>
+                  <div className={`${style.btnlayer} d-flex justify-content-start  mt-1`}>
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center" style={{color:'#3B8751', textDecoration:'none'}}>
+                  <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>

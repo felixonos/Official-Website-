@@ -17,6 +17,7 @@ function LoanCalculator() {
     const mobileChartAmount = svgRef2?.current?.contentDocument?.getElementById("amountId");     
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
+      amountTextElement.textContent = `₦${amount}`;
       if(inputAmount > 1000000){
         amountTextElement.textContent = `₦${1000000+"..."}`;
       }else{
@@ -25,6 +26,7 @@ function LoanCalculator() {
     }
     else if (mobileChartAmount){
       const amount = inputAmount.toLocaleString();
+      mobileChartAmount.textContent = `₦${amount}`;
       if(inputAmount > 1000000){
         mobileChartAmount.textContent = `₦${1000000+"..."}`;
       }else{
@@ -110,10 +112,9 @@ function LoanCalculator() {
                     <ul>
                       <li className={`${styles.listItemSection} list-group-item`}>
                         <input
-                          className={`${styles.radioInput} form-check-input me-1`}
+                          className="form-check-input me-1 "
                           type="radio"
-                          value="option1"
-                          name="radioGroup"
+                          value=""
                           id="radio1" 
                           aria-label="..."
                         />
@@ -125,10 +126,9 @@ function LoanCalculator() {
                       </li>
                       <li className="list-group-item">
                         <input
-                          className={`${styles.radioInput} form-check-input me-1`}
+                          className="form-check-input me-1"
                           type="radio"
-                          name="radioGroup"
-                          value="option2"
+                          value=""
                           id="radio2" 
                           aria-label="..."
                         />
@@ -231,11 +231,11 @@ function LoanCalculator() {
                   </Col>
                 </Row>
                 <Row>
-                  <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}>
+                  <span className={`${gbStyle.fontSixTeen}`}>
                     Choose an option
                   </span>
                   <ul>
-                    <li className={`${styles.mobileGap} list-group-item`} >
+                    <li className="list-group-item">
                       <input
                         className="form-check-input me-1"
                         type="radio"
@@ -259,7 +259,7 @@ function LoanCalculator() {
                     </li>
                   </ul>
                 </Row>
-                <Row className={styles.lastSection}>
+                <Row>
                   <Col xs={12}>
                     <span className={`${gbStyle.fontSixTeen} mt-2`}>
                       How much do you make monthly?
@@ -281,7 +281,7 @@ function LoanCalculator() {
                         Get Started
                        <img
                           src="/assets/images/students/ion_arrow-forward.svg"
-                          className={`${styles.iconMobile} mt-md-1`}
+                          className="mt-1"
                           alt=""
                           />
                     </button>

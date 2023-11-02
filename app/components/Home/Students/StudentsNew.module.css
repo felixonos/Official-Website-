@@ -1,0 +1,42 @@
+.greenStudent{
+    padding: 20px;
+    margin-Bottom: 40px;
+            position: relative;
+            width: 100%;
+            background-position-x: 100%;
+            background-Position-Y: 100%;
+            background-Size: 80px;
+            background-Image:
+            url("/assets/images/common/newgreenStar.svg");
+            background-Repeat: no-repeat;
+            display: flex;
+            justify-Content: center;
+            align-Items: center;
+}
+
+.btnlayer{
+  gap:2px;
+}
+
+@media (max-width: 768px){
+  .greenStudent{
+    background-position-y: 108%;
+    background-size: 30px;
+    padding:0px;
+  }
+  .h3head{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25.557px;
+  }
+  .h6list{
+   font-size: 12px;
+  }
+  .learn{
+    font-size: 12px;
+  }
+  .btnlayer{
+    gap: 0px;
+  }
+}

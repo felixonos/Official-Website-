@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./OurVision.module.css";
+import wave from "../../../../public/assets/images/aboutus/aboutusImg8.svg";
 import { Col, Row } from "react-bootstrap";
 
 function OurVision() {
@@ -13,7 +14,7 @@ function OurVision() {
           </h1>
         </Col>
        </Row>
-      <Row className={styles.itemSection}>
+       <Row className={styles.itemSection}>
             <Row className={`${styles.secondSection} d-flex text-center justify-content-center`}>
               <Col className={styles.Icon}><img src="/assets/images/aboutus/gbgIcon.svg" alt="" /></Col>
               <Col xs={5} md={2}>

@@ -17,8 +17,8 @@ function OurMission() {
                     <h2 className={`${styles.headerTxt} mt-3 mb-2`}>Where we are going</h2>
                 </Col>
             </Row>
-            <Row className="text-center mt-md-5 mb-md-5   pb-5 justify-content-center">
-                <Col xs={12} md={6} className="d-flex mt-4 mt-md-0 justify-content-center gap-4">
+            <Row className="text-center mt-md-5 mb-md-5  pb-5 justify-content-center">
+                <Col xs={12} md={6} className="d-flex justify-content-center gap-4">
                     <img src="/assets/images/aboutus/aboutusIcon1.svg" alt=""/>
                     <img src="/assets/images/aboutus/aboutusIcon2.svg" alt=""/>
                     <img src="/assets/images/aboutus/aboutusIcon3.svg" alt=""/>

@@ -281,7 +281,7 @@ function LoanCalculator() {
                         Get Started
                        <img
                           src="/assets/images/students/ion_arrow-forward.svg"
-                          className="mt-1"
+                          className={`${styles.btnIcon} mt-1`}
                           alt=""
                           />
                     </button>

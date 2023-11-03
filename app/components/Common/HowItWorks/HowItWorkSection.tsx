@@ -86,7 +86,7 @@ const HowItWorkSection: React.FC<HowItWorkSectionProps> = ({ steps, imagePath })
                 </Container>
                 <Row className={`${styles.buttonItem} mt-3`}>
                   <Col xs={12} md={12} className={`${styles.columnElement} d-flex w-100`}>
-                    <button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton fontWeight`}>
+                    <button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${styles.buttonMobile} mb-5 mt-md-5 penButton`}>
                     Get a Loan in less than 5 minutes
                     </button>
                     <a
@@ -98,7 +98,7 @@ const HowItWorkSection: React.FC<HowItWorkSectionProps> = ({ steps, imagePath })
                       <img
                         src="/assets/images/students/greenArrow.svg"
                         alt=""
-                        className="align-text-bottom"
+                        className={`${styles.pointerIcon} align-text-bottom`}
                      />
                     </span>
                      </a>

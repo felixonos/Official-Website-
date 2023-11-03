@@ -80,6 +80,10 @@
     .smallScreenSection {
       display: inline-block;
     }
+    .btnIcon{
+        position: relative;
+        top: -0.1rem;
+    }
 }
 @media (min-width:768px) {
     .smallScreenSection {

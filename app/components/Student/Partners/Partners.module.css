@@ -79,6 +79,9 @@
     font-weight: 700;
     line-height: 32px;
   }
+  .iconMobile{
+    position: relative;
+  }
   .listUniSection{
     margin-top: 32px;
     margin-bottom: 46px;

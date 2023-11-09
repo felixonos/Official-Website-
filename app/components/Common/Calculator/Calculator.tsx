@@ -112,10 +112,11 @@ function LoanCalculator() {
                     <ul>
                       <li className={`${styles.listItemSection} list-group-item`}>
                         <input
-                          className="form-check-input me-1 "
+                          className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          value="radio1"
                           id="radio1" 
+                          name="radio1"
                           aria-label="..."
                         />
                         <span
@@ -126,9 +127,10 @@ function LoanCalculator() {
                       </li>
                       <li className="list-group-item">
                         <input
-                          className="form-check-input me-1"
+                          className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          value="radio2"
+                          name="radio1"
                           id="radio2" 
                           aria-label="..."
                         />
@@ -237,9 +239,10 @@ function LoanCalculator() {
                   <ul>
                     <li className="list-group-item">
                       <input
-                        className="form-check-input me-1"
+                        className={`${styles.checkStyle} form-check-input me-1`}
                         type="radio"
                         value=""
+                        name="radio1"
                         aria-label="..."
                       />
                       <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>
@@ -248,9 +251,10 @@ function LoanCalculator() {
                     </li>
                     <li className="list-group-item">
                       <input
-                        className="form-check-input me-1"
+                        className={`${styles.checkStyle} form-check-input me-1`}
                         type="radio"
                         value=""
+                        name="radio1"
                         aria-label="..."
                       />
                       <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>
@@ -281,7 +285,7 @@ function LoanCalculator() {
                         Get Started
                        <img
                           src="/assets/images/students/ion_arrow-forward.svg"
-                          className="mt-1"
+                          className={`${styles.btnIcon} mt-1`}
                           alt=""
                           />
                     </button>

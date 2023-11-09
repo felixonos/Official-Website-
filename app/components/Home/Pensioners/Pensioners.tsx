@@ -116,13 +116,14 @@ const Pensioners = () => {
                   <button
                     className={`${gbStyle.primaryButtonGradient} penButton`}
                   >
-                    Get a Loan in less than 5 minutes
+                    Get a Loaddn in less than 5 minutes
                   </button>
                   <a href="#" className={`${style.learn} text-center align-self-center`} style={{color:'#3B8751', textDecoration:'none'}}>
                    Learn More
                     <img src="/assets/images/common/greenArrow.svg" alt=""/>
                   </a>
                 </div>
+                
         </Col>
 
         <Col xs={12} md={5} className="flex-grow-1">

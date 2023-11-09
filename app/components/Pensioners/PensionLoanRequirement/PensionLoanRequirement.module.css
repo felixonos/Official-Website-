@@ -20,6 +20,15 @@
 .buttonProp{
     padding: 1rem 3rem;
 }
+
+@media(max-width: 768px){
+  .buttonProp{
+    padding: 16px 30px;
+}
+.learnMore{
+  font-size: 14px
+}
+}
 @media (max-width:1299px) {
     .reSizePadding{
         padding: 0;

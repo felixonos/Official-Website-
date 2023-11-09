@@ -2,15 +2,15 @@
 export const Data = [
  {
     id:1,
-    name:"Babcock University",
-    imgSrc:"/assets/images/students/student_uni_logo1.svg",
+    name:"Nexford University",
+    imgSrc:"/assets/images/students/nextfords.svg",
     btn:"Apply Now"
     
  },
  {
     id:2,
-    name:"Afe Babalola University",
-    imgSrc:"/assets/images/students/student_uni_logo2.svg",
+    name:"Utiva",
+    imgSrc:"/assets/images/students/utiva.svg",
     btn:"Apply Now"
     
  },
@@ -40,6 +40,20 @@ export const Data = [
     id:6,
     name:"Bowen University",
     imgSrc:"/assets/images/students/student_uni_logo6.svg",
+    btn:"Apply Now"
+    
+ },
+ {
+    id:7,
+    name:"Babcock University",
+    imgSrc:"/assets/images/students/student_uni_logo1.svg",
+    btn:"Apply Now"
+    
+ },
+ {
+    id:8,
+    name:"Afe Babalola University",
+    imgSrc:"/assets/images/students/student_uni_logo2.svg",
     btn:"Apply Now"
     
  }

@@ -9,7 +9,7 @@ export const Data = [
  },
  {
     id:2,
-    name:"Utiva",
+    name:"Utiva University",
     imgSrc:"/assets/images/students/utiva.svg",
     btn:"Apply Now"
     

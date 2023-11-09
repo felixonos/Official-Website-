@@ -83,6 +83,10 @@ background-clip: text;
     background: var(--penaid-grey-g-30, #EFEFEE);
 }
 
+@media (max-width: 991px) {
+
+
+}
 @media (max-width: 768px) {
    .pWidth{
     width: 90%
@@ -91,8 +95,12 @@ background-clip: text;
     margin-bottom: 71px
 }
 .pensionHeroSection{
-    margin-top: 50px
+    margin-top: 50px;
+    margin-bottom: 102px
     
+}
+.buttonProp{
+    margin-bottom: 65px
 }
 }
 
@@ -116,7 +124,7 @@ background-clip: text;
     height: 2rem
 }
 .pensionHeroContentLeft{
-    margin-top: 4.45rem;
+    /* margin-top: 4.45rem; */
 }
 .fontProps{
     font-size: 1.75rem;

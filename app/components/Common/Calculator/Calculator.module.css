@@ -5,6 +5,10 @@
     font-weight: 500;
     line-height: normal;  
 }
+.checkStyle:checked{
+    background-color: #FFA500;
+    border-color: #FFA500;
+}
 .calDetailsLgTxt{
     font-size: 64px;
     line-height: 64px;

@@ -61,6 +61,10 @@
     border: 1px solid  #EFEFEE;
     background:  #F7F7F7; 
 }
+.formInput:focus{
+   outline: none; 
+   border-color: #FFA500;
+}
 .calculatorCard{
     margin-top: 103px !important;
     background: #F7F7F7;  

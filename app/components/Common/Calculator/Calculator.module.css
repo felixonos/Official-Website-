@@ -92,6 +92,9 @@
         position: relative;
         top: -0.1rem;
     }
+      .calPaddingMobile{
+        margin-top: 60px; 
+        }
 }
 @media (min-width:768px) {
     .smallScreenSection {

@@ -23,12 +23,16 @@
 
 @media(max-width: 768px){
   .buttonProp{
-    padding: 16px 30px;
+    padding: 12px 15px;
 }
 .learnMore{
   font-size: 14px
 }
+.h6list{
+  font-size: 12px
 }
+}
+
 @media (max-width:1299px) {
     .reSizePadding{
         padding: 0;
@@ -39,6 +43,7 @@
     line-height: 0;
    }
   }
+  
 @media (min-width: 770px) and (max-width: 991px) {
   .flexVertical {
     display: flex;
@@ -48,7 +53,7 @@
 
 @media (max-width:451px) {
   .textWidth60{
-    font-size: 1.22rem;
+    font-size: 20px;
   }
   .list{
     font-size: 12px

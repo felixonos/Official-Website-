@@ -83,7 +83,7 @@ background-clip: text;
     background: var(--penaid-grey-g-30, #EFEFEE);
 }
 
-@media (max-width: 991px) {
+@media (max-width: 363px) {
 
 
 }
@@ -150,9 +150,17 @@ background-clip: text;
     margin-bottom: 0px
 }
 }
-@media screen and (min-width: 1325px) and (max-width: 1325px) {
+@media screen and (min-width: 1320px) and (max-width: 1331px) {
     .textColorGradient{
         display: inline-block;
-        width: max-content
+        font-size: 2.7rem;
+    }
+}
+@media screen and (max-width: 412px){
+    .textColorGradient{
+        font-size: 1.5rem;
+    }
+    .greenImageCurve{
+    right: 2px;
     }
 }

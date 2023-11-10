@@ -44,7 +44,7 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>No collateral required whatsoever</h6>
+                <h6 className={style.h6list}>No collateral required whatsoever</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 {" "}
@@ -53,7 +53,7 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>
+                <h6 className={style.h6list}>
                   Amazing support staff ready to answer all of your questions
                 </h6>
               </ListGroup.Item>
@@ -64,7 +64,7 @@ const PensionLoanRequirement = () => {
                   alt=""
                 />
 
-                <h6>Smooth and without unnecessary stress</h6>
+                <h6 className={style.h6list}>Smooth and without unnecessary stress</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 <img
@@ -72,7 +72,7 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>Sign-up to credit alert takes only 7 working days</h6>
+                <h6 className={style.h6list}>Sign-up to credit alert takes only 7 working days</h6>
               </ListGroup.Item>
             </ListGroup>
 

@@ -23,7 +23,7 @@
 
 @media(max-width: 768px){
   .buttonProp{
-    padding: 12px 15px;
+    padding: 12px;
 }
 .learnMore{
   font-size: 14px

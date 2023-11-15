@@ -3,21 +3,21 @@ export const Data = [
  {
     id:1,
     name:"Nexford University",
-    imgSrc:"/assets/images/students/nextfords.svg",
+    imgSrc:"/assets/images/students/nexfordNew.svg",
     btn:"Apply Now"
     
  },
  {
     id:2,
     name:"Utiva University",
-    imgSrc:"/assets/images/students/utiva.svg",
+    imgSrc:"/assets/images/students/utivaNew.svg",
     btn:"Apply Now"
     
  },
  {
     id:3,
     name:"Caritas University ",
-    imgSrc:"/assets/images/students/student_uni_logo3.svg",
+    imgSrc:"/assets/images/students/otherUni.svg",
     btn:"Apply Now"
     
  },

@@ -73,16 +73,14 @@ function LoanCalculator() {
                 <h2
                   className={`${styles.calDetailsLgTxt} text-md text-start mt-3`}
                 >
-                  We do the heavy maths for you
+                  Relax, we&rsquo;ve got the math covered.
                 </h2>
               </Col>
               <Col xs={12} md={9}>
                 <span
                   className={`${gbStyle.subtitleText} ${styles.descMobile} d-flex mt-3 text-md fw-light`}
                 >
-                  Quickly calculate how much you are able to access with our
-                  calculator. This doesn’t determine how much we give you
-                  eventually.
+                  Just tell us the numbers, and we’ll whiz it up!.
                 </span>
               </Col>
             </Row>
@@ -202,7 +200,7 @@ function LoanCalculator() {
                   </Col>
                   <Col md={3} className={styles.piechartSection}>
                     <object
-                      data="/assets/images/students/hero-pie-chart.svg"
+                      data="/assets/images/students/pieCahrtNew.svg"
                       type="image/svg+xml"
                       ref={svgRef}
                       className={`${styles.imgMobile} w-100`}

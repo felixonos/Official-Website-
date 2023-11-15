@@ -7,7 +7,13 @@
 <tspan x="80" y="123" id="amountId">₦30,000</tspan>
 </text>
 <defs>
-<linearGradient id="a" x1="69.342" y1="117.944" x2="164.601" y2="122.933" gradientUnits="userSpaceOnUse"><stop stop-color="orange"/><stop offset="1" stop-color="#53C273"/>
+<linearGradient id="paint0_linear_505_62807" x1="41.4889" y1="176.514" x2="-19.7853" y2="26.6845" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFA500"/>
+<stop offset="0.703015" stop-color="#53C273" stop-opacity="0.91"/>
+</linearGradient>
+<linearGradient id="a" x1="69.3421" y1="117.944" x2="164.601" y2="122.933" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFA500"/>
+<stop offset="1" stop-color="#53C273"/>
 </linearGradient>
 </defs>
 </svg>

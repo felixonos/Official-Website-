@@ -8,8 +8,6 @@ import gbStyle from "../../common.module.css";
 
 function PartnerSection() {
   const [universities, setUniversities] = useState(UniversityList);
-  const [showAll, setShowAll] = useState(false);
-
 
   const filterUniversity = (universityName: any) => {
     if (!universityName) {
@@ -26,10 +24,7 @@ function PartnerSection() {
     }
   };
 
-  const showAllUniversities = () => {
-    console.log("showAll",showAll);
-    setShowAll(!showAll);
-  }
+  
 
   return (
     <>
@@ -64,20 +59,7 @@ function PartnerSection() {
             </form>
           </Col>
         </Row>
-        <Universities item={universities} showAll={showAll} />
-           <Row className={`${styles.bottomSection} text-center justify-content-center`}>
-            <Col xs={10} md={5} className="d-flex text-center  justify-content-center">
-              <button onClick={showAllUniversities} className={`${gbStyle.primaryButtonGradient} ${styles.btnMobileView}  penButton justify-content-center w-100`}>
-                  See all institutions
-                  <img
-                    src="/assets/images/students/ion_arrow-forward.svg"
-                    className={styles.iconMobile}
-                    alt=""
-                   />
-
-              </button>
-            </Col>
-           </Row>
+        <Universities item={universities} />
       </Container>
     </>
   );

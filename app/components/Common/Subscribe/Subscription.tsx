@@ -10,15 +10,14 @@ function Subscription() {
         <Row className="text-center justify-content-center">
           <Col xs={10} md={5}>
             <span className={`${styles.sectionTitle}`}>
-              Never miss an update from us!
+              Become our PenPal today!
             </span>
           </Col>
         </Row>
         <Row className="text-center justify-content-center">
           <Col xs={11} md={4} className="mt-3">
             <h4 className={styles.smFontSize}>
-              Subscribe to our newsletter to get occasional emails from us about
-              our new offerings.
+            We want to write you about all the plans we have for you!
             </h4>
           </Col>
         </Row>

@@ -18,6 +18,18 @@
   gap:10px;
 }
 
+h2 em.edu::before{
+  /* content: 'a';
+  position: absolute;
+  color: white; */
+  width: 240px;
+  /* background: url(/_next/static/media/signature.8e1312ee.svg) no-repeat; */
+  /* background-position: bottom center; */
+}
+
+
+
+
 @media (max-width: 768px){
   .greenStudent{
     background-position-y: 108%;
@@ -39,5 +51,12 @@
   .btnlayer{
     gap: 10px;
   }
+  h2 em.edu:before {
+    width: 100px;
+    background-size: 100px;
+    background-position-x: -10px;
+    background-position-y: 20px;
+  }
+
 
 }

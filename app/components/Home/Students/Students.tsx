@@ -54,7 +54,7 @@ const Students = () => {
           <Col xs={12} className="text-center">
             <h2>
 
-              Unlock the value of your <em>education.</em> Get affordable loans
+              Unlock the value of your <em className={style.edu}>education.</em> Get affordable loans
               to accelerate your dreams.
             </h2>
           </Col>

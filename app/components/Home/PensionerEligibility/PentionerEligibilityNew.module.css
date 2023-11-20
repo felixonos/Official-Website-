@@ -42,4 +42,11 @@
 	.imgSize{
 		width: 20%;
 	}
+
+  h2 em.hid .typeTwo:before {
+    width: 50px;
+    background-size: 90px;
+    background-position-y: 5px;
+    /* margin-top: 9px; */
+}
 }

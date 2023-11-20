@@ -25,7 +25,7 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                     <h4 className={`${fontStyle} faqSubTitle`}>We have answered any questions that you may have. If there are more, Please reach out to us.</h4>
                 </Col>
           </Row>
-          <img src="/assets/images/faq/faq-wavy.svg" className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/> 
+          <img src="/assets/images/faq/faq-wavy.svg" className={`${customRight} position-absolute d-none d-md-block`} alt="wave icon"/>
         </div>
         )
        }
@@ -41,13 +41,13 @@ const FaqBlock = ({ showTabs = true, showHeader = true, showFooter = true }) => 
                   >
                     <Tab eventKey="pensioners" title={
                     <>
-                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? "/assets/images/faq/mobileuser-active.svg" : "/assets/images/faq/user-not-active.svg" } alt="pensioners"/> 
-                      <img className="d-none d-md-block" src={activeTab === 'pensioners'? "/assets/images/faq/user-active.svg": "/assets/images/faq/user-not-active.svg" } alt="pensioners"/> Pensioner
+                      <img  className="d-block d-md-none" src={activeTab === 'pensioners'? "/public/assets/images/faq/mobileuser-active.svg" : "/assets/images/faq/user-not-active.svg" } alt="pensioners"/>
+                      <img className="d-none d-md-block" src={activeTab === 'pensioners'? "/public/assets/images/faq/user-active.svg": "/assets/images/faq/user-not-active.svg" } alt="pensioners"/> Pensioner
                     </>
                   }></Tab>
                 <Tab eventKey="students" title={<>
-                  <img className="d-block d-md-none" src={activeTab === 'students' ? "/assets/images/faq/mobilegraduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
-                  <img  className="d-none d-md-block" src={activeTab === 'students' ? "/assets/images/faq/graduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
+                  <img className="d-block d-md-none" src={activeTab === 'students' ? "/public/assets/images/faq/mobilegraduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
+                  <img  className="d-none d-md-block" src={activeTab === 'students' ? "/public/assets/images/faq/graduation-cap-active.svg" : "/assets/images/faq/graduation-cap-not-active.svg"} alt="students" />
                   Students</>}></Tab>
                 </Tabs>
             </div>

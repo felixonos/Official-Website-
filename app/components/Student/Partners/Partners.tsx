@@ -24,6 +24,8 @@ function PartnerSection() {
     }
   };
 
+  
+
   return (
     <>
       <Container className={styles.ourPartnerContainer}>
@@ -58,18 +60,6 @@ function PartnerSection() {
           </Col>
         </Row>
         <Universities item={universities} />
-           <Row className={`${styles.bottomSection} text-center justify-content-center`}>
-            <Col xs={10} md={5} className="d-flex text-center  justify-content-center">
-              <button className={`${gbStyle.primaryButtonGradient} ${styles.btnMobileView}  penButton justify-content-center w-100`}>
-                  See all institutions
-                  <img
-                    src="/assets/images/students/ion_arrow-forward.svg"
-                    className={styles.iconMobile}
-                    alt=""
-                   />
-              </button>
-            </Col>
-           </Row>
       </Container>
     </>
   );

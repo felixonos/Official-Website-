@@ -73,6 +73,7 @@
    
 .borderContainer{
   width: 60%;
+  font-size: 14px
 }
 }
 @media (max-width:425px) {

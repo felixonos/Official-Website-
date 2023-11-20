@@ -14,10 +14,10 @@ function OurMission() {
             </Row>
             <Row className="d-flex text-center justify-content-center">
                  <Col xs={12} md={8}>
-                    <h2 className={`${styles.headerTxt} mt-3 mb-2`}>Where we are going</h2>
+                    <h2 className={`${styles.headerTxt} mt-3 mb-4`}>Where we are going</h2>
                 </Col>
             </Row>
-            <Row className="text-center mt-md-5 mb-md-5  pb-5 justify-content-center">
+            <Row className="text-center  mb-md-5  pb-5 justify-content-center">
                 <Col xs={12} md={6} className="d-flex justify-content-center gap-4">
                     <img src="/assets/images/aboutus/aboutusIcon1.svg" alt=""/>
                     <img src="/assets/images/aboutus/aboutusIcon2.svg" alt=""/>

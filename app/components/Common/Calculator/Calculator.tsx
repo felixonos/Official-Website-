@@ -73,16 +73,14 @@ function LoanCalculator() {
                 <h2
                   className={`${styles.calDetailsLgTxt} text-md text-start mt-3`}
                 >
-                  We do the heavy maths for you
+                  Relax, we&rsquo;ve got the math covered.
                 </h2>
               </Col>
               <Col xs={12} md={9}>
                 <span
                   className={`${gbStyle.subtitleText} ${styles.descMobile} d-flex mt-3 text-md fw-light`}
                 >
-                  Quickly calculate how much you are able to access with our
-                  calculator. This doesn’t determine how much we give you
-                  eventually.
+                  Just tell us the numbers, and we’ll whiz it up!.
                 </span>
               </Col>
             </Row>
@@ -112,10 +110,11 @@ function LoanCalculator() {
                     <ul>
                       <li className={`${styles.listItemSection} list-group-item`}>
                         <input
-                          className="form-check-input me-1 "
+                          className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          value="radio1"
                           id="radio1" 
+                          name="radio1"
                           aria-label="..."
                         />
                         <span
@@ -126,9 +125,10 @@ function LoanCalculator() {
                       </li>
                       <li className="list-group-item">
                         <input
-                          className="form-check-input me-1"
+                          className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
-                          value=""
+                          value="radio2"
+                          name="radio1"
                           id="radio2" 
                           aria-label="..."
                         />
@@ -200,7 +200,7 @@ function LoanCalculator() {
                   </Col>
                   <Col md={3} className={styles.piechartSection}>
                     <object
-                      data="/assets/images/students/hero-pie-chart.svg"
+                      data="/assets/images/students/pieCahrtNew.svg"
                       type="image/svg+xml"
                       ref={svgRef}
                       className={`${styles.imgMobile} w-100`}
@@ -237,9 +237,10 @@ function LoanCalculator() {
                   <ul>
                     <li className="list-group-item">
                       <input
-                        className="form-check-input me-1"
+                        className={`${styles.checkStyle} form-check-input me-1`}
                         type="radio"
                         value=""
+                        name="radio1"
                         aria-label="..."
                       />
                       <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>
@@ -248,9 +249,10 @@ function LoanCalculator() {
                     </li>
                     <li className="list-group-item">
                       <input
-                        className="form-check-input me-1"
+                        className={`${styles.checkStyle} form-check-input me-1`}
                         type="radio"
                         value=""
+                        name="radio1"
                         aria-label="..."
                       />
                       <span className={`${gbStyle.fontSixTeen} fw-light ms-2`}>
@@ -281,7 +283,7 @@ function LoanCalculator() {
                         Get Started
                        <img
                           src="/assets/images/students/ion_arrow-forward.svg"
-                          className="mt-1"
+                          className={`${styles.btnIcon} mt-1`}
                           alt=""
                           />
                     </button>

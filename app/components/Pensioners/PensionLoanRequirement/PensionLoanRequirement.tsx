@@ -33,9 +33,9 @@ const PensionLoanRequirement = () => {
         </Col>
         
           <Col xs={12} md={5}
-            className={`${gbStyle.listContainer} ${gbStyle.listContent} bg-transparent`}
+            className={`${gbStyle.listContainer} ${gbStyle.listContent} ${style.mobilelistContent} bg-transparent`}
           >
-            <h3 className='textWidth60'>Access pension loans with ease</h3>
+            <h3 className={`${style.textWidth60} textWidth60`}>Access pension loans with ease</h3>
 
             <ListGroup variant="flush" style={listGroupStyle}>
               <ListGroup.Item style={listGroupItemStyle}>
@@ -44,7 +44,7 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>No collateral required whatsoever</h6>
+                <h6 className={style.h6list}>No collateral required whatsoever</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 {" "}
@@ -53,7 +53,7 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>
+                <h6 className={style.h6list}>
                   Amazing support staff ready to answer all of your questions
                 </h6>
               </ListGroup.Item>
@@ -64,7 +64,7 @@ const PensionLoanRequirement = () => {
                   alt=""
                 />
 
-                <h6>Smooth and without unnecessary stress</h6>
+                <h6 className={style.h6list}>Smooth and without unnecessary stress</h6>
               </ListGroup.Item>
               <ListGroup.Item style={listGroupItemStyle}>
                 <img
@@ -72,15 +72,15 @@ const PensionLoanRequirement = () => {
                   src="/assets/images/common/tick-circle-solid.svg"
                   alt=""
                 />
-                <h6>Sign-up to credit alert takes only 7 working days</h6>
+                <h6 className={style.h6list}>Sign-up to credit alert takes only 7 working days</h6>
               </ListGroup.Item>
             </ListGroup>
 
-            <div className='d-flex justify-content-start gap-3 mt-4'>
-                  <button className={`${gbStyle.primaryButtonGradient} penButton`}>
+            <div className={`d-flex justify-content-start gap-3 mt-4 ${style.flexVertical}`}>
+                  <button className={`${gbStyle.primaryButtonGradient} penButton fontWeight ${style.buttonProp} `}>
                     Get a Loan in less than 5 minutes
                   </button>
-                  <a href="#" className="text-center align-self-center textColor1">
+                  <a href="#" className={`text-center align-self-center textColor1 ${style.learnMore}`}>
                    Learn More
                     <img src="/assets/images/common/green-arrow-forward.svg"style={{paddingLeft:'6px'}}  alt="" />
                   </a>

@@ -6,6 +6,16 @@
   border-radius: 40px;
   border: 1px solid  #CCCCCB; 
 }
+.buttonElementMargin{
+  margin: 8px 13px;
+}
+.logCardStyle{
+  width: 310px;
+  margin-bottom: 80px;
+  border-radius: 16px;
+  border: 1px solid var(--penaid-grey-g-30, #EFEFEE);
+  background: var(--penaid-grey-g-0, #FFF);
+}
 .listUniSection{
   margin-top: 60px;
   margin-bottom: 88px;
@@ -78,6 +88,12 @@
     font-style: normal;
     font-weight: 700;
     line-height: 32px;
+  }
+  .mobileSize{
+    width:100% !important;
+  }
+  .iconMobile{
+    position: relative;
   }
   .listUniSection{
     margin-top: 32px;

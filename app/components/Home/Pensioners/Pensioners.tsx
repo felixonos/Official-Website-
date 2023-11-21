@@ -27,7 +27,7 @@ const Pensioners = () => {
     <Container style={{marginTop: '115px'}}>
       <Row className={`${style.header}  d-flex flex-column align-items-center justify-content-center mt-4`}>
       <Row>
-        <Col xs={10} md={10} className="d-flex justify-content-end top-3 position-absolute">
+        <Col xs={10} md={11} className="d-flex justify-content-end top-3 position-absolute">
         <img src="/assets/images/common/SmallPensionStar.svg" alt="" className={style.d6} />
         </Col>
       </Row>
@@ -36,11 +36,12 @@ const Pensioners = () => {
           <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PADI</p>
         </Col>
 
-      <Row className='mt-4 d-flex'>
-        <Col xs={2} md={1} className={`${style.r3} d-flex justify-content-start top-5`}>
+      <Row className='mt-4 d-flex justify-content-center'>
+        {/* <Col xs={2} md={1} className={`${style.r3} d-flex justify-content-start top-5`}>
         <img src="/assets/images/common/pensionStar.svg" alt=""  className={style.imgStar} />
-        </Col>
+        </Col> */}
         {/* <div className='d-flex justify-content-center'> */}
+
         <Col xs={12} md={6} className="text-center d-flex justify-content-center">
           <h2 className={style.h2head}>
             Choose <em className={style.padi}>Padi</em> for an Empowered Retirement Journey

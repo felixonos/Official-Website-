@@ -24,15 +24,15 @@ const PenPay = () => {
           </Row>
 
           <Col xs={12} md={6} className="d-flex justify-content-center">
-            <div className={style.cont}>
+            <div className={style.desktopView}>
             <img src="/assets/images/common/PenpayImage.svg" alt=""  style={{width:'100%'}}/>
 
             </div>
           </Col>
 
-          <Col xs={12} md={6} className="d-flex justify-content-center">
+          <Col xs={12} md={6} className="d-flex justify-content-center mb-4">
             <Col xs={12} md={10} className={style.BannerRight}>
-              <Col xs={12} className="mb-4">
+              <Col xs={12} className={`${style.penpay} mb-4`}>
                 <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>PENPAY</p>
               </Col>
 
@@ -50,6 +50,15 @@ const PenPay = () => {
 
               </div>
             </Col>
+          </Col>
+
+
+          {/* mobile rendering */}
+          <Col xs={12} md={6} className="d-flex justify-content-center">
+            <div className={style.mobileView}>
+            <img src="/assets/images/common/PENPAYIMGMobile.svg" alt=""  style={{width:'100%'}}/>
+
+            </div>
           </Col>
         </Row>
       </Container>

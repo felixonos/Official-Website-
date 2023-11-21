@@ -46,10 +46,6 @@ const PensionVideo = () => {
         </Col>
 
         <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
-            <Col className={style.curveArrowCont}>
-            <img className={`${style.curveArrow} d-flex  d-none d-md-flex`} src="/assets/images/common/curveArrow.svg" ></img>
-
-            </Col>
           <div className='d-flex justify-content-between'>
 
           <p className={style.homeChip}>
@@ -91,8 +87,6 @@ const PensionVideo = () => {
               </Col>
 
           </Row>
-
-
         </Col>
 
 

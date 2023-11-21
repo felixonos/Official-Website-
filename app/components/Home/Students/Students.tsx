@@ -74,6 +74,8 @@ const Students = () => {
           </Row>
         </Row>
 
+
+
         {/* image section and Text */}
         <Row className="Justify-content-between gap-2">
           <Col xs={12} md={5}

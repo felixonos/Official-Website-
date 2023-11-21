@@ -19,17 +19,17 @@
 }
 
 h2 em.edu::before{
-  /* content: 'a';
+  background: url("/assets/images/common/VectorStroke.svg") no-repeat;
+  width: 200px;
   position: absolute;
-  color: white; */
-  /* width: 240px; */
-  /* background: url(/_next/static/media/signature.8e1312ee.svg) no-repeat; */
-  /* background-position: bottom center; */
-  width: 100px;
-  background-size: 100px;
+  background-size: 200px;
+  top: 80%;
+  left: 50%;
+  transform: translateX(-50%);
   background-position-x: -10px;
   background-position-y: 20px;
 }
+
 
 
 
@@ -55,12 +55,15 @@ h2 em.edu::before{
   .btnlayer{
     gap: 10px;
   }
-  h2 em.edu:before {
-    width: 100px;
-    background-size: 100px;
-    background-position-x: -10px;
-    background-position-y: 20px;
-  }
 
+
+  h2 em.edu::before{
+    width: 100px;
+    position: absolute;
+    background-size: 100%;
+    top: 73%;
+    left: 57%;
+    transform: translateX(-50%);
+}
 
 }

@@ -55,9 +55,7 @@ background: var(--penaid-grey-g-30, #EFEFEE);
     transform: rotateY(187deg);
 }
 
-.curveArrowCont{
 
-}
 
 .float{
     display: flex;

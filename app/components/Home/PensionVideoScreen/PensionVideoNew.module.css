@@ -51,13 +51,11 @@ background: var(--penaid-grey-g-30, #EFEFEE);
 
 }
 
-
-.easy{
-    background: linear-gradient(91deg, #CF8908 47.51%, #53C273 72.61%);
-    background-clip: text;
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
+.curveArrow{
+    transform: rotateY(187deg);
 }
+
+
 
 .float{
     display: flex;
@@ -105,6 +103,13 @@ background: var(--penaid-grey-g-30, #EFEFEE);
        }
     }
 
+    .headlineSub{
+    background: linear-gradient(92deg, #FFA500 0.75%, rgba(83, 194, 115, 0.91) 23.37%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+    }
+
 
     @media (max-width: 414px) {
         .newChip{
@@ -127,3 +132,17 @@ background: var(--penaid-grey-g-30, #EFEFEE);
             color: white; */
         }
     }
+
+
+    @media (min-width: 768px) {
+        .mobileView {
+          display: none;
+        }
+      }
+
+      /* Styles specific to mobile view */
+      @media (max-width: 767px) {
+        .desktopView{
+          display: none;
+        }
+      }

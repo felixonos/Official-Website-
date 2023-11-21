@@ -5,6 +5,13 @@
 .btnlayer{
   gap:10px;
 }
+h2 em.hiden.typeTwo::before {
+  /* background: url(/_next/static/media/colorSignature.4d5d2280.svg) no-repeat; */
+  /* background-position: center; */
+  /* margin-left: -0.625rem; */
+  width: 160px;
+  /* margin-top: 0.5625rem; */
+}
 
 @media (max-width: 768px){
   .greenStudent{
@@ -33,4 +40,10 @@
 	.imgSize{
 		width: 20%;
 	}
+
+h2 em.hid::before{
+  margin-top: 9px;
+  background-size: 70px;
+  background-position-y: 5px;
+}
 }

@@ -15,6 +15,7 @@
   gap:10px;
 }
 
+
 @media (max-width: 768px){
   .greenStudent{
     padding:0px;
@@ -42,4 +43,10 @@
 	.imgSize{
 		width: 20%;
 	}
+
+  h2 em.hid::before{
+    margin-top: 9px;
+    background-size: 70px;
+    background-position-y: 5px;
+}
 }

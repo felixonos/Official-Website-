@@ -1,6 +1,7 @@
 .striker {
     position: relative;
     display: inline-block;
+    color: var(--penaid-green-g-300)
 }
 
 .striker::before {
@@ -8,7 +9,7 @@
     position: absolute;
     bottom: -5px;
     left: 0;
-    width: 170px;
+    width: 90px;
     height: 20px;
     background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
     background-position: bottom center;

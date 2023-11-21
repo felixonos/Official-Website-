@@ -7,7 +7,7 @@
   
   .headerNavLink:hover,
   .headerNavLink.active {
-    color: var(--penaid-orange-o-300);
+    color: var(--penaid-green-g-300);
   }
   
   .logoSize {

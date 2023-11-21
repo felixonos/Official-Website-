@@ -38,7 +38,7 @@ const Students = () => {
 
           <Col xs={12} className="text-center">
             <p className={`${gbStyle.titleChip} ${gbStyle.orange} `}>
-              STUDENTS
+              PEN
             </p>
           </Col>
         </Row>
@@ -50,12 +50,10 @@ const Students = () => {
 
         </Row>
 
-          <Row>
-          <Col xs={12} className="text-center">
+          <Row className='justify-content-center'>
+          <Col xs={12} md={10} className="text-center">
             <h2>
-
-              Unlock the value of your <em className={style.edu}>education.</em> Get affordable loans
-              to accelerate your dreams.
+            Finance the next chapter, write your own  <em className={style.edu}>success story.</em>
             </h2>
           </Col>
           {/* style={{
@@ -81,7 +79,7 @@ const Students = () => {
           <Col xs={12} md={5}
             className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
           >
-            <h3 className={style.h3head}> Your dreams are valid. Let’s make them come true! 👨🏽‍🎓</h3>
+            <h3 className={style.h3head}>Before we finance the next chapter, we need these from you:</h3>
 
             <ListGroup variant="flush" style={listGroupStyle}>
               <ListGroup.Item style={listGroupItemStyle}>

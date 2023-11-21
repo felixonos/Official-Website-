@@ -15,6 +15,7 @@
   gap:10px;
 }
 
+
 @media (max-width: 768px){
   .greenStudent{
     padding:0px;
@@ -43,10 +44,9 @@
 		width: 20%;
 	}
 
-  h2 em.hid .typeTwo:before {
-    width: 50px;
-    background-size: 90px;
+  h2 em.hid::before{
+    margin-top: 9px;
+    background-size: 70px;
     background-position-y: 5px;
-    /* margin-top: 9px; */
 }
 }

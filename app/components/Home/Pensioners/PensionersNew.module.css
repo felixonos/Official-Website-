@@ -3,7 +3,11 @@
   /* .P5{
     font-size: 12px;
   } */
-
+.getStart{
+  font-size: 24px;
+/* font-style: normal; */
+font-weight: 700;
+}
 
 .h2head{
   font-size: 40px;
@@ -59,6 +63,18 @@
   gap:10px;
 }
 
+h2 em.padi:before{
+  width: 2.75rem;
+  /* margin-top: 0.4375rem; */
+  background-size: 100%;
+  background-position-y: 18px;
+}
+.getStart{
+  display: none;
+}
+.penBtn{
+  padding: 10px;
+}
+
   }
 
- 

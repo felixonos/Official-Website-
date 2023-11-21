@@ -1,0 +1,98 @@
+
+
+.BannerRight {
+  /* padding-block: 1.5rem; */
+  align-self: center;
+  /* background: var(--penaid-grey-g-0, #fff); */
+  gap: 16px;
+  display: grid;
+
+}
+
+.h2head{
+  font-size: 34px;
+  line-height: 3.5rem;
+  text-align: start;
+}
+
+
+
+/* .cont{
+  width:
+  633.66px;
+} */
+
+.block{
+  display: grid;
+  gap: 32px;
+}
+
+.txt{
+  color: var(--penaid-grey-g-700, #494846);
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 42px; /* 210% */
+}
+
+h2 em.pen:before{
+  background-position: bottom center;
+  background-size: 100%;
+  background-position-x: left;
+  background-position-y: 50px;
+  width: 70px;
+
+}
+
+@media (max-width: 768px) {
+  .h2head{
+    font-size: 20px;
+    line-height: 32px;
+    text-align: center;
+  }
+  .display{
+    display: none;
+  }
+  .padi{
+    justify-content: center;
+    display: flex;
+  }
+
+  h2 em.pen:before{
+    background-position: bottom center;
+    background-size: 70%;
+    background-position-x: left;
+    background-position-y: 23px;
+    width: 70px;
+
+  }
+
+  .block{
+    display: grid;
+    gap: 26px;
+  }
+
+  .txt{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 39px;
+    margin-bottom: 40px;
+  }
+
+  }
+
+
+
+
+@media (min-width: 768px) {
+  .mobileView {
+    display: none;
+  }
+}
+
+/* Styles specific to mobile view */
+@media (max-width: 767px) {
+  .desktopView{
+    display: none;
+  }
+}

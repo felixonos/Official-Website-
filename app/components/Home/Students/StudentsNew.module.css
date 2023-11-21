@@ -22,9 +22,13 @@ h2 em.edu::before{
   /* content: 'a';
   position: absolute;
   color: white; */
-  width: 240px;
+  /* width: 240px; */
   /* background: url(/_next/static/media/signature.8e1312ee.svg) no-repeat; */
   /* background-position: bottom center; */
+  width: 100px;
+  background-size: 100px;
+  background-position-x: -10px;
+  background-position-y: 20px;
 }
 
 

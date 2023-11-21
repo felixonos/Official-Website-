@@ -7,7 +7,7 @@ import { usePathname } from 'next/navigation'
 import './Header.css'
 import gbStyle from '../common.module.css'
 import { Container } from 'react-bootstrap'
-const {loginBtn,  active, icon, mobile, list, nav, link, navbar} = styles
+const {loginBtn, signUpBtn, active, icon, mobile, list, nav, link, navbar} = styles
 
 
 const Header = () => {
@@ -26,11 +26,11 @@ const Header = () => {
   console.log(navbarClass, 'navbarClass');
 
   const links = [
-    { path: '/students', label: 'Students' },
-    { path: '/pensioners', label: 'Pensioners' },
+    { path: '/pensioners', label: 'Padi' },
+    { path: '/students', label: 'Penpay' },
     { path: '/about', label: 'About Us' },
     { path: '/faq', label: 'FAQ' },
-    { path: '/contact', label: 'Contact Us' },
+    { path: '', label: 'Blog' },
   ];
 
   return (
@@ -38,10 +38,10 @@ const Header = () => {
   <header>
     <Container>
       <nav className={nav}>
-        <Link  href='/'>
-          <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
-        </Link>
-        <div>
+        <div className='d-flex justify-content-equally'>
+          <Link  href='/'>
+            <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
+          </Link>
           <ul className={navbarClass}>
             {links.map(({ path, label }) => (
               <li className={list} key={path}>
@@ -53,13 +53,17 @@ const Header = () => {
                 </Link>
               </li>
             ))}
-            <li className={list}>
-              <button className={loginBtn} onClick={redirect}>
-                Login
-              </button>
-            </li>
           </ul>
         </div>
+        <div className='d-flex gap-4'>
+               <button className={loginBtn} onClick={redirect}>
+                Login
+              </button>
+               <button className={signUpBtn} onClick={redirect}>
+                Sign Up
+              </button>
+        </div>
+     
         <div className={mobile} onClick={toggleMenu}>
           {menuOpen ? (
             <img className={icon} src="/assets/images/common/cancel.svg" alt="Cancel" />

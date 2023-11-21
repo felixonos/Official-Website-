@@ -24,7 +24,7 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
             <div className="text-center">
                 <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>PENSIONERS</div>
                 <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
-                   Experience retirement on your terms. Get <span className={`striker ${commonStyle.strokeTypeA}`}>pension</span>  loans that empower you.
+                Choose <span className={`striker`}>Padi</span>  for an Empowered Retirement Journey
                 </h2>
                 
             </div>

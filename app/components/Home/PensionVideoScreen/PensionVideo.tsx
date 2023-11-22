@@ -4,21 +4,8 @@ import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
 
-
-
-// const convertYouTubeUrl = (url:any) => {
-//   if (!url || typeof url !== 'string') return null;
-//   const videoId = url.split('v=')[1]?.split('&')[0];
-//   if (!videoId) return null;
-//   return `https://www.instagram.com/reel/CkxgzVrj56F/ `;
-// };
-
-
-
-
-
 const PensionVideo = () => {
-  const processedVideoSrc = "https://www.youtube.com/embed/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D"
+  const processedVideoSrc = "https://www.youtube.com/embed/E0Nxr9U9SFM"
 
   return (
     <>
@@ -32,7 +19,8 @@ const PensionVideo = () => {
           <div className={style.videoLayer}>
             {/* <div >Video here</div> */}
                   <iframe
-                    // src={processedVideoSrc}
+                    style={{width:'100%', height: '100%',borderRadius: '20px'}}
+                    src={processedVideoSrc}
                     width="100%"
                     loading="lazy"
                     height="315"
@@ -96,8 +84,9 @@ const PensionVideo = () => {
          <div className={style.videoLayer2}>
           <div className={style.videoLayer}>
             {/* <div >Video here</div> */}
-                  <iframe
-                    // src={processedVideoSrc}
+            <iframe
+                    style={{width:'100%', height: '100%', borderRadius: '20px'}}
+                    src={processedVideoSrc}
                     width="100%"
                     loading="lazy"
                     height="315"

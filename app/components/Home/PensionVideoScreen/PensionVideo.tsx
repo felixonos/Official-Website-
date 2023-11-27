@@ -4,56 +4,62 @@ import style  from './PensionVideoNew.module.css';
 import gbStyle  from '../../common.module.css';
 
 
-
-
-// const convertYouTubeUrl = (url:any) => {
-//   if (!url || typeof url !== 'string') return null;
-//   const videoId = url.split('v=')[1]?.split('&')[0];
-//   if (!videoId) return null;
-//   return `https://www.instagram.com/reel/CkxgzVrj56F/ `;
-// };
-
-
-
-
-
 const PensionVideo = () => {
-  const processedVideoSrc = "https://www.youtube.com/embed/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D"
+  const processedVideoSrc = "https://www.youtube.com/embed/E0Nxr9U9SFM"
 
   return (
     <>
 
       <Container >
       <Row  className={style.sectionOne}>
+
+      <Col xs={12} md={4} className="text-center">
+          <div className={style.desktopView}>
+         <div className={style.videoLayer2}>
+          <div className={style.videoLayer}>
+            {/* <div >Video here</div> */}
+                  <iframe
+                    style={{width:'100%', height: '100%',borderRadius: '20px'}}
+                    src={processedVideoSrc}
+                    width="100%"
+                    loading="lazy"
+                    height="315"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+                  />
+          </div>
+         </div>
+
+          </div>
+        </Col>
+
         <Col xs={12} md={7}  className="text-md-left mb-3 mb-md-0 mr-2">
           <div className='d-flex justify-content-between'>
 
-          <p  className={style.homeChip}>
+          <p className={style.homeChip}>
                 <span className={`${gbStyle.primaryButtonGradient} ${style.newChip}`}>New!</span> <span className={style.p1}>Get affordable loans
                 like never before! 🥳</span>
               </p>
-            <img className="d-flex  d-none d-md-flex" src="/assets/images/common/curveArrow.svg"></img>
           </div>
 
 
 
 
           <h1 className={style.headline}>
-            Turn your <em>pension </em> into
-            possibilities with customized loan solutions
+            We&apos;ve got your back, <span className={style.headlineSub}>always!</span>
+            {/* Turn your <em>pension </em> into
+            possibilities with customized loan solutions */}
           </h1>
 
           <p >
-            ​We exist to help pensioners and students turn their retirement and
-            educational dreams into reality.{" "}
-            <span className={style.easy}>It’s that easy!</span>
+           Through life&apos;s ups and downs, Penaid is the steady hand that ensures your financial well-being.
           </p>
 
 
           <Row className='d-flex gap-3 mt-4'>
             <Col xs={12} md={6}>
           <Button className={`${gbStyle.primaryButtonGradient} ${style.btnTxt} penButton penBtn22 w-100 text-center`}>
-          Get a Loan in less than 5 minutes
+          Learn more about Penaid
           </Button>
             </Col>
 
@@ -69,16 +75,18 @@ const PensionVideo = () => {
               </Col>
 
           </Row>
-
-
         </Col>
 
+
+            {/* mobile  rendering */}
         <Col xs={12} md={4} className="text-center">
+          <div className={style.mobileView}>
          <div className={style.videoLayer2}>
           <div className={style.videoLayer}>
             {/* <div >Video here</div> */}
-                  <iframe
-                    // src={processedVideoSrc}
+            <iframe
+                    style={{width:'100%', height: '100%', borderRadius: '20px'}}
+                    src={processedVideoSrc}
                     width="100%"
                     loading="lazy"
                     height="315"
@@ -87,7 +95,11 @@ const PensionVideo = () => {
                   />
           </div>
          </div>
+
+          </div>
         </Col>
+
+
       </Row>
       </Container>
 

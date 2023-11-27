@@ -10,6 +10,8 @@ import StudentEligibility from './components/Common/StudentEligibility/StudentEl
 import Students from './components/Home/Students/Students'
 import Subscribe from './components/Home/Subscribe/Subscribe'
 import Testimonials from './components/Home/Testimonials/Testimonials'
+import PenPay from './components/Home/PenPay/Penpay'
+import Padi from './components/Home/Padi/Padi'
 
 
 export default function Home() {
@@ -17,8 +19,10 @@ export default function Home() {
     <main>
       <PensionVideo/>
     <Calculator/>
+      <Padi/>
      <Pensioners/>
       <PentionerEligibility/>
+      <PenPay/>
       <Students/>
       <StudentEligibility/>
       <HowItWorks/>

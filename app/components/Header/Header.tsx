@@ -30,7 +30,7 @@ const Header = () => {
     { path: '/students', label: 'Penpay' },
     { path: '/about', label: 'About Us' },
     { path: '/faq', label: 'FAQ' },
-    { path: '', label: 'Blog' },
+    { path: '#', label: 'Blog' },
   ];
 
   return (

@@ -186,7 +186,7 @@ function LoanCalculator() {
                       >
                         <button
                           onClick={onGetStarted}
-                          className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton fontWeight`}
+                          className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
                         >
                           Get Started
                           <img
@@ -278,7 +278,7 @@ function LoanCalculator() {
                   <Col xs={12} className="mt-3 mb-3">
                     <button
                       onClick={onGetStarted}
-                      className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton fontWeight ${gbStyle.buttonProp}`}
+                      className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
                         >
                         Get Started
                        <img

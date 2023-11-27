@@ -1,13 +1,14 @@
 import React from 'react'
-import LoanCalculator from '../components/Common/Calculator/Calculator'
 import WhyChooseUs from '../components/Common/WhyChooseUs/WhyChooseUs'
 import HowItWorkSection from '../components/Common/HowItWorks/HowItWorkSection'
 import PensionerHowItWorks from '../components/Common/PensionerHowItWorks/PensionerHowItWorks'
 import PensionerSubscription from '../components/Pensioners/PensionerSubscribe/PensionerSubscription'
+import PensionerCalculator from '../components/Pensioners/PensionerCalculator/PensionerCalculator'
 import Testimonials from '../components/Home/Testimonials/Testimonials'
 import ExperienceRetirement from '../components/Pensioners/ExperienceRetirement/ExperienceRetirement'
 import PensionerHero from '../components/Pensioners/PensionerHero/PensionerHero'
 import MyPensionerEligibility from '../components/Pensioners/MyPensionerEligibility/MyPensionerEligibility'
+import PensionerWhyChooseUs from '../components/Pensioners/PensionerWhyChooseUs/PensionerWhyChooseUs'
 import PensionLoanRequirement from '../components/Pensioners/PensionLoanRequirement/PensionLoanRequirement'
 
 const Pensioners = () => {
@@ -73,9 +74,9 @@ const cardDetails = [
         videoSrc="https://www.youtube.com/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D" 
       />
       <PensionLoanRequirement/>
-       <LoanCalculator/>
+       <PensionerCalculator/>
       <PensionerHowItWorks steps={stepsData} imagePath='/assets/images/pensioners/howitworks-pensioner.svg'/>
-      <WhyChooseUs cardData={cardDetails}/>
+      <PensionerWhyChooseUs cardData={cardDetails}/>
       <MyPensionerEligibility />
       <Testimonials/>
       <PensionerSubscription/>     

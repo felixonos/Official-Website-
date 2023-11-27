@@ -57,8 +57,8 @@ const PensionVideo = () => {
 
 
           <Row className='d-flex gap-3 mt-4'>
-            <Col xs={12} md={6}>
-          <Button className={`${gbStyle.primaryButtonGradient} ${style.btnTxt} penButton penBtn22 w-100 text-center`}>
+            <Col xs={12} md={5}>
+          <Button className={`${gbStyle.primaryButtonGradient} ${style.btnTxt}  penBtn22 w-100 text-center`}>
           Learn more about Penaid
           </Button>
             </Col>

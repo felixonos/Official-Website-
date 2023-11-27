@@ -38,7 +38,7 @@ const Students = () => {
 
           <Col xs={12} className="text-center">
             <p className={`${gbStyle.titleChip} ${gbStyle.orange} `}>
-              PEN
+              PENPAY
             </p>
           </Col>
         </Row>
@@ -77,8 +77,8 @@ const Students = () => {
 
 
         {/* image section and Text */}
-        <Row className="Justify-content-between gap-2">
-          <Col xs={12} md={5}
+        <Row className="Justify-content-between gap-3">
+          <Col xs={12} md={4}
             className={`${gbStyle.listContainer} ${gbStyle.listContent}`}
           >
             <h3 className={style.h3head}>Before we finance the next chapter, we need these from you:</h3>
@@ -151,7 +151,7 @@ const Students = () => {
                 </div>
           </Col>
 
-          <Col xs={12} md={5} className="flex-grow-1">
+          <Col xs={12} md={4} className="flex-grow-1">
             {/*  */}
             <Card style={{border:'none'}}>
             <div>

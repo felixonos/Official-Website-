@@ -55,6 +55,15 @@ background: var(--penaid-grey-g-30, #EFEFEE);
     transform: rotateY(187deg);
 }
 
+.btnTxt{
+    /*display: flex;
+    */padding: 1rem 2.5625rem;
+    align-items: flex-start;
+    gap: 0.5rem;
+    border-radius: 2.5rem;
+    color: white;
+    border-style: none;
+}
 
 
 .float{

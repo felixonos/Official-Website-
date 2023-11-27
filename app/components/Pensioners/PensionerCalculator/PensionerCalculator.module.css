@@ -80,13 +80,6 @@
     color: #Fff;
 }
 
-/* .buttonProp{
-    padding: 1rem 3rem;
-    font-size: 16px;
-    background: rgb(83,194,115);
-    background: linear-gradient(90deg, rgba(83,194,115,1) 0%, rgba(152,182,69,1) 75%, rgba(255,165,0,1) 100%);
-} */
-
 @media (max-width: 768px) {
     .bigScreenSection {
       display: none; 
@@ -115,7 +108,7 @@
     .buttonSyle{
         width: 100%;
         justify-content: center;
-        font-size: 16px;
+        font-size: 14px;
         font-style: normal;
         font-weight: 500;
     }

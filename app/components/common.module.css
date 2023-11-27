@@ -249,7 +249,7 @@ line-height: 4.5rem;
 
 @media (max-width: 379px){
  .buttonProp{
-  padding: 11px;
+  /* padding: 11px; */
   font-size: 11px;
  }
 }

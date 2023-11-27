@@ -29,13 +29,13 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData}) => {
                 <div className="d-flex justify-content-end position-relative">
                   <img className="position-absolute top-5" src="/assets/images/students/studentWYCUWave.svg" alt="" />
                  </div>
-                <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>WHY CHOOSE US?</div>
+                <div className={`${commonStyle.titleChip} ${commonStyle.green} ${commonStyle.chooseUsChip}`}><span className={`${commonStyle.chooseUsChip}`}>WHY CHOOSE US?</span></div>
                 
                  <img src="/assets/images/students/studentShape.svg" alt="Burst Icon" className={`mb-3 position-absolute ${style.starSize}`} />
                 <Row className="d-flex text-center justify-content-center">
                   <Col xs={12} md={8}>
                   <h2 className={`${styles.whyChooseUs} mt-4`}>
-                    Here's why we are the ultimate choice for <span className={`${styles.stroke} ${commonStyle.strokeColor}`}>affordable</span> tuition loans
+                    Here's why we are the ultimate choice for <span className={`${styles.stroke} ${styles.greenColor}`}>affordable</span> tuition loans
                    </h2>
                   </Col>
                 </Row>

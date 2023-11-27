@@ -55,14 +55,14 @@ const Header = () => {
             ))}
           </ul>
         </div>
-        <div className='d-flex gap-4'>
+        {/* <div className='d-flex gap-4'>
                <button className={loginBtn} onClick={redirect}>
                 Login
               </button>
                <button className={signUpBtn} onClick={redirect}>
                 Sign Up
               </button>
-        </div>
+        </div> */}
      
         <div className={mobile} onClick={toggleMenu}>
           {menuOpen ? (

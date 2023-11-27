@@ -1,13 +1,13 @@
 import React from 'react'
-
 import LoanCalculator from '../components/Common/Calculator/Calculator'
 import WhyChooseUs from '../components/Common/WhyChooseUs/WhyChooseUs'
 import HowItWorkSection from '../components/Common/HowItWorks/HowItWorkSection'
-import Subscription from '../components/Common/Subscribe/Subscription'
+import PensionerHowItWorks from '../components/Common/PensionerHowItWorks/PensionerHowItWorks'
+import PensionerSubscription from '../components/Pensioners/PensionerSubscribe/PensionerSubscription'
 import Testimonials from '../components/Home/Testimonials/Testimonials'
 import ExperienceRetirement from '../components/Pensioners/ExperienceRetirement/ExperienceRetirement'
 import PensionerHero from '../components/Pensioners/PensionerHero/PensionerHero'
-import PentionerEligibility from '../components/Home/PensionerEligibility/PentionerEligibility'
+import MyPensionerEligibility from '../components/Pensioners/MyPensionerEligibility/MyPensionerEligibility'
 import PensionLoanRequirement from '../components/Pensioners/PensionLoanRequirement/PensionLoanRequirement'
 
 const Pensioners = () => {
@@ -74,11 +74,11 @@ const cardDetails = [
       />
       <PensionLoanRequirement/>
        <LoanCalculator/>
-      <HowItWorkSection steps={stepsData} imagePath='/assets/images/pensioners/howitworks-pensioner.svg'/>
+      <PensionerHowItWorks steps={stepsData} imagePath='/assets/images/pensioners/howitworks-pensioner.svg'/>
       <WhyChooseUs cardData={cardDetails}/>
-      <PentionerEligibility />
+      <MyPensionerEligibility />
       <Testimonials/>
-      <Subscription/>     
+      <PensionerSubscription/>     
     </main>
   )
 }

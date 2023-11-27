@@ -38,31 +38,46 @@ const Header = () => {
   <header>
     <Container>
       <nav className={nav}>
-        <div className='d-flex justify-content-equally'>
-          <Link  href='/'>
+        <div className='d-flex w-100'>
+          <Link  href='/' className="d-flex justify-content-center align-items-center">
             <img className={gbStyle.pointer} src="/assets/images/logo.png" width={120} alt="Penaid logo" />
           </Link>
-          <ul className={navbarClass}>
-            {links.map(({ path, label }) => (
-              <li className={list} key={path}>
-                <Link
-                  className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
-                  href={path}
-                  >
-                  {label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="d-flex justify-content-between w-100">
+                <ul className={navbarClass}>
+                  {links.map(({ path, label }) => (
+                    <li className={list} key={path}>
+                      <Link
+                        className={`headerNavLink ${pathname === `${path}/` ? 'active' : ''}`}
+                        href={path}
+                        >
+                        {label}
+                      </Link>
+                    </li>
+                  ))}
+                   <div className={`${styles.homeButtonMobile}`}>
+                    <span className={`${styles.homeButton}`}>
+                          <button className={loginBtn} onClick={redirect}>
+                            Login
+                          </button>
+                          <button className={signUpBtn} onClick={redirect}>
+                            Sign Up
+                          </button>
+                    </span>
+                </div>
+                </ul>
+                <div className={`${styles.homeButtonDesktop}`}>
+                    <span className={`${styles.homeButton}`}>
+                          <button className={loginBtn} onClick={redirect}>
+                            Login
+                          </button>
+                          <button className={signUpBtn} onClick={redirect}>
+                            Sign Up
+                          </button>
+                    </span>
+                </div>
+               
+          </div>
         </div>
-        {/* <div className='d-flex gap-4'>
-               <button className={loginBtn} onClick={redirect}>
-                Login
-              </button>
-               <button className={signUpBtn} onClick={redirect}>
-                Sign Up
-              </button>
-        </div> */}
      
         <div className={mobile} onClick={toggleMenu}>
           {menuOpen ? (

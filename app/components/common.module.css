@@ -183,6 +183,26 @@ align-items: center;
 gap: 6px;
 }
 
+.buttonProp{
+  padding: 16px 48px;
+  border-radius: 2.5rem;
+  color:white;
+  font-weight: 700;
+  border-style: none;
+  background: rgb(83,194,115);
+  background: linear-gradient(90deg, rgba(83,194,115,1) 0%, rgba(152,182,69,1) 75%, rgba(255,165,0,1) 100%);
+}
+
+.buttonProp:hover{
+background: #FFA500;
+}
+
+@media (max-width: 996px){
+  .buttonProp{
+    font-size: 14px
+  }
+}
+
 @media (max-width: 768px){
   .primaryButtonGradient{
     /* padding: 7px; */
@@ -195,6 +215,13 @@ gap: 6px;
     padding: 20px;
   }
 }
+@media (max-width: 436px){
+  .buttonProp{
+    padding: 16px
+  }
+}
+
+
 .strokeColor{
   background: linear-gradient(92deg, #FFA500 19.18%, rgba(83, 194, 115, 0.94) 51.61%);
   background-clip: text;
@@ -206,7 +233,6 @@ gap: 6px;
   font-weight: 900;
   line-height: 72px;
 }
-
 .strokeTypeA{
   background: linear-gradient(120deg, #FFA500 0.26%, rgba(83, 177, 115, 0.91) 55.09%);
   background-clip: text;
@@ -217,4 +243,32 @@ font-size: 3rem;
 font-style: normal;
 font-weight: 700;
 line-height: 4.5rem;
+}
+
+
+
+@media (max-width: 379px){
+ .buttonProp{
+  padding: 11px;
+  font-size: 11px;
+ }
+}
+
+.gradientGreen{
+  background: rgb(83,194,115);
+  background: linear-gradient(90deg, rgba(83,194,115,1) 0%, rgba(152,182,69,1) 75%, rgba(255,165,0,1) 100%);
+background-clip: text;
+-webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+ -webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+.chooseUsChip{
+  background: radial-gradient(1952.2% 100.9% at 100% 110.19%, #FFA500 0%, rgba(83, 194, 115, 0.91) 100%);
+  background-clip: text;
+-webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+ -webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
 }

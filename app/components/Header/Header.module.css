@@ -53,6 +53,16 @@ link.active {
   font-size:16px
 }
 
+.homeButton{
+    display: flex;
+    gap: 15px;
+}
+
+
+.homeButtonMobile{
+  display: none
+}
+
 @media (max-width: 991px){
       .list{
         padding-left: 20px;
@@ -97,6 +107,18 @@ link.active {
   .icon {
     height: 24px;
     cursor: pointer;
+  }
+
+  .homeButtonMobile{
+    display: block
+  }
+
+  .homeButtonDesktop{
+    display: none
+  }
+  .homeButton{
+    flex-direction: column;
+    gap: 20px;
   }
 }
 

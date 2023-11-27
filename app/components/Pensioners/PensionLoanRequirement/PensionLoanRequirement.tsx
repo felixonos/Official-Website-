@@ -33,7 +33,7 @@ const PensionLoanRequirement = () => {
         </Col>
         
           <Col xs={12} md={5}
-            className={`${gbStyle.listContainer} ${gbStyle.listContent} ${style.mobilelistContent} bg-transparent`}
+            className={`${gbStyle.listContainer} ${gbStyle.listContent} px-0 bg-transparent`}
           >
             <h3 className={`${style.textWidth60} textWidth60`}>Access pension loans with ease</h3>
 
@@ -75,9 +75,8 @@ const PensionLoanRequirement = () => {
                 <h6 className={style.h6list}>Sign-up to credit alert takes only 7 working days</h6>
               </ListGroup.Item>
             </ListGroup>
-
             <div className={`d-flex justify-content-start gap-3 mt-4 ${style.flexVertical}`}>
-                  <button className={`${gbStyle.primaryButtonGradient} penButton fontWeight ${style.buttonProp} `}>
+                  <button className={`${gbStyle.buttonProp}`}>
                     Get a Loan in less than 5 minutes
                   </button>
                   <a href="#" className={`text-center align-self-center textColor1 ${style.learnMore}`}>

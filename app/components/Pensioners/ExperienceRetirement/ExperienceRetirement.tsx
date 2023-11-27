@@ -20,9 +20,9 @@ const ExperienceRetirement: React.FC<VideoCardProps> = ({ videoSrc }) => {
   const processedVideoSrc :any= convertYouTubeUrl(videoSrc)
   return (
     <Container>
-      <Row className="justify-content-center mt-5">
+      <Row className="justify-content-center">
             <div className="text-center">
-                <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>PENSIONERS</div>
+                <div className={`${commonStyle.titleChip} ${commonStyle.green}`}><span className={`${commonStyle.gradientGreen}`}>PENSIONERS</span></div>
                 <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
                 Choose <span className={`striker`}>Padi</span>  for an Empowered Retirement Journey
                 </h2>

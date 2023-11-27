@@ -95,6 +95,13 @@
       .calPaddingMobile{
         margin-top: 60px; 
         }
+
+        .smallScreenSection {
+            display: none; 
+        }
+        .bigScreenSection{
+          display: block;  
+        }
 }
 @media (min-width:768px) {
     .smallScreenSection {
@@ -103,9 +110,6 @@
     .bigScreenSection{
       display: block;  
     }
-}
-  
-@media (max-width:768px) {
     .buttonSyle{
         width: 100%;
         justify-content: center;
@@ -144,11 +148,11 @@
         top: 15rem;
     }
     .calculatorCard{
-        background:none  
+        background:none ; 
+        margin-top: 70px;
     }
     .firstSectionMobile{
         background: #F7F7F7;  
-        padding: 35px 0;
     }
     .content{
         padding: 0px;  
@@ -156,8 +160,8 @@
     .calPaddingMobile{
         padding: 0 20px;
     }
-   
 }
+  
 @media (min-width: 765px) {
     .imgMobile{
         width: 100% !important;  

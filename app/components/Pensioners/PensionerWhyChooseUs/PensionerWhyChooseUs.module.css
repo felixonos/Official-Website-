@@ -64,6 +64,9 @@
     .starSize{
 		top: 0px;
 	}
+  .mainContent{
+    margin-top: 90px;  
+  }
 }
 
 .greenColor{

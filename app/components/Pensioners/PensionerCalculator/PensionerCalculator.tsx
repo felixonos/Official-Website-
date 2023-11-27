@@ -186,7 +186,7 @@ function PensionerCalculator() {
                       >
                         <button
                           onClick={onGetStarted}
-                          className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton fontWeight`}
+                          className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton fontWeight ${gbStyle.buttonProp}`}
                         >
                           Get Started
                           <img

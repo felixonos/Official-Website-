@@ -144,6 +144,7 @@ background-clip: text;
 
 .homeChip{
     padding: 0.75rem 1.25rem;
+    width: fit-content;
      align-items: center;
     border-radius: 32px;
     font-size: 0.875rem;
@@ -156,8 +157,8 @@ background-clip: text;
 
 .greenStar{
     position: absolute;
-    left: 420px;
     top: -40px;
+    left: 420px;
 }
 
 @media (max-width: 363px) {

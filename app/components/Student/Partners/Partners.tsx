@@ -23,21 +23,10 @@ function PartnerSection() {
         btn: "Apply Now",
       };
     });
-    // let data: any = []
-    // for (const item of resp.data.items) {
-    //   let payload = {
-    //     id: item.id,
-    //     name: item.name.includes("Penaid") ? "Other Institutions" : item.name,
-    //     imgSrc: item.logo,
-    //     btn: "Apply Now",
-    //   };
-    //   data.push(payload);
-    // }
     if (data.length > 0) {
       setUniversities(data);
     }
     setIsLoading(false)
-    console.log("universities", data);
   };
 
   useEffect(() => {

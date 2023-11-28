@@ -4,7 +4,7 @@ export const Data = [
     id:1,
     name:"Nexford University",
     imgSrc:"/assets/images/students/nexfordNew.svg",
-    btn:"Apply Now"
+    btn:"Apply Now",
     
  },
  {

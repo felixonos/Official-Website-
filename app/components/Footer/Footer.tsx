@@ -24,8 +24,8 @@ const Footer = () => {
           <Col xs={6} md={2} className="mb-3 mb-md-0  order-1 order-md-1 max-content-xs d-none d-md-block">
             <h5>Products</h5>
             <ul className="list-unstyled">
-              <li>Student Loan</li>
-              <li>Pensioner Loan</li>
+              <li>Penpay Loan</li>
+              <li>Padi Loan</li>
             </ul>
           </Col>
           <Col xs={12} md={2} className="mb-3 mb-md-0 order-3 order-md-2 d-none d-md-block">
@@ -67,8 +67,8 @@ const Footer = () => {
               <li>Privacy Policy</li>
             </ul>
           </Col>
-         
-        
+
+
       </Row>
       <Row className="justify-content-center copyright">
         <Col xs={12} className="text-center">

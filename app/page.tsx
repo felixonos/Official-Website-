@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description: "pension and student loan",
     images: [
       {
-        url: "/assets/images/common/MicrosoftTeams-image.png",
+        url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

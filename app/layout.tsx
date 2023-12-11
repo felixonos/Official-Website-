@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description: "pension and student loan",
     images: [
       {
-        url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",
+        url: "",
         width: 1200,
         height: 630,
         alt: "Text Image",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     ],
   },
 };
-
+// https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png
 export default function RootLayout({
   children,
 }: {

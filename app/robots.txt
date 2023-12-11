@@ -1,0 +1,3 @@
+User-Agent: *
+Allow: /
+Sitemap: https://devwebsite.penaid.co/api/sitemap

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     description: "pensioners loan",
     images: [
       {
-        url: "",
+        url: "https://devwebsite.penaid.co/pensioners/assets/images/common/MicrosoftTeams-imag.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

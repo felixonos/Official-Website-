@@ -1,19 +1,18 @@
 /* eslint-disable @next/next/no-img-element */
-import React from 'react'
-import { Card, Col, Row } from 'react-bootstrap'
-import { Container } from 'react-bootstrap'
-import style from './ArticlesNew.module.css'
-import gbStyle  from '../../common.module.css';
+import React from "react";
+import { Card, Col, Row } from "react-bootstrap";
+import { Container } from "react-bootstrap";
+import style from "./ArticlesNew.module.css";
+import gbStyle from "../../common.module.css";
 
 const Articles = () => {
   return (
     // <div>Articles</div>
-    <Container style={{marginTop: '115px'}}>
+    <Container style={{ marginTop: "115px" }}>
       <Row className={style.pen_topdiv}>
         <Col xs={12} md={8} className={style.pen_bigtext}>
-          <h2 className='text-start'>
-           More from {" "}
-            <span className={gbStyle.typeColor}>Penaid </span>
+          <h2 className="text-start">
+            More from <span className={gbStyle.typeColor}>Penaid </span>
           </h2>
         </Col>
 
@@ -23,7 +22,11 @@ const Articles = () => {
               {" "}
               See all{" "}
               <span>
-                <img src="/assets/images/common/ion_arrow-forward.svg" alt="" />
+                <img
+                  src="/assets/images/common/ion_arrow-forward.svg"
+                  alt="arrow"
+                  loading="lazy"
+                />
               </span>
             </h6>
           </div>
@@ -33,10 +36,11 @@ const Articles = () => {
       <Row className={style.articleLayer}>
         {/* first step */}
         <Col xs={12} md={3} className="flex-grow-1">
-          <Card style={{border:"none"}}>
+          <Card style={{ border: "none" }}>
             <img
               src="/assets/images/common/articleImage.svg"
-              alt=""
+              alt="article"
+              loading="lazy"
               sizes="100vw"
               style={{
                 width: "100%",
@@ -55,25 +59,25 @@ const Articles = () => {
                 Penaid is here for you. We aim to provide the{" "}
               </div>
 
-              <Row className="d-flex justify-content-between gap-5 " style={{alignSelf: 'normal'}} >
-                <Col className={gbStyle.readMore}>
-                  Read More
-                </Col>
-                <Col className={style.readDate}>
-                  May 30, 2023
-                </Col>
+              <Row
+                className="d-flex justify-content-between gap-5 "
+                style={{ alignSelf: "normal" }}
+              >
+                <Col className={gbStyle.readMore}>Read More</Col>
+                <Col className={style.readDate}>May 30, 2023</Col>
               </Row>
             </div>
           </Card>
         </Col>
 
         {/* second step */}
-        <Col xs={12} md={3} className="flex-grow-1" >
-          <Card style={{border:"none"}}>
+        <Col xs={12} md={3} className="flex-grow-1">
+          <Card style={{ border: "none" }}>
             <img
               src="/assets/images/common/articleImage2.svg"
-              alt=""
+              alt="article2"
               sizes="100vw"
+              loading="lazy"
               style={{
                 width: "100%",
                 height: "auto",
@@ -91,7 +95,10 @@ const Articles = () => {
                 Penaid is here for you. We aim to provide the{" "}
               </div>
 
-              <Row className="d-flex justify-content-between gap-5 " style={{alignSelf: 'normal'}}>
+              <Row
+                className="d-flex justify-content-between gap-5 "
+                style={{ alignSelf: "normal" }}
+              >
                 <Col className={gbStyle.readMore}>Read More</Col>
                 <Col className={style.readDate}>May 31, 2023</Col>
               </Row>
@@ -101,10 +108,11 @@ const Articles = () => {
 
         {/* last step */}
         <Col xs={12} md={3} className="flex-grow-1">
-          <Card style={{border:"none"}}>
+          <Card style={{ border: "none" }}>
             <img
               src="/assets/images/common/articleImage3.svg"
-              alt=""
+              alt="article3"
+              loading="lazy"
               sizes="100vw"
               style={{
                 width: "100%",
@@ -113,7 +121,6 @@ const Articles = () => {
             />
 
             <div className="d-inline-flex flex-column align-items-start gap-2">
-
               <h5>
                 Penaid launched SLA in Q3 2023 to provide affordable loan to
                 Students{" "}
@@ -124,13 +131,12 @@ const Articles = () => {
                 Penaid is here for you. We aim to provide the{" "}
               </div>
 
-              <Row className="d-flex justify-content-between gap-5 " style={{alignSelf: 'normal'}}>
-                <Col className={gbStyle.readMore}>
-                  Read More
-                </Col>
-                <Col className={style.readDate}>
-                  May 31, 2023
-                </Col>
+              <Row
+                className="d-flex justify-content-between gap-5 "
+                style={{ alignSelf: "normal" }}
+              >
+                <Col className={gbStyle.readMore}>Read More</Col>
+                <Col className={style.readDate}>May 31, 2023</Col>
               </Row>
             </div>
           </Card>
@@ -138,6 +144,6 @@ const Articles = () => {
       </Row>
     </Container>
   );
-}
+};
 
-export default Articles
+export default Articles;

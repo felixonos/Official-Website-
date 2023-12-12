@@ -18,7 +18,9 @@ function PartnerSection() {
       return {
         ...item,
         id: item.id,
-        name: item?.name?.toLowerCase()?.includes("penaid") ? "Other Institutions" : item.name,
+        name: item?.name?.toLowerCase()?.includes("penaid")
+          ? "Other Institutions"
+          : item.name,
         imgSrc: item.logo,
         btn: "Apply Now",
       };
@@ -26,11 +28,11 @@ function PartnerSection() {
     if (data.length > 0) {
       setUniversities(data);
     }
-    setIsLoading(false)
+    setIsLoading(false);
   };
 
   useEffect(() => {
-    setIsLoading(true)
+    setIsLoading(true);
     fetchAllUniversity();
   }, []);
 
@@ -48,14 +50,20 @@ function PartnerSection() {
         </Row>
         <Row className="text-center justify-content-center">
           <Col xs={12} md={10} className="d-flex justify-content-center">
-            <h2 className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}>
+            <h2
+              className={`${styles.ourPartnerHeaderTxt} ${styles.headerMobile}`}
+            >
               Now you can touch your{" "}
-              <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>dreams.</span> We are
-              partners with leading institutions.
+              <span className={`${styles.stroke} ${gbStyle.strokeColor}`}>
+                dreams.
+              </span>{" "}
+              We are partners with leading institutions.
             </h2>
           </Col>
         </Row>
-        <Row className={`${styles.listUniSection} text-center justify-content-center`}>
+        <Row
+          className={`${styles.listUniSection} text-center justify-content-center`}
+        >
           <Col xs={11} md={9} className="text-md-left mb-md-0">
             <form action="">
               <div className={`${styles.inputContainer}`}>
@@ -65,7 +73,11 @@ function PartnerSection() {
                   className={`${styles.formInput} form-control mb-5`}
                 />
                 <span className={styles.iconContainer}>
-                  <img src="/assets/images/students/search-normal.svg" alt="" />
+                  <img
+                    src="/assets/images/students/search-normal.svg"
+                    alt="search"
+                    loading="lazy"
+                  />
                 </span>
               </div>
             </form>

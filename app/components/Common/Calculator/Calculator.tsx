@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Calculator.module.css";
-import {  Card } from "react-bootstrap";
+import { Card } from "react-bootstrap";
 import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 
@@ -14,22 +14,22 @@ function LoanCalculator() {
   useEffect(() => {
     const amountTextElement =
       svgRef?.current?.contentDocument?.getElementById("amountId");
-    const mobileChartAmount = svgRef2?.current?.contentDocument?.getElementById("amountId");     
+    const mobileChartAmount =
+      svgRef2?.current?.contentDocument?.getElementById("amountId");
     if (amountTextElement) {
       const amount = inputAmount.toLocaleString();
       amountTextElement.textContent = `₦${amount}`;
-      if(inputAmount > 1000000){
-        amountTextElement.textContent = `₦${1000000+"..."}`;
-      }else{
+      if (inputAmount > 1000000) {
+        amountTextElement.textContent = `₦${1000000 + "..."}`;
+      } else {
         amountTextElement.textContent = `₦${amount}`;
       }
-    }
-    else if (mobileChartAmount){
+    } else if (mobileChartAmount) {
       const amount = inputAmount.toLocaleString();
       mobileChartAmount.textContent = `₦${amount}`;
-      if(inputAmount > 1000000){
-        mobileChartAmount.textContent = `₦${1000000+"..."}`;
-      }else{
+      if (inputAmount > 1000000) {
+        mobileChartAmount.textContent = `₦${1000000 + "..."}`;
+      } else {
         mobileChartAmount.textContent = `₦${amount}`;
       }
     }
@@ -40,7 +40,7 @@ function LoanCalculator() {
   };
 
   const onAmountChange = (value: any) => {
-    console.log("value",value);
+    console.log("value", value);
     setInputAmount(value);
     const numericValue = parseFloat(value);
     const loanAmount = numericValue * 4;
@@ -53,16 +53,14 @@ function LoanCalculator() {
   };
   return (
     <>
-      <Card className={`${styles.calculatorCard} w-100 mt-md-5 border-0 mb-5 rounded-0`}>
+      <Card
+        className={`${styles.calculatorCard} w-100 mt-md-5 border-0 mb-5 rounded-0`}
+      >
         <Row
           id="LonCalculator"
           className={`${styles.content} mt-md-2 d-flex justify-content-center`}
         >
-          <Col
-            xs={12}
-            md={6}
-            className={`${styles.firstSectionMobile}`}
-          >
+          <Col xs={12} md={6} className={`${styles.firstSectionMobile}`}>
             <Row className={`${styles.calPaddingMobile}`}>
               <Col xs={12} md={4}>
                 <span className={`${gbStyle.titleChip} ${gbStyle.grey}`}>
@@ -104,16 +102,20 @@ function LoanCalculator() {
               <div className={styles.bigScreenSection}>
                 <Row className="gap-md-5">
                   <Col md={6}>
-                    <span className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}>
+                    <span
+                      className={`${gbStyle.fontSixTeen} ${styles.chooseOptionTitle}`}
+                    >
                       Choose an option
                     </span>
                     <ul>
-                      <li className={`${styles.listItemSection} list-group-item`}>
+                      <li
+                        className={`${styles.listItemSection} list-group-item`}
+                      >
                         <input
                           className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
                           value="radio1"
-                          id="radio1" 
+                          id="radio1"
                           name="radio1"
                           aria-label="..."
                         />
@@ -129,7 +131,7 @@ function LoanCalculator() {
                           type="radio"
                           value="radio2"
                           name="radio1"
-                          id="radio2" 
+                          id="radio2"
                           aria-label="..."
                         />
                         <span
@@ -142,9 +144,7 @@ function LoanCalculator() {
 
                     <Row>
                       <Col xs={12} md={12} className={styles.descriptionTitle}>
-                        <span
-                          className={`${gbStyle.fontSixTeen}`}
-                        >
+                        <span className={`${gbStyle.fontSixTeen}`}>
                           How much do you make monthly?
                         </span>
                       </Col>
@@ -173,17 +173,16 @@ function LoanCalculator() {
                         md={12}
                         className="text-center text-md-start"
                       >
-                        <span
-                          className={styles.amountStyle}
-                        >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
+                        <span className={styles.amountStyle}>
+                          {inputAmount > 10000000
+                            ? "Value Exceeded"
+                            : `₦${calculateValue}`}
+                        </span>
                       </Col>
                     </Row>
 
                     <Row className={`${styles.btnSections}`}>
-                      <Col
-                        xs={{ order: "last" }}
-                        
-                      >
+                      <Col xs={{ order: "last" }}>
                         <button
                           onClick={onGetStarted}
                           className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
@@ -192,7 +191,8 @@ function LoanCalculator() {
                           <img
                             src="/assets/images/students/ion_arrow-forward.svg"
                             className="mt-1"
-                            alt=""
+                            alt="arrow"
+                            loading="lazy"
                           />
                         </button>
                       </Col>
@@ -217,9 +217,11 @@ function LoanCalculator() {
                     </span>
                   </Col>
                   <Col xs={12} className="mb-3 text-center text-md-start">
-                    <span
-                      className={styles.amountStyle}
-                    >{inputAmount > 10000000 ? "Value Exceeded" : `₦${calculateValue}`}</span>
+                    <span className={styles.amountStyle}>
+                      {inputAmount > 10000000
+                        ? "Value Exceeded"
+                        : `₦${calculateValue}`}
+                    </span>
                   </Col>
                   <Col xs={12} className="mb-3 text-center text-md-start">
                     <object
@@ -279,18 +281,17 @@ function LoanCalculator() {
                     <button
                       onClick={onGetStarted}
                       className={`${styles.buttonSyle} ${gbStyle.primaryButtonGradient} penButton`}
-                        >
-                        Get Started
-                       <img
-                          src="/assets/images/students/ion_arrow-forward.svg"
-                          className={`${styles.btnIcon} mt-1`}
-                          alt=""
-                          />
+                    >
+                      Get Started
+                      <img
+                        src="/assets/images/students/ion_arrow-forward.svg"
+                        className={`${styles.btnIcon} mt-1`}
+                        alt="icon arrow"
+                        loading="lazy"
+                      />
                     </button>
                   </Col>
-                  
                 </Row>
-                
               </Col>
             </Card>
           </Col>

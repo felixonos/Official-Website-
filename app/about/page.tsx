@@ -1,4 +1,5 @@
 "use client";
+import { Metadata } from "next";
 import React from "react";
 import OurJourney from "../components/AboutUs/OurJourney/OurJourney";
 import OurMission from "../components/AboutUs/OurMission/OurMission";

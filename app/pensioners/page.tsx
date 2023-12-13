@@ -13,7 +13,7 @@ import PensionLoanRequirement from "../components/Pensioners/PensionLoanRequirem
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Penaid Limited",
+  title: "Padi",
   description: "Pensioners Loans",
   keywords:
     "loans,pensioners,Retirement, pensioners loan, Best loan rates, Low interest loans, loan repayment options, Impact, consumer finance, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",

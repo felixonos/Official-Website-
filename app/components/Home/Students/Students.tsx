@@ -33,7 +33,8 @@ const Students = () => {
             <Col xs={10} md={4} className="position-absolute">
               <img
                 src="/assets/images/common/studentStar.svg"
-                alt=""
+                alt="student star"
+                loading="lazy"
                 className={style.r3}
                 style={{ width: " 5%" }}
               />
@@ -92,7 +93,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
                 <h6 className={style.h6list}>
                   No collateral required whatsoever
@@ -103,7 +105,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
                 <h6 className={style.h6list}>
                   Amazing support staff ready to answer all of your questions
@@ -113,7 +116,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
 
                 <h6 className={style.h6list}>
@@ -124,7 +128,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
                 <h6 className={style.h6list}>
                   Sign-up to credit alert takes only 7 working days
@@ -134,7 +139,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
                 <h6 className={style.h6list}>
                   Check your repayment balance with USSD
@@ -144,7 +150,8 @@ const Students = () => {
                 <img
                   className={style.img}
                   src="/assets/images/common/tick-circle-solid.svg"
-                  alt=""
+                  alt="A4"
+                  loading="lazy"
                 />
                 <h6 className={style.h6list}>
                   Build up your credit-worthiness.
@@ -164,7 +171,11 @@ const Students = () => {
                 style={{ color: "#3B8751", textDecoration: "none" }}
               >
                 Learn More
-                <img src="/assets/images/common/greenArrow.svg" alt="" />
+                <img
+                  src="/assets/images/common/greenArrow.svg"
+                  alt="A4"
+                  loading="lazy"
+                />
               </a>
             </div>
           </Col>
@@ -175,7 +186,8 @@ const Students = () => {
               <div>
                 <img
                   src="/assets/images/common/studentMan.svg"
-                  alt=""
+                  alt="student man"
+                  loading="lazy"
                   style={{ width: "100%" }}
                 />
                 {/* <div

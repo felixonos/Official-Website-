@@ -17,7 +17,8 @@ const PenPay = () => {
             >
               <img
                 src="/assets/images/common/SmallPensionStar.svg"
-                alt=""
+                alt="small star"
+                loading="lazy"
                 className=""
               />
             </Col>
@@ -27,7 +28,8 @@ const PenPay = () => {
             <div className={style.desktopView}>
               <img
                 src="/assets/images/common/PenpayImage.svg"
-                alt=""
+                alt="penpayImage"
+                loading="lazy"
                 style={{ width: "100%" }}
               />
             </div>
@@ -68,7 +70,8 @@ const PenPay = () => {
             <div className={style.mobileView}>
               <img
                 src="/assets/images/common/PENPAYIMGMobile.svg"
-                alt=""
+                alt="mobile"
+                loading="lazy"
                 style={{ width: "100%" }}
               />
             </div>

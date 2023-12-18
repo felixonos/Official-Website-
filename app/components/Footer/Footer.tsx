@@ -48,7 +48,7 @@ const Footer = () => {
         >
           <h5>Products</h5>
           <ul className="list-unstyled">
-            <li>Penpay </li>
+            <li>Certifi </li>
             <li>Padi </li>
           </ul>
         </Col>

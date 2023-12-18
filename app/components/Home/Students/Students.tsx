@@ -42,7 +42,7 @@ const Students = () => {
 
             <Col xs={12} className="text-center">
               <p className={`${gbStyle.titleChip} ${gbStyle.orange} `}>
-                PENPAY
+                CERTIFI
               </p>
             </Col>
           </Row>

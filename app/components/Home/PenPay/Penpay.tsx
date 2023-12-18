@@ -39,25 +39,25 @@ const PenPay = () => {
             <Col xs={12} md={10} className={style.BannerRight}>
               <Col xs={12} className={`${style.penpay} mb-4`}>
                 <p className={`${gbStyle.titleChip} ${gbStyle.green} `}>
-                  PENPAY
+                  CERTIFI
                 </p>
               </Col>
 
               <div className={style.block}>
                 <Col xs={12} md={10}>
                   <h2 className={style.h2head}>
-                    <em className={style.pen}>Penpay,</em> where you write your
+                    <em className={style.pen}>Certifi,</em> where you write your
                     own success story.
                   </h2>
                 </Col>
 
                 <Col xs={12} md={12}>
                   <h6 className={style.txt}>
-                    Unlock your academic journey with Penpay. Whether
+                    Unlock your academic journey with Certifi. Whether
                     you&apos;re pursuing a bachelor&apos;s degree, postgraduate
                     studies, or an MBA, Pen offers tailored financial support to
                     make your educational dreams a reality. Explore our student
-                    loans and start shaping your future today with Penpay at
+                    loans and start shaping your future today with Certifi at
                     your side.
                   </h6>
                 </Col>

@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     description: "student loan",
     images: [
       {
-        url: "",
+        url: "https://devwebsite.penaid.co/students/assets/images/common/Certifi.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

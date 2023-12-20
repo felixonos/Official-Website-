@@ -9,7 +9,7 @@ import StudentEligibility from "../components/Common/StudentEligibility/StudentE
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Penpay",
+  title: "Certifi",
   description: "Student Loans",
   keywords:
     "loans, students, student loan,School fees, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, fintech, sdg, tuition finance, specialty finance,",

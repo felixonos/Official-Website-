@@ -43,10 +43,11 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://devwebsite.penaid.co/pensioners",
     title: "Penaid Limited",
-    description: "pensioners loan",
+    description:
+      "Penaid for pensioners | financial solution easily accessible for pensioners",
     images: [
       {
-        url: "https://devwebsite.penaid.co/pensioners/assets/images/common/Padi.png",
+        url: "https://devwebsite.penaid.co/assets/images/common/Padi.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

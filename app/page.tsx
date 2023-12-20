@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://devwebsite.penaid.co/",
     title: "Penaid Limited",
-    description: "pension and student loan",
+    description: "Financing for Learners and Pensioners",
     images: [
       {
         url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",

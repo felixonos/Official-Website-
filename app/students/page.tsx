@@ -39,10 +39,10 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://devwebsite.penaid.co/students",
     title: "Penaid Limited",
-    description: "student loan",
+    description: "Penaid for students | making education accessible for all",
     images: [
       {
-        url: "https://devwebsite.penaid.co/students/assets/images/common/Certifi.png",
+        url: "https://devwebsite.penaid.co/assets/images/common/Certifi.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

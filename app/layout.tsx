@@ -36,20 +36,20 @@ export const metadata: Metadata = {
       // 'max-snippet': -1,
     },
   },
-  openGraph: {
-    type: "website",
-    url: "https://devwebsite.penaid.co/",
-    title: "Penaid Limited",
-    description: "pension and student loan",
-    images: [
-      {
-        url: "",
-        width: 1200,
-        height: 630,
-        alt: "Text Image",
-      },
-    ],
-  },
+  // openGraph: {
+  //   type: "website",
+  //   url: "https://devwebsite.penaid.co/",
+  //   title: "Penaid Limited",
+  //   description: "pension and student loan",
+  //   images: [
+  //     {
+  //       url: "",
+  //       width: 1200,
+  //       height: 630,
+  //       alt: "Text Image",
+  //     },
+  //   ],
+  // },
 };
 // https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png
 export default function RootLayout({

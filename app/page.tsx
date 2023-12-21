@@ -47,7 +47,8 @@ export const metadata: Metadata = {
     description: "Financing for Learners and Pensioners",
     images: [
       {
-        url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",
+        // url: "https://devwebsite.penaid.co/assets/images/common/padiStudent.png",
+        url: "https://devwebsite.penaid.co/assets/images/common/padiStudent.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

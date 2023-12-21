@@ -42,12 +42,12 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://devwebsite.penaid.co/",
+    url: "https://devwebsite.penaid.co",
     title: "Penaid Limited",
     description: "Financing for Learners and Pensioners",
     images: [
       {
-        url: "https://devwebsite.penaid.co/assets/images/common/padiStudent.png",
+        url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

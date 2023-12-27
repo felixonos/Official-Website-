@@ -85,6 +85,13 @@ const HowItWorks = () => {
 };
 
 const HowPensionWorks = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     // <h1>Pension</h1>
     <>
@@ -244,13 +251,14 @@ const HowPensionWorks = () => {
                   <div
                     className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
                   >
-                    <button
+                    <Button
+                      onClick={scrollToLoanCalculator}
                       className={`${gbStyle.primaryButtonGradient} penButton`}
                     >
                       Get a Loan in less than 5 minutes
-                    </button>
+                    </Button>
                     <a
-                      href="#"
+                      onClick={scrollToLoanCalculator}
                       className={`${style.learn} text-center align-self-center`}
                       style={{ color: "#3B8751", textDecoration: "none" }}
                     >
@@ -265,28 +273,6 @@ const HowPensionWorks = () => {
                 </Col>
               </Row>
             </Container>
-
-            {/* <Row className="mt-3">
-                  <Col xs={8} md={3} className="flex-grow-1">
-                    <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${style.buttonMobile} mb-5 mt-md-5 penButton`}>
-                    Get a Loan in less than 5 minutes
-                    </Button>
-                  </Col>
-                  <Col xs={4} md={2} className="mt-md-5 pt-md-2 flex-grow-1">
-                    <a
-                    onClick={scrollToLoanCalculator}
-                    className="mt-md-5"
-                  >
-                    <span className={`${style.fontMobile}`}>
-                      Learn more
-                      <img
-                        src={arrowIcon}
-                        alt=""
-                      />
-                    </span>
-                  </a>
-                  </Col>
-                </Row> */}
           </Col>
         </Row>
       </Container>
@@ -295,6 +281,13 @@ const HowPensionWorks = () => {
 };
 
 const HowStudentWorks = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <>
       {/* <h1>Student</h1> */}
@@ -453,13 +446,14 @@ const HowStudentWorks = () => {
                   <div
                     className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
                   >
-                    <button
+                    <Button
                       className={`${gbStyle.primaryButtonGradient} penButton`}
+                      onClick={scrollToLoanCalculator}
                     >
                       Get a Loan in less than 5 minutes
-                    </button>
+                    </Button>
                     <a
-                      href="#"
+                      onClick={scrollToLoanCalculator}
                       className={`${style.learn} text-center align-self-center`}
                       style={{ color: "#3B8751", textDecoration: "none" }}
                     >
@@ -474,27 +468,6 @@ const HowStudentWorks = () => {
                 </Col>
               </Row>
             </Container>
-            {/* <Row className="mt-3">
-                  <Col xs={8} md={3} className="flex-grow-1">
-                    <Button onClick={scrollToLoanCalculator} className={`${gbStyle.primaryButtonGradient} ${style.buttonMobile} mb-5 mt-md-5 penButton`}>
-                    Get a Loan in less than 5 minutes
-                    </Button>
-                  </Col>
-                  <Col xs={4} md={2} className="mt-md-5 pt-md-2 flex-grow-1">
-                    <a
-                    onClick={scrollToLoanCalculator}
-                    className="mt-md-5"
-                  >
-                    <span className={`${style.fontMobile}`}>
-                      Learn more
-                      <img
-                        src={arrowIcon}
-                        alt=""
-                      />
-                    </span>
-                  </a>
-                  </Col>
-                </Row> */}
           </Col>
         </Row>
       </Container>

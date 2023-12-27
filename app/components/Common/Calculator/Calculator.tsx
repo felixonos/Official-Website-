@@ -4,12 +4,14 @@ import styles from "./Calculator.module.css";
 import { Card } from "react-bootstrap";
 import { Col, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
+import { useRouter } from "next/navigation";
 
 function LoanCalculator() {
   const [calculateValue, setCalculateValue] = useState("1,500,000");
   const svgRef = useRef<any>(0);
   const svgRef2 = useRef<any>(0);
   const [inputAmount, setInputAmount] = useState(0);
+  const route = useRouter();
 
   useEffect(() => {
     const amountTextElement =
@@ -36,7 +38,8 @@ function LoanCalculator() {
   }, [inputAmount]);
 
   const onGetStarted = () => {
-    window.open("https://edu.penaid.co/#/auth/login", "_blank");
+    // window.open("https://edu.penaid.co/#/auth/login", "_blank");
+    route.push("/students/partners");
   };
 
   const onAmountChange = (value: any) => {

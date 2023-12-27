@@ -1,77 +1,79 @@
-.smallChip{
-	display: flex;
-	padding: 12px 20px;
-	align-items: flex-start;
-	gap: 8px;
-	border-radius: 20px;
-	background:  #FFF6E6;
-	color:  #FFA500;
-	text-align: center;
-	font-size: 14px;
-	font-style: normal;
-	font-weight: 500;
-	line-height: normal;
-	letter-spacing: 3.36px;
+.smallChip {
+  display: flex;
+  padding: 12px 20px;
+  align-items: flex-start;
+  gap: 8px;
+  border-radius: 20px;
+  background: #fff6e6;
+  color: #ffa500;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 3.36px;
 }
-.bgHeader{
-	color:  #3C3B39;
-	text-align: center;
-	font-size: 48px;
-	font-style: normal;
-	font-weight: 700;
-	line-height: 72px;
+.bgHeader {
+  color: #3c3b39;
+  text-align: center;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 72px;
 }
-.buttomElement{
-display: flex;
-position: relative;
-top: 4rem;
+.buttomElement {
+  display: flex;
+  position: relative;
+  top: 4rem;
 }
-.columnsGap{
-margin-bottom: 6rem;
+.columnsGap {
+  margin-bottom: 6rem;
 }
-.contLayer{
-	margin-top:115px;
+.contLayer {
+  margin-top: 115px;
 }
-.btnlayer{
-  gap:10px;
-}
-
-
-@media (max-width:768px) {
-.headerMobile{
-	font-size: 20px;
-	font-style: normal;
-	font-weight: 700;
-	line-height: 32px;
-}
-.columnsGap{
-	margin-bottom: 3rem;
-}
-.contLayer{
-	padding: 0px;
-}
-.learn{
-	font-size: 12px;
+.btnlayer {
+  gap: 10px;
 }
 
-.buttomElement{
-	top: 2rem;
-}
-.btnlayer{
-	gap: 10px;
+.learn {
+  cursor: pointer;
 }
 
-.buttonMobile{
-	font-size: 12px;
-}
-.fontMobile{
-	font-size: 14px;
-	font-style: normal;
-	font-weight: 400;
-	line-height: normal;
-	width: 100%;
-}
+@media (max-width: 768px) {
+  .headerMobile {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  .columnsGap {
+    margin-bottom: 3rem;
+  }
+  .contLayer {
+    padding: 0px;
+  }
+  .learn {
+    font-size: 12px;
+  }
 
+  .buttomElement {
+    top: 2rem;
+  }
+  .btnlayer {
+    gap: 10px;
+  }
+
+  .buttonMobile {
+    font-size: 12px;
+  }
+  .fontMobile {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 100%;
+  }
 }
 /* @media (max-width: 1200px){
 	flex-direction: column

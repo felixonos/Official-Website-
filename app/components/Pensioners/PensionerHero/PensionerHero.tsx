@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import { Container, Row, Col, Button } from "react-bootstrap";
 import badgeStyle from "../../Home/PensionVideoScreen/PensionVideoNew.module.css";
@@ -5,6 +6,13 @@ import gbStyle from "../../common.module.css";
 import styles from "./PensionerHero.module.css";
 
 const PensionerHero = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <Container className={styles.pensionHeroSection}>
       <Row>
@@ -29,7 +37,10 @@ const PensionerHero = () => {
             We provide social and economic safety nets to pensioners to help
             them achieve their life-long dreams.
           </p>
-          <button className={`${gbStyle.buttonProp} ${styles.widthBtn}`}>
+          <button
+            className={`${gbStyle.buttonProp} ${styles.widthBtn}`}
+            onClick={scrollToLoanCalculator}
+          >
             {" "}
             Get a Loan in Less than 5 minutes{" "}
           </button>

@@ -24,6 +24,13 @@ const listGroupItemStyle = {
 };
 
 const MyPensionerEligibility = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <Container style={{ marginTop: "115px" }}>
       <Row
@@ -127,11 +134,12 @@ const MyPensionerEligibility = () => {
           >
             <button
               className={`${gbStyle.primaryButtonGradient} penButton fontWeight ${gbStyle.buttonProp}`}
+              onClick={scrollToLoanCalculator}
             >
               Get a Loan in less than 5 minutes
             </button>
             <a
-              href="#"
+              onClick={scrollToLoanCalculator}
               className={`${style.learn} text-center align-self-center`}
               style={{ color: "#3B8751", textDecoration: "none" }}
             >

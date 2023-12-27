@@ -36,7 +36,8 @@ function PensionerCalculator() {
   }, [inputAmount]);
 
   const onGetStarted = () => {
-    window.open("https://edu.penaid.co/#/auth/login", "_blank");
+    // window.open("https://edu.penaid.co/#/auth/login", "_blank");
+    window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
   };
 
   const onAmountChange = (value: any) => {

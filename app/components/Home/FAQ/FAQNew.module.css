@@ -1,66 +1,67 @@
-.contact{
-  color: var(--penaid-orange-o-300, #FFA500);
+.contact {
+  color: var(--penaid-orange-o-300, #ffa500);
   font-weight: 700;
   line-height: 28px;
   text-decoration-line: underline;
+  cursor: pointer;
 }
-.moreQ{
+.moreQ {
   color: var(--penaid-grey-g-700, #494846);
 }
 
-.context{
+.context {
   border-radius: 32px;
-background: var(--penaid-grey-g-10, #FBFBFB);
-padding: 20px;
+  background: var(--penaid-grey-g-10, #fbfbfb);
+  padding: 20px;
 }
 
-.faqBand{
-  width:70%;
+.faqBand {
+  width: 70%;
   margin: 0 auto;
   /* margin-bottom: 40px; */
 }
 
-.greenStar{
-  position: 'relative';
-  width:100%;
+.greenStar {
+  position: "relative";
+  width: 100%;
   background-position-x: 100%;
-  background-Position-y: 20%;
+  background-position-y: 20%;
   background-size: 80px;
-  background-image:url("/assets/images/common/greenLeaf.svg");
+  background-image: url("/assets/images/common/greenLeaf.svg");
   background-repeat: no-repeat;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.redStar{
+.redStar {
   margin-top: 115px;
-  position: 'relative';
-  width:100%;
+  position: "relative";
+  width: 100%;
   /* background-position-x: 100%; */
-  background-Position-y: 100%;
+  background-position-y: 100%;
   background-size: 80px;
-  background-image:url("/assets/images/common/redLeaf.svg");
+  background-image: url("/assets/images/common/redLeaf.svg");
   background-repeat: no-repeat;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-@media (max-width: 768px){
-  .faqBand{
-    width:100%;
+@media (max-width: 768px) {
+  .faqBand {
+    width: 100%;
   }
-  .greenStar{
+  .greenStar {
     background-image: none;
   }
-  .redStar{
+  .redStar {
     background-image: none;
   }
-  .moreQ{
+  .moreQ {
     font-size: 12px;
   }
-  .contact{
+  .contact {
     font-size: 12px;
   }
 }

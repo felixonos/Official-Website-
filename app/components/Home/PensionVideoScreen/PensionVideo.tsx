@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import { Col, Container, Row, Button } from "react-bootstrap";
 import style from "./PensionVideoNew.module.css";
@@ -5,6 +6,13 @@ import gbStyle from "../../common.module.css";
 
 const PensionVideo = () => {
   const processedVideoSrc = "https://www.youtube.com/embed/E0Nxr9U9SFM";
+
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   return (
     <>
@@ -62,6 +70,7 @@ const PensionVideo = () => {
             <Row className="d-flex gap-3 mt-4">
               <Col xs={12} md={5}>
                 <Button
+                  onClick={scrollToLoanCalculator}
                   className={`${gbStyle.primaryButtonGradient} ${style.btnTxt}  penBtn22 w-100 text-center`}
                 >
                   Learn more about Penaid

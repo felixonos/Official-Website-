@@ -1,52 +1,53 @@
-
-
 .pen_topdiv {
-	padding: 20px;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	margin-top: 64px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 64px;
 }
-.greenStudent{
-	padding: 20px;
+.greenStudent {
+  padding: 20px;
 }
-.btnlayer{
-  gap:10px;
+.btnlayer {
+  gap: 10px;
 }
 
+.learn {
+  cursor: pointer;
+}
 
-@media (max-width: 768px){
-  .greenStudent{
-    padding:0px;
+@media (max-width: 768px) {
+  .greenStudent {
+    padding: 0px;
   }
-  .h3head{
+  .h3head {
     font-size: 20px;
     font-style: normal;
     font-weight: 500;
     line-height: 25.557px;
   }
-  .h6list{
-   font-size: 12px;
-  }
-  .learn{
+  .h6list {
     font-size: 12px;
   }
-  .btnlayer{
+  .learn {
+    font-size: 12px;
+  }
+  .btnlayer {
     gap: 10px;
   }
-	.h2header{
-		font-size: 18px;
+  .h2header {
+    font-size: 18px;
     line-height: 30px;
-		font-weight: 570;
-	}
-	.imgSize{
-		width: 20%;
-	}
+    font-weight: 570;
+  }
+  .imgSize {
+    width: 20%;
+  }
 
-  h2 em.hid::before{
+  h2 em.hid::before {
     margin-top: 9px;
     background-size: 70px;
     background-position-y: 5px;
-}
+  }
 }

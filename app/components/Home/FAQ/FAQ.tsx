@@ -1,3 +1,4 @@
+"use client";
 import { Card, Container } from "react-bootstrap";
 import React from "react";
 import FaqBlock from "../../Faq/Faq";
@@ -5,8 +6,15 @@ import { Row } from "react-bootstrap";
 import { Col } from "react-bootstrap";
 import style from "./FAQNew.module.css";
 import gblStyle from "../../common.module.css";
+import { useRouter } from "next/navigation";
 
 const FAQ = () => {
+  const route = useRouter();
+
+  const contactUs = () => {
+    route.push("/contact");
+  };
+
   return (
     // <div>FAQ</div>
     <Container className={style.redStar}>
@@ -34,7 +42,9 @@ const FAQ = () => {
             <Col xs={8} md={3}>
               <h6 className={style.moreQ}>
                 More questions?{" "}
-                <span className={style.contact}>Contact Us </span>
+                <span className={style.contact} onClick={contactUs}>
+                  Contact Us{" "}
+                </span>
               </h6>
             </Col>
           </Row>

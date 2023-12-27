@@ -18,6 +18,13 @@ const listGroupStyle = {
 };
 
 const PensionLoanRequirement = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <Container className="mt-5">
       <Row className="Justify-content-between gap-2">
@@ -94,11 +101,14 @@ const PensionLoanRequirement = () => {
           <div
             className={`d-flex justify-content-start gap-3 mt-4 ${style.flexVertical}`}
           >
-            <button className={`${gbStyle.buttonProp}`}>
+            <button
+              className={`${gbStyle.buttonProp}`}
+              onClick={scrollToLoanCalculator}
+            >
               Get a Loan in less than 5 minutes
             </button>
             <a
-              href="#"
+              onClick={scrollToLoanCalculator}
               className={`text-center align-self-center textColor1 ${style.learnMore}`}
             >
               Learn More

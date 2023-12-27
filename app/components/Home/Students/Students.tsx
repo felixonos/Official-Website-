@@ -22,6 +22,13 @@ const listGroupStyle = {
 };
 
 const Students = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     // <div>Students</div>
     <>
@@ -162,11 +169,14 @@ const Students = () => {
             <div
               className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
             >
-              <button className={`${gbStyle.primaryButtonGradient} penButton`}>
+              <button
+                className={`${gbStyle.primaryButtonGradient} penButton`}
+                onClick={scrollToLoanCalculator}
+              >
                 Get a Loan in less than 5 minutes
               </button>
               <a
-                href="#"
+                onClick={scrollToLoanCalculator}
                 className={`${style.learn} text-center align-self-center`}
                 style={{ color: "#3B8751", textDecoration: "none" }}
               >

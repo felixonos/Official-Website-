@@ -3,7 +3,7 @@
 "use client";
 import React from "react";
 import style from "./StudentEligibilityNew.module.css";
-import { ListGroup } from "react-bootstrap";
+import { Button, ListGroup } from "react-bootstrap";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
@@ -24,6 +24,13 @@ const listGroupItemStyle = {
 };
 
 const PentionerEligibility = () => {
+  const scrollToLoanCalculator = () => {
+    const loanCalculatorElement = document.getElementById("LonCalculator");
+    if (loanCalculatorElement) {
+      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <Container style={{ marginTop: "115px" }}>
       <Row
@@ -124,11 +131,14 @@ const PentionerEligibility = () => {
           <div
             className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
           >
-            <button className={`${gbStyle.primaryButtonGradient} penButton`}>
+            <Button
+              className={`${gbStyle.primaryButtonGradient} penButton`}
+              onClick={scrollToLoanCalculator}
+            >
               Get a Loan in less than 5 minutes
-            </button>
+            </Button>
             <a
-              href="#"
+              onClick={scrollToLoanCalculator}
               className={`${style.learn} text-center align-self-center`}
               style={{ color: "#3B8751", textDecoration: "none" }}
             >

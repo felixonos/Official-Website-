@@ -19,7 +19,8 @@ const Header = () => {
   };
 
   const redirect = () => {
-    console.log("hello");
+    window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
+    // console.log("hello");
   };
 
   const navbarClass = menuOpen ? `${navbar} ${active}` : navbar;
@@ -68,9 +69,6 @@ const Header = () => {
                     <button className={loginBtn} onClick={redirect}>
                       Login
                     </button>
-                    <button className={signUpBtn} onClick={redirect}>
-                      Sign Up
-                    </button>
                   </span>
                 </div>
               </ul>
@@ -78,9 +76,6 @@ const Header = () => {
                 <span className={`${styles.homeButton}`}>
                   <button className={loginBtn} onClick={redirect}>
                     Login
-                  </button>
-                  <button className={signUpBtn} onClick={redirect}>
-                    Sign Up
                   </button>
                 </span>
               </div>

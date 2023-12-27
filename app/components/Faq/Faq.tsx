@@ -17,6 +17,7 @@ import { studentFAQs } from "./student";
 import { pensionerFAQs } from "./pensioners";
 import gbStyle from "../common.module.css";
 import styles from "./Faq.module.css";
+import { useRouter } from "next/navigation";
 const {
   faqTitleDetails,
   fontStyle,
@@ -33,6 +34,11 @@ const FaqBlock = ({
 }) => {
   const [activeTab, setActiveTab] = useState("pensioners");
   const [openItem, setOpenItem] = useState("0"); // Initially, open the first item
+  const route = useRouter();
+
+  const contactUs = () => {
+    route.push("/contact");
+  };
 
   return (
     <Container>
@@ -205,6 +211,7 @@ const FaqBlock = ({
                 Reach out to us by clicking the button below.
               </p>
               <button
+                onClick={contactUs}
                 className={`penButton ${gbStyle.primaryButtonGradient} mx-auto mt-4 fw-bold`}
               >
                 Contact Us

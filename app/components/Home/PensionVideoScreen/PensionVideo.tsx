@@ -5,7 +5,7 @@ import style from "./PensionVideoNew.module.css";
 import gbStyle from "../../common.module.css";
 
 const PensionVideo = () => {
-  const processedVideoSrc = "https://www.youtube.com/embed/E0Nxr9U9SFM";
+  const processedVideoSrc = "https://www.youtube.com/embed/qonmqDJpptA";
 
   const scrollToLoanCalculator = () => {
     const loanCalculatorElement = document.getElementById("LonCalculator");

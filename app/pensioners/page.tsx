@@ -114,10 +114,11 @@ const Pensioners = () => {
       text: "It's more than the loan, it's about being there for you when you need us the most through our value-added services we aim to enrich lives.",
     },
   ];
+
   return (
     <main>
       <PensionerHero />
-      <ExperienceRetirement videoSrc="https://www.youtube.com/watch?v=E0Nxr9U9SFM&pp=ygUKdHZjIHBlbmFpZA%3D%3D" />
+      <ExperienceRetirement />
       <PensionLoanRequirement />
       <PensionerCalculator />
       <PensionerHowItWorks

@@ -1,16 +1,27 @@
-
 .headerNavLink {
-    text-decoration: none;
-    color: var(--penaid-textlink-color);
-    transition: 0.3s ease-in-out;
-  }
-  
-  .headerNavLink:hover,
-  .headerNavLink.active {
-    color: var(--penaid-green-g-300);
-  }
-  
-  .logoSize {
-    width: 100px;
-    height: 18px
-  }
+  text-decoration: none;
+  color: var(--penaid-textlink-color);
+  transition: 0.3s ease-in-out;
+}
+
+.headerNavLink:hover,
+.headerNavLink.active {
+  color: var(--penaid-green-g-300);
+}
+
+.logoSize {
+  width: 100px;
+  height: 18px;
+}
+
+.about {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.faq {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+}

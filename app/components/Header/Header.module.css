@@ -11,14 +11,17 @@
   justify-content: center;
 }
 
-
-
 .list {
   list-style: none;
   padding-left: 40px;
   position: relative;
 }
 
+.lists {
+  list-style: none;
+  padding-left: 0px;
+  position: relative;
+}
 .link {
   text-decoration: none;
   color: #000;
@@ -34,39 +37,42 @@ link.active {
   display: none;
 }
 
-.loginBtn{
+.loginBtn {
   background: var(--penaid-orange-o-50);
   color: var(--penaid-orange-o-400);
   padding: 12px 32px;
   border: none;
   border-radius: 12px;
   font-weight: 500;
-  font-size:16px
+  font-size: 16px;
 }
-.signUpBtn{
+.signUpBtn {
   border-radius: 12px;
-  background: linear-gradient(96deg, #FFA500 0%, rgba(83, 194, 115, 0.91) 68.65%);
+  background: linear-gradient(
+    96deg,
+    #ffa500 0%,
+    rgba(83, 194, 115, 0.91) 68.65%
+  );
   color: var(--penaid-green-g-50);
   padding: 12px 32px;
   border: none;
   font-weight: 500;
-  font-size:16px
+  font-size: 16px;
 }
 
-.homeButton{
-    display: flex;
-    gap: 15px;
+.homeButton {
+  display: flex;
+  gap: 15px;
 }
 
-
-.homeButtonMobile{
-  display: none
+.homeButtonMobile {
+  display: none;
 }
 
-@media (max-width: 991px){
-      .list{
-        padding-left: 20px;
-      }
+@media (max-width: 991px) {
+  .list {
+    padding-left: 20px;
+  }
 }
 /* iPads, Tablets (481px - 768px) */
 @media (max-width: 768px) {
@@ -96,7 +102,11 @@ link.active {
     margin-bottom: 25px;
   }
 
-  .loginBtn{
+  .lists {
+    margin-bottom: 25px;
+  }
+
+  .loginBtn {
     padding: 10px 20px;
   }
 
@@ -109,19 +119,15 @@ link.active {
     cursor: pointer;
   }
 
-  .homeButtonMobile{
-    display: block
+  .homeButtonMobile {
+    display: block;
   }
 
-  .homeButtonDesktop{
-    display: none
+  .homeButtonDesktop {
+    display: none;
   }
-  .homeButton{
+  .homeButton {
     flex-direction: column;
     gap: 20px;
   }
 }
-
-
-
-

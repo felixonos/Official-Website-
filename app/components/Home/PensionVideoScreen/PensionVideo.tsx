@@ -110,7 +110,7 @@ const PensionVideo = () => {
               <div className={style.videoLayer2}>
                 <div className={style.videoLayer}>
                   {/* <div >Video here</div> */}
-                  <iframe
+                  {/* <iframe
                     style={{
                       width: "100%",
                       height: "100%",
@@ -122,6 +122,12 @@ const PensionVideo = () => {
                     height="315"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
+                  /> */}
+
+                  <img
+                    src="/assets/images/common/yellowImage.jpeg"
+                    alt=""
+                    style={{ width: "100%", borderRadius: "20px" }}
                   />
                 </div>
               </div>

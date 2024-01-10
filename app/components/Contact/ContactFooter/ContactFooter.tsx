@@ -6,10 +6,9 @@ import styles from "./ContactFooter.module.css";
 // import instagram from "../../../../public/assets/images/socials/instagram.svg";
 // import twitter from "../../../../public/assets/images/socials/twitter.svg";
 
-
-
 import img from "next/image";
 import { Container } from "react-bootstrap";
+import Link from "next/link";
 
 const {
   footerHeader,
@@ -31,26 +30,37 @@ const ContactFooter = () => {
             <div className="col-6 col-md-12">
               <h2 className={` ${footerHeader}`}>Social Media</h2>
               <div className={` ${socialIcons}`}>
-                <img
-                  src={"/assets/images/socials/linkedin.svg"}
-                  alt="LinkedIn"
-                  className={socialIcon}
-                />
-                <img
-                  src={"/assets/images/socials/twitter.svg"}
-                  alt="Twitter"
-                  className={socialIcon}
-                />
-                <img
-                  src={"/assets/images/socials/instagram.svg"}
-                  alt="Instagram"
-                  className={socialIcon}
-                />
-                <img
-                  src={"/assets/images/socials/facebook.svg"}
-                  alt="Facebook"
-                  className={socialIcon}
-                />
+                <Link href="https://www.linkedin.com/company/penaid-limited/">
+                  <img
+                    src={"/assets/images/socials/linkedin.svg"}
+                    alt="LinkedIn"
+                    className={socialIcon}
+                  />
+                </Link>
+
+                <Link href="https://twitter.com/penaidltd">
+                  <img
+                    src={"/assets/images/socials/twitter.svg"}
+                    alt="Twitter"
+                    className={socialIcon}
+                  />
+                </Link>
+
+                <Link href="https://www.instagram.com/penaidltd/">
+                  <img
+                    src={"/assets/images/socials/instagram.svg"}
+                    alt="Instagram"
+                    className={socialIcon}
+                  />
+                </Link>
+
+                <Link href="https://web.facebook.com/penaidltd">
+                  <img
+                    src={"/assets/images/socials/facebook.svg"}
+                    alt="Facebook"
+                    className={socialIcon}
+                  />
+                </Link>
               </div>
             </div>
             <div className="col-6 col-md-12">
@@ -61,7 +71,9 @@ const ContactFooter = () => {
         </div>
         <div className={`col-sm-2 ${social}`}>
           <h2 className={`${footerHeader}`}>Lagos Office</h2>
-          <p className={footerBody}>10, Bode Thomas Street, Surulere, Lagos Nigeria</p>
+          <p className={footerBody}>
+            10, Bode Thomas Street, Surulere, Lagos Nigeria
+          </p>
 
           <p className={`${footerBody} mt-2`}>08137671037</p>
         </div>
@@ -76,8 +88,8 @@ const ContactFooter = () => {
         <div className={`col-sm-3 ${social}`}>
           <h2 className={`${footerHeader}`}>Port Harcourt Office</h2>
           <p className={footerBody3}>
-            13 G.U Ake Eliozu road beside Benita Oil and Gas Filling Station, Eliozu Port Harcourt,
-            Rivers State, Nigeria.{" "}
+            13 G.U Ake Eliozu road beside Benita Oil and Gas Filling Station,
+            Eliozu Port Harcourt, Rivers State, Nigeria.{" "}
           </p>
 
           <p className={`${footerBody} mt-2`}>01-4544827</p>

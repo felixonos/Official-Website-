@@ -59,7 +59,7 @@ function LoanCalculator() {
       <Card
         className={`${styles.calculatorCard} w-100 mt-md-5 border-0 mb-5 rounded-0`}
       >
-        <Row
+        <div
           id="LonCalculator"
           className={`${styles.content} mt-md-2 d-flex justify-content-center`}
         >
@@ -119,29 +119,31 @@ function LoanCalculator() {
                           type="radio"
                           value="radio1"
                           id="radio1"
-                          name="radio1"
+                          name="user"
                           aria-label="..."
                         />
-                        <span
-                          className={`${gbStyle.fontSixTeen} fw-light ms-2`}
+                        <label
+                          htmlFor="radio1"
+                          className={`${gbStyle.fontSixTeen} ${gbStyle.pointer} fw-light ms-2`}
                         >
                           I need a tuition loan
-                        </span>
+                        </label>
                       </li>
                       <li className="list-group-item">
                         <input
                           className={`${styles.checkStyle} form-check-input me-1`}
                           type="radio"
                           value="radio2"
-                          name="radio1"
+                          name="user"
                           id="radio2"
                           aria-label="..."
                         />
-                        <span
-                          className={`${gbStyle.fontSixTeen} fw-light ms-2`}
+                        <label
+                          htmlFor="radio2"
+                          className={`${gbStyle.fontSixTeen} ${gbStyle.pointer} fw-light ms-2`}
                         >
                           I am a pensioner
-                        </span>
+                        </label>
                       </li>
                     </ul>
 
@@ -297,7 +299,7 @@ function LoanCalculator() {
               </Col>
             </Card>
           </Col>
-        </Row>
+        </div>
       </Card>
     </>
   );

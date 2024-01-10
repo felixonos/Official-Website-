@@ -1,12 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
 import styles from "./ContactHeading.module.css";
-const { contactheaderh1, contactheaderp, imageIcon, mainContainerContact } = styles;
+const { contactheaderh1, contactheaderp, imageIcon, mainContainerContact } =
+  styles;
 
 const ContactHeading = () => {
   return (
     <>
-      <div className={`row ${mainContainerContact}`}>
+      <div className={`d-flex ${mainContainerContact}`}>
         <div className="col-2">
           <img
             className={`${imageIcon} d-none d-lg-block`}

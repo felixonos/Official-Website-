@@ -100,7 +100,7 @@ const Header = () => {
                 }`}
                 href="/pensioners"
               >
-                <img src="/assets/images/common/PadiBlack.png" alt="" />
+                <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
               </Link>
             </li>
             <li className={list}>
@@ -110,7 +110,10 @@ const Header = () => {
                 }`}
                 href="/students"
               >
-                <img src="/assets/images/common/CertifiPadi.png" alt="" />
+                <img
+                  src="/assets/images/common/CertifiPadi.png"
+                  alt="certifiLogo"
+                />
               </Link>
             </li>
             <li className={list}>
@@ -131,6 +134,16 @@ const Header = () => {
                 href="/faq"
               >
                 <span className="about">FAQ</span>
+              </Link>
+            </li>
+            <li className={list}>
+              <Link
+                className={`headerNavLink ${
+                  pathname === "/contact/" ? "active" : ""
+                }`}
+                href="/contact"
+              >
+                <span className="about">Contact Us</span>
               </Link>
             </li>
             <li className={list}>

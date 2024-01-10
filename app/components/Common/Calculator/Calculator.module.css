@@ -1,190 +1,193 @@
-.smallTitle{
-    color:  #494846;
-    font-size: 12px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: normal;  
+.smallTitle {
+  color: #494846;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
 }
-.checkStyle:checked{
-    background-color: #FFA500;
-    border-color: #FFA500;
+.checkStyle:checked {
+  background-color: #ffa500;
+  border-color: #ffa500;
 }
-.calDetailsLgTxt{
-    font-size: 64px;
-    line-height: 64px;
+.calDetailsLgTxt {
+  font-size: 64px;
+  line-height: 64px;
 }
-.descriptionTitle{
-    margin-top: 31px;
+.descriptionTitle {
+  margin-top: 31px;
 }
 .amountSection {
-    margin-top: 40px;
+  margin-top: 40px;
 }
-.btnSections{
-    margin-top: 40px; 
+.btnSections {
+  margin-top: 40px;
 }
-.inputSection{
-    margin-top: 16px;
+.inputSection {
+  margin-top: 16px;
 }
-.calPaddingMobile{
-   margin-top: 190px; 
+.calPaddingMobile {
+  margin-top: 190px;
 }
-.listItemSection{
-   margin: 16px 0;
+.listItemSection {
+  margin: 16px 0;
 }
-.piechartSection{
-    width: 40%;
-    position: relative;
+.piechartSection {
+  width: 40%;
+  position: relative;
 }
-.bigScreenSection{
-  margin-top: 32px;  
+.bigScreenSection {
+  margin-top: 32px;
 }
-.amountStyle{
-    font-size: 40px;
-    font-style: normal;
-    font-weight: 900;
-    line-height: normal; 
-    background: linear-gradient(91deg, #FFA500 -8.9%, #53C273 127.26%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent; 
+.amountStyle {
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  background: linear-gradient(91deg, #ffa500 -8.9%, #53c273 127.26%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
-.calculatortitleText{
-    font-weight: 200px;
+.calculatortitleText {
+  font-weight: 200px;
 }
-.formInput{
-    display: flex;
-    padding: 18px 20px;
-    align-items: center;
-    gap: 8px;
-    width: 85%; 
-    border-radius: 12px;
-    border: 1px solid  #EFEFEE;
-    background:  #F7F7F7; 
+.formInput {
+  display: flex;
+  padding: 18px 20px;
+  align-items: center;
+  gap: 8px;
+  width: 85%;
+  border-radius: 12px;
+  border: 1px solid #efefee;
+  background: #f7f7f7;
 }
-.formInput:focus{
-   outline: none; 
-   border-color: #FFA500;
+.formInput:focus {
+  outline: none;
+  border-color: #ffa500;
 }
-.calculatorCard{
-    margin-top: 103px !important;
-    background: #F7F7F7;  
+.calculatorCard {
+  margin-top: 103px !important;
+  background: #f7f7f7;
 }
-.content{
-    padding: 172px 40px 149px 40px;  
+.content {
+  padding: 172px 40px 149px 40px;
 }
-.buttonSyle{
-    padding: 16px 24px;
-    border-radius: 2.5rem;
-    color: white;
-    font-weight: 700;
-    border-style: none;
-    background: rgb(83,194,115);
-    background: linear-gradient(90deg, rgba(83,194,115,1) 0%, rgba(152,182,69,1) 75%, rgba(255,165,0,1) 100%);
+.buttonSyle {
+  padding: 16px 24px;
+  border-radius: 2.5rem;
+  color: white;
+  font-weight: 700;
+  border-style: none;
+  background: rgb(83, 194, 115);
+  background: linear-gradient(
+    90deg,
+    rgba(83, 194, 115, 1) 0%,
+    rgba(152, 182, 69, 1) 75%,
+    rgba(255, 165, 0, 1) 100%
+  );
 }
-
 
 @media (max-width: 768px) {
-    .bigScreenSection {
-      display: none; 
-    }
-    .smallScreenSection {
-      display: inline-block;
-    }
-    .btnIcon{
-        position: relative;
-        top: -0.1rem;
-    }
-      .calPaddingMobile{
-        margin-top: 60px; 
-        }
+  .bigScreenSection {
+    display: none;
+  }
+  .smallScreenSection {
+    display: inline-block;
+  }
+  .btnIcon {
+    position: relative;
+    top: -0.1rem;
+  }
+  .calPaddingMobile {
+    margin-top: 60px;
+  }
 }
-@media (min-width:768px) {
-    .smallScreenSection {
-        display: none; 
-    }
-    .bigScreenSection{
-      display: block;  
-    }
-}
-  
-@media (max-width:768px) {
-    .buttonSyle{
-        width: 100%;
-        justify-content: center;
-        font-size: 14px;
-        font-style: normal;
-        font-weight: 500;
-    }
-    .calDetailsLgTxt{
-        font-size: 28px;
-        font-style: normal;
-        font-weight: 700;
-        line-height: 40px;
-        letter-spacing: -0.84px;
-    }
-    .descMobile{
-        font-size: 16px !important;
-        font-style: normal;
-        font-weight: 400!important;
-        line-height: 32px !important;
-    }
-    .formInput{
-        display: flex;
-        padding: 16px 20px;
-        align-items: center;
-        gap: 8px;
-        width: 90%;
-        border-radius: 36px;  
-    }
-    .imgMobile{
-      width: 50% !important;  
-      position: relative;
-      top: -6rem;
-    }
-    .buttonMobile{
-        position: relative;
-        top: 15rem;
-    }
-    .calculatorCard{
-        background:none  
-    }
-    .firstSectionMobile{
-        background: #F7F7F7;  
-        padding: 35px 0;
-    }
-    .content{
-        padding: 0px;  
-    }
-    .calPaddingMobile{
-        padding: 0 20px;
-    }
-   
-}
-@media (min-width: 765px) {
-    .imgMobile{
-        width: 100% !important;  
-        position: relative;
-        top: 1rem;
-      }
-      .buttonMobile{
-          position: relative;
-          top: 0rem;
-    }
-    
-}
-@media (min-width: 1325px) {
-    .imgMobile{
-        width: 100% !important;  
-        position: relative;
-        top: 7rem;
-      }
-    
-}
-@media (min-width: 2560px) {
-    .imgMobile{
-        width: 90% !important;  
-        position: relative;
-        top: 1rem;
-      } 
+@media (min-width: 768px) {
+  .smallScreenSection {
+    display: none;
+  }
+  .bigScreenSection {
+    display: block;
+  }
 }
 
+@media (max-width: 768px) {
+  .buttonSyle {
+    width: 100%;
+    justify-content: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+  }
+  .content {
+    flex-direction: column;
+  }
+  .calDetailsLgTxt {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: -0.84px;
+  }
+  .descMobile {
+    font-size: 16px !important;
+    font-style: normal;
+    font-weight: 400 !important;
+    line-height: 32px !important;
+  }
+  .formInput {
+    display: flex;
+    padding: 16px 20px;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+    border-radius: 36px;
+  }
+  .imgMobile {
+    width: 50% !important;
+    position: relative;
+    top: -6rem;
+  }
+  .buttonMobile {
+    position: relative;
+    top: 15rem;
+  }
+  .calculatorCard {
+    background: none;
+  }
+  .firstSectionMobile {
+    background: #f7f7f7;
+    padding: 35px 0;
+  }
+  .content {
+    padding: 0px;
+  }
+  .calPaddingMobile {
+    padding: 0 20px;
+  }
+}
+@media (min-width: 765px) {
+  .imgMobile {
+    width: 100% !important;
+    position: relative;
+    top: 1rem;
+  }
+  .buttonMobile {
+    position: relative;
+    top: 0rem;
+  }
+}
+@media (min-width: 1325px) {
+  .imgMobile {
+    width: 100% !important;
+    position: relative;
+    top: 7rem;
+  }
+}
+@media (min-width: 2560px) {
+  .imgMobile {
+    width: 90% !important;
+    position: relative;
+    top: 1rem;
+  }
+}

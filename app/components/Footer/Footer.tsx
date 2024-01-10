@@ -157,7 +157,6 @@ const Footer = () => {
                 href="/pensioners"
               >
                 <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
-                {/* Padi{" "} */}
               </Link>{" "}
             </li>
 
@@ -172,7 +171,6 @@ const Footer = () => {
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
                 />
-                {/* Certifi{" "} */}
               </Link>{" "}
             </li>
           </ul>

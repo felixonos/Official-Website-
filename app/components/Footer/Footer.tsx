@@ -97,8 +97,27 @@ const Footer = () => {
         >
           <h5>Legal</h5>
           <ul className="list-unstyled">
-            <li>Terms & Condition</li>
-            <li>Privacy Policy</li>
+            <li>
+              <Link
+                className={`footerLink ${
+                  pathname === "/terms/" ? "active" : ""
+                }`}
+                href="/terms"
+              >
+                Terms & Condition
+              </Link>{" "}
+            </li>
+
+            <li>
+              <Link
+                className={`footerLink ${
+                  pathname === "/policy/" ? "active" : ""
+                }`}
+                href="/policy"
+              >
+                Privacy Policy
+              </Link>{" "}
+            </li>
           </ul>
         </Col>
         <Col
@@ -157,7 +176,6 @@ const Footer = () => {
                 href="/pensioners"
               >
                 <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
-                {/* Padi{" "} */}
               </Link>{" "}
             </li>
 
@@ -172,7 +190,6 @@ const Footer = () => {
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
                 />
-                {/* Certifi{" "} */}
               </Link>{" "}
             </li>
           </ul>

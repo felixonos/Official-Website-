@@ -97,8 +97,27 @@ const Footer = () => {
         >
           <h5>Legal</h5>
           <ul className="list-unstyled">
-            <li>Terms & Condition</li>
-            <li>Privacy Policy</li>
+            <li>
+              <Link
+                className={`footerLink ${
+                  pathname === "/terms/" ? "active" : ""
+                }`}
+                href="/terms"
+              >
+                Terms & Condition
+              </Link>{" "}
+            </li>
+
+            <li>
+              <Link
+                className={`footerLink ${
+                  pathname === "/policy/" ? "active" : ""
+                }`}
+                href="/policy"
+              >
+                Privacy Policy
+              </Link>{" "}
+            </li>
           </ul>
         </Col>
         <Col

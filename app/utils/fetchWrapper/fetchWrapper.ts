@@ -41,29 +41,53 @@ const authAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SE
 const authUserAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/user/auth`);
 const userProfileAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/client/auth`);
 const userAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/user/client/customer/`);
-const studentAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/student/invite/`);
-const sponsorAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/student/`);
-const loanAxiosInstance = createAxiosInstance(process.env.NEXT_PUBLIC_LOAN_SERVICE_URL + 'sla/applicant/loan/');
-const universityAxiosInstance = createAxiosInstance(process.env.NEXT_PUBLIC_UNIVERSITY_SERVICE_URL + 'sla/university/');
-const institutionAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/institution/`);
-const countriesAxiosInstance = createAxiosInstance(process.env.NEXT_PUBLIC_INSTITUTION_SERVICE_URL+ '');
-const kycAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/kyc/`);
-const requiredDocumentInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/`);
+const faqAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/faq/`
+);
+const studentAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/student/invite/`
+);
+const sponsorAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/student/`
+);
+const loanAxiosInstance = createAxiosInstance(
+  process.env.NEXT_PUBLIC_LOAN_SERVICE_URL + "sla/applicant/loan/"
+);
+const universityAxiosInstance = createAxiosInstance(
+  process.env.NEXT_PUBLIC_UNIVERSITY_SERVICE_URL + "sla/university/"
+);
+const institutionAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/institution/`
+);
+const countriesAxiosInstance = createAxiosInstance(
+  process.env.NEXT_PUBLIC_INSTITUTION_SERVICE_URL + ""
+);
+const kycAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/kyc/`
+);
+const requiredDocumentInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/`
+);
 
 // Creating fetch wrappers
 const fetchAuthWrapper = createFetchWrapper(authAxiosInstance);
-const fectAuthUserWrapper = createFetchWrapper(authUserAxiosInstance)
+const fectAuthUserWrapper = createFetchWrapper(authUserAxiosInstance);
 const fetchUserProfileWrapper = createFetchWrapper(userProfileAxiosInstance);
 const fetchUserWrapper = createFetchWrapper(userAxiosInstance);
 const fetchStudentWrapper = createFetchWrapper(studentAxiosInstance);
 const fetchSponsorWrapper = createFetchWrapper(sponsorAxiosInstance);
 const fetchLoanWrapper = createFetchWrapper(loanAxiosInstance);
 const fetchUniversityWrapper = createFetchWrapper(universityAxiosInstance);
-const fetchInstitutionWrapper:any = createFetchWrapper(institutionAxiosInstance);
+const fetchInstitutionWrapper: any = createFetchWrapper(
+  institutionAxiosInstance
+);
 const fetchCountriesWrapper = createFetchWrapper(countriesAxiosInstance);
 const fetchKYCWrapper = createFetchWrapper(kycAxiosInstance);
 const fetchSponrInviteListWrapper = createFetchWrapper(userAxiosInstance);
-const fetchRequiredDocumentWrapper = createFetchWrapper(requiredDocumentInstance);
+const fetchRequiredDocumentWrapper = createFetchWrapper(
+  requiredDocumentInstance
+);
+const fetchFAQWrapper = createFetchWrapper(faqAxiosInstance);
 
 export {
   fetchAuthWrapper,
@@ -78,5 +102,6 @@ export {
   fetchCountriesWrapper,
   fetchKYCWrapper,
   fetchSponrInviteListWrapper,
-  fetchRequiredDocumentWrapper
+  fetchRequiredDocumentWrapper,
+  fetchFAQWrapper,
 };

@@ -21,6 +21,13 @@ line-height: 24px;
 right: 34.5%
 }
 
+.loaderWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
 @media (max-width: 768px) {
     .faqTitleDetails {
     margin: 63px auto 64px;

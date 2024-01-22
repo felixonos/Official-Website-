@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { AiFillMinusCircle, AiFillPlusCircle } from "react-icons/ai";
 import {
   Container,
@@ -18,6 +18,9 @@ import { pensionerFAQs } from "./pensioners";
 import gbStyle from "../common.module.css";
 import styles from "./Faq.module.css";
 import { useRouter } from "next/navigation";
+import userService from "@/services/user";
+import RoundLoader from "../Common/Loader/RoundLoader";
+
 const {
   faqTitleDetails,
   fontStyle,
@@ -25,7 +28,15 @@ const {
   faqFooterMargin,
   haveAQuestion,
   reachOutText,
+  loaderWrapper,
 } = styles;
+
+type FAQ = {
+  id: string;
+  title: string;
+  description: string;
+};
+type FAQs = FAQ[];
 
 const FaqBlock = ({
   showTabs = true,
@@ -34,7 +45,27 @@ const FaqBlock = ({
 }) => {
   const [activeTab, setActiveTab] = useState("pensioners");
   const [openItem, setOpenItem] = useState("0"); // Initially, open the first item
+
+  const [studentsFAQs, setStudentFAQs] = useState<FAQs>([]);
+
+  const [isLoading, setIsLoading] = useState<[boolean, boolean]>([true, true]);
+
   const route = useRouter();
+
+  useEffect(() => {
+    const fetchFAQ = async () => {
+      try {
+        const data = await userService.loadFAQData();
+        setStudentFAQs(data?.data as FAQs);
+      } catch (error) {
+        console.log(error);
+      } finally {
+        setIsLoading((prev) => [false, false]);
+        // setIsLoading((prev) => [prev[0], false]);
+      }
+    };
+    fetchFAQ();
+  }, []);
 
   const contactUs = () => {
     route.push("/contact");
@@ -72,33 +103,15 @@ const FaqBlock = ({
             <div className="tabs-container">
               <Tabs
                 activeKey={activeTab}
-                onSelect={(k) => (k ? setActiveTab(k) : void 0)}
+                onSelect={(k) => {
+                  setActiveTab(k || "pensioners");
+                }}
                 className=""
               >
                 <Tab
                   eventKey="pensioners"
                   title={
                     <>
-                      {/* <img
-                        className="d-block d-md-none"
-                        src={
-                          activeTab === "pensioners"
-                            ? "/public/assets/images/faq/mobileuser-active.svg"
-                            : "/assets/images/faq/user-not-active.svg"
-                        }
-                        alt="pensioners"
-                        loading="lazy"
-                      />
-                      <img
-                        className="d-none d-md-block"
-                        src={
-                          activeTab === "pensioners"
-                            ? "/public/assets/images/faq/user-active.svg"
-                            : "/assets/images/faq/user-not-active.svg"
-                        }
-                        alt="pensioners"
-                        loading="lazy"
-                      />{" "} */}
                       <PensionerIcon active={activeTab === "pensioners"} />
                       Pensioner
                     </>
@@ -108,26 +121,6 @@ const FaqBlock = ({
                   eventKey="students"
                   title={
                     <>
-                      {/* <img
-                        className="d-block d-md-none"
-                        src={
-                          activeTab === "students"
-                            ? "/public/assets/images/faq/mobilegraduation-cap-active.svg"
-                            : "/assets/images/faq/graduation-cap-not-active.svg"
-                        }
-                        alt="students"
-                        loading="lazy"
-                      />
-                      <img
-                        className="d-none d-md-block"
-                        src={
-                          activeTab === "students"
-                            ? "/public/assets/images/faq/graduation-cap-active.svg"
-                            : "/assets/images/faq/graduation-cap-not-active.svg"
-                        }
-                        alt="students"
-                        loading="lazy"
-                      /> */}
                       <StudentIcon active={activeTab === "students"} />
                       Students
                     </>
@@ -140,64 +133,72 @@ const FaqBlock = ({
 
         <Col md={showTabs ? 9 : 12} className={showTabs ? "" : "mx-auto"}>
           <div className="accordion-container">
-            <Accordion defaultActiveKey={openItem}>
-              {activeTab === "pensioners" &&
-                pensionerFAQs.map((faq, index) => (
-                  <Accordion.Item
-                    key={index}
-                    eventKey={index.toString()}
-                    className="accordion-item-custom"
-                  >
-                    <Accordion.Header
-                      onClick={() =>
-                        setOpenItem(
-                          openItem === index.toString() ? "" : index.toString()
-                        )
-                      }
+            {(isLoading[0] && activeTab === "pensioners") ||
+            (isLoading[1] && activeTab === "students") ? (
+              <div className={loaderWrapper}>
+                <RoundLoader size={45} />
+              </div>
+            ) : (
+              <Accordion defaultActiveKey={openItem}>
+                {activeTab === "pensioners" &&
+                  pensionerFAQs.map((faq, index) => (
+                    <Accordion.Item
+                      key={index}
+                      eventKey={index.toString()}
+                      className="accordion-item-custom"
                     >
-                      <div className="d-flex justify-content-between align-items-start w-100 header-content">
-                        <span style={{ width: "92%" }}>{faq.question}</span>
-                        {openItem === index.toString() ? (
-                          <AiFillMinusCircle className="icon-style" />
-                        ) : (
-                          <AiFillPlusCircle className="icon-style" />
-                        )}
-                      </div>
-                    </Accordion.Header>
-                    <Accordion.Body className="pt-0">
-                      <span style={{ width: "92%" }}> {faq.answer}</span>
-                    </Accordion.Body>
-                  </Accordion.Item>
-                ))}
-              {activeTab === "students" &&
-                studentFAQs.map((faq, index) => (
-                  <Accordion.Item
-                    key={index}
-                    eventKey={index.toString()}
-                    className="accordion-item-custom"
-                  >
-                    <Accordion.Header
-                      onClick={() =>
-                        setOpenItem(
-                          openItem === index.toString() ? "" : index.toString()
-                        )
-                      }
+                      <Accordion.Header
+                        onClick={() =>
+                          setOpenItem(
+                            openItem === index.toString()
+                              ? ""
+                              : index.toString()
+                          )
+                        }
+                      >
+                        <div className="d-flex justify-content-between align-items-start w-100 header-content">
+                          <span style={{ width: "92%" }}>{faq.question}</span>
+                          {openItem === index.toString() ? (
+                            <AiFillMinusCircle className="icon-style" />
+                          ) : (
+                            <AiFillPlusCircle className="icon-style" />
+                          )}
+                        </div>
+                      </Accordion.Header>
+                      <Accordion.Body className="pt-0">
+                        <span style={{ width: "92%" }}> {faq.answer}</span>
+                      </Accordion.Body>
+                    </Accordion.Item>
+                  ))}
+
+                {activeTab === "students" &&
+                  studentsFAQs.map((faq, index) => (
+                    <Accordion.Item
+                      key={faq.id}
+                      eventKey={faq.id}
+                      className="accordion-item-custom"
                     >
-                      <div className="d-flex justify-content-between align-items-center w-100 header-content">
-                        {faq.question}
-                        {openItem === index.toString() ? (
-                          <AiFillMinusCircle className="icon-style" />
-                        ) : (
-                          <AiFillPlusCircle className="icon-style" />
-                        )}
-                      </div>
-                    </Accordion.Header>
-                    <Accordion.Body className="pt-0">
-                      {faq.answer}
-                    </Accordion.Body>
-                  </Accordion.Item>
-                ))}
-            </Accordion>
+                      <Accordion.Header
+                        onClick={() =>
+                          setOpenItem(openItem === faq.id ? "" : faq.id)
+                        }
+                      >
+                        <div className="d-flex justify-content-between align-items-center w-100 header-content">
+                          {faq.title}
+                          {openItem === faq.id ? (
+                            <AiFillMinusCircle className="icon-style" />
+                          ) : (
+                            <AiFillPlusCircle className="icon-style" />
+                          )}
+                        </div>
+                      </Accordion.Header>
+                      <Accordion.Body className="pt-0">
+                        {faq.description}
+                      </Accordion.Body>
+                    </Accordion.Item>
+                  ))}
+              </Accordion>
+            )}
           </div>
         </Col>
       </Row>

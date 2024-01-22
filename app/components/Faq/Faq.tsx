@@ -2,18 +2,8 @@
 
 import React, { useEffect, useState } from "react";
 import { AiFillMinusCircle, AiFillPlusCircle } from "react-icons/ai";
-import {
-  Container,
-  Row,
-  Col,
-  Accordion,
-  Button,
-  Card,
-  Tab,
-  Tabs,
-} from "react-bootstrap";
+import { Container, Row, Col, Accordion, Tab, Tabs } from "react-bootstrap";
 import "./Faq.css";
-import { studentFAQs } from "./student";
 import { pensionerFAQs } from "./pensioners";
 import gbStyle from "../common.module.css";
 import styles from "./Faq.module.css";

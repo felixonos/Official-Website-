@@ -34,7 +34,7 @@ const Header = () => {
   };
 
   const navbarClass = menuOpen ? `${navbar} ${active}` : navbar;
-  console.log(navbarClass, "navbarClass");
+  // console.log(navbarClass, "navbarClass");
 
   // const links = [
   //   { path: "/pensioners", label: "Padi" },

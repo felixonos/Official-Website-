@@ -37,6 +37,7 @@ const FaqBlock = ({
   const [openItem, setOpenItem] = useState("0"); // Initially, open the first item
 
   const [studentsFAQs, setStudentFAQs] = useState<FAQs>([]);
+  const [pensionersFAQs, setPensionersFAQs] = useState<FAQs>([]);
 
   const [isLoading, setIsLoading] = useState<[boolean, boolean]>([true, true]);
 
@@ -45,8 +46,10 @@ const FaqBlock = ({
   useEffect(() => {
     const fetchFAQ = async () => {
       try {
-        const data = await userService.loadFAQData();
-        setStudentFAQs(data?.data as FAQs);
+        const studentFAQData = await userService.loadFAQData();
+        const pensionersFAQData = await userService.loadPlaFAQData();
+        setStudentFAQs(studentFAQData?.data as FAQs);
+        setPensionersFAQs(pensionersFAQData?.data as FAQs);
       } catch (error) {
         console.log(error);
       } finally {
@@ -131,32 +134,28 @@ const FaqBlock = ({
             ) : (
               <Accordion defaultActiveKey={openItem}>
                 {activeTab === "pensioners" &&
-                  pensionerFAQs.map((faq, index) => (
+                  pensionersFAQs.map((faq, index) => (
                     <Accordion.Item
-                      key={index}
-                      eventKey={index.toString()}
-                      className="accordion-item-custom"
-                    >
+                    key={faq.id}
+                    eventKey={faq.id}
+                    className="accordion-item-custom"
+                  >
                       <Accordion.Header
                         onClick={() =>
-                          setOpenItem(
-                            openItem === index.toString()
-                              ? ""
-                              : index.toString()
-                          )
+                          setOpenItem(openItem === faq.id ? "" : faq.id)
                         }
                       >
-                        <div className="d-flex justify-content-between align-items-start w-100 header-content">
-                          <span style={{ width: "92%" }}>{faq.question}</span>
-                          {openItem === index.toString() ? (
+                       <div className="d-flex justify-content-between align-items-center w-100 header-content">
+                          {faq.title}
+                          {openItem === faq.id ? (
                             <AiFillMinusCircle className="icon-style" />
                           ) : (
                             <AiFillPlusCircle className="icon-style" />
                           )}
                         </div>
                       </Accordion.Header>
-                      <Accordion.Body className="pt-0">
-                        <span style={{ width: "92%" }}> {faq.answer}</span>
+                      <Accordion.Body dangerouslySetInnerHTML={{__html: faq.description}} className="pt-0">
+                        {/* {faq.description} */}
                       </Accordion.Body>
                     </Accordion.Item>
                   ))}

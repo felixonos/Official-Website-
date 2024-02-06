@@ -44,6 +44,9 @@ const userAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_USER_SE
 const faqAxiosInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/faq/`
 );
+const faqPlaAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}faq/`
+);
 const studentAxiosInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/student/invite/`
 );
@@ -88,6 +91,7 @@ const fetchRequiredDocumentWrapper = createFetchWrapper(
   requiredDocumentInstance
 );
 const fetchFAQWrapper = createFetchWrapper(faqAxiosInstance);
+const fetchPlaFAQWrapper = createFetchWrapper(faqPlaAxiosInstance);
 
 export {
   fetchAuthWrapper,
@@ -104,4 +108,5 @@ export {
   fetchSponrInviteListWrapper,
   fetchRequiredDocumentWrapper,
   fetchFAQWrapper,
+  fetchPlaFAQWrapper,
 };

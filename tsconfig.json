@@ -34,7 +34,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts"
-  ],
+, "app/components/ChatWidget/ChatWidget.jsx"  ],
   "exclude": [
     "node_modules"
   ]

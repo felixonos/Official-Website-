@@ -18,10 +18,7 @@ const ChatWidget = () => {
   return (
     <div>
       {/* Use the below code snippet to provide real-time updates */}
-      <call-us-selector
-        phonesystem-url="https://1343.3cx.cloud/penaid"
-        party="penaid"
-      ></call-us-selector>
+      <call-us-selector phonesystem-url="https://1343.3cx.cloud" party="penaid"></call-us-selector>
     </div>
   );
 };

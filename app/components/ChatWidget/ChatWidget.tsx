@@ -41,7 +41,7 @@ const ChatWidget = () => {
           className={styles.chatWidget}
           ref={iframeRef}
           onLoad={handleIframeLoad}
-          height={400}
+          height={463}
         />
       )}
     </div>

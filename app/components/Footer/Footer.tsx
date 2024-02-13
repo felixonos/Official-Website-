@@ -6,12 +6,14 @@ import gbStyle from "../common.module.css";
 import styles from "./Footer.module.css";
 import { Container, Row, Col } from "react-bootstrap";
 import { usePathname } from "next/navigation";
+import ChatWidget from "../ChatWidget/ChatWidget";
 
 const Footer = () => {
   const pathname = usePathname();
 
   return (
     <Container>
+      <ChatWidget/>
       <Row className="justify-content-between">
         <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
           <Link href="/">

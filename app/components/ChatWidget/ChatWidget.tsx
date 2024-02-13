@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import { Button } from "react-bootstrap";
-import { BsChatSquare } from "react-icons/bs"; // Import the chat icon
+import { BsChatSquare, BsX } from "react-icons/bs"; // Import the chat and close icons
 import styles from "./ChatWidget.module.css"; // Import CSS module for styling
 
 const ChatWidget = () => {
@@ -17,7 +17,7 @@ const ChatWidget = () => {
       if (contentWindow && contentWindow.document && contentWindow.document.body) {
         const { scrollWidth, scrollHeight } :any= contentWindow.document.body;
         iframeRef.current.width = `${scrollWidth}px`;
-        iframeRef.current.height = `${scrollHeight}px`;
+        iframeRef.current.height = `${400}px`;
       }
     }
   };
@@ -25,9 +25,15 @@ const ChatWidget = () => {
   return (
     <div className={styles.container}>
       <div className={styles.toggleButtonContainer}>
-        <Button onClick={toggleWidget} className={styles.toggleButton}>
-          <BsChatSquare /> {/* Use the chat icon */}
-        </Button>
+        {showWidget ? (
+          <Button onClick={toggleWidget} className={styles.closeButton}>
+            <BsX /> {/* Close icon */}
+          </Button>
+        ) : (
+          <Button onClick={toggleWidget} className={styles.toggleButton}>
+            <BsChatSquare /> {/* Chat icon */}
+          </Button>
+        )}
       </div>
       {showWidget && (
         <iframe

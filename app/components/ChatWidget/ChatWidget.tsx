@@ -15,9 +15,8 @@ const ChatWidget = () => {
     if (iframeRef.current) {
       const { contentWindow } = iframeRef.current;
       if (contentWindow && contentWindow.document && contentWindow.document.body) {
-        const { scrollWidth, scrollHeight } :any= contentWindow.document.body;
+        const { scrollWidth } :any= contentWindow.document.body;
         iframeRef.current.width = `${scrollWidth}px`;
-        iframeRef.current.height = `${400}px`;
       }
     }
   };
@@ -42,6 +41,7 @@ const ChatWidget = () => {
           className={styles.chatWidget}
           ref={iframeRef}
           onLoad={handleIframeLoad}
+          height={400}
         />
       )}
     </div>

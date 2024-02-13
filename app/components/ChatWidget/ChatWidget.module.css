@@ -10,7 +10,7 @@
   position: absolute;
   top: -50px; /* Adjusted for better positioning */
   right: 0;
-    z-index: 1000; /* Set a higher z-index to ensure it's above the iframe */
+  z-index: 1000; /* Set a higher z-index to ensure it's above the iframe */
 }
 
 .toggleButton {
@@ -27,12 +27,26 @@
 .toggleButton:hover {
   background-color: #ffa500;
 }
+.closeButton:hover {
+  background-color: #ffa500;
+}
+
+.closeButton {
+  position: absolute;
+  background-color: #ffa500;
+  top: 0;
+  right: 0;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  z-index: 1001; /* Set a higher z-index to ensure it's above the chat widget */
+}
 
 .chatWidget {
   position: absolute;
   bottom: 0;
   right: 0;
-  z-index: 9999;
+  z-index: 10;
   border: none;
   border-radius: 10px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);

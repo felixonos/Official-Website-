@@ -22,7 +22,7 @@ function Team() {
                 <span className={styles.imgTxt1}>Akinola Sowemimo</span>
                 </Card.Text>
               </Card.Body>
-              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg5.svg" />
+              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/ola.png" />
               </Card>
             </Col>
 
@@ -36,7 +36,7 @@ function Team() {
                 <span className={styles.imgTxt1}>Eyitayo Kanadet</span>
                 </Card.Text>
               </Card.Body>
-              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg6.svg" />
+              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/eyitayo.png" />
               </Card>
             </Col>
 
@@ -50,7 +50,7 @@ function Team() {
                 <span className={`${styles.imgTxt1} text-bold`}>Toheeb Ogunleye</span>
                 </Card.Text>
               </Card.Body>
-              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/aboutusImg7.svg" />
+              <Card.Img variant="top" className="rounded-4" src="/assets/images/aboutus/toheeb.png" />
               </Card>
             </Col>
           </Row>

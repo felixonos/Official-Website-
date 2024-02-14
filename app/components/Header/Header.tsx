@@ -100,7 +100,7 @@ const Header = () => {
                 }`}
                 href="/pensioners"
               >
-                <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
+                <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" height={15}/>
               </Link>
             </li>
             <li className={list}>
@@ -113,6 +113,7 @@ const Header = () => {
                 <img
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
+                  height={15}
                 />
               </Link>
             </li>

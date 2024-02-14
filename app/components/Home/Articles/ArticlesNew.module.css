@@ -1,0 +1,74 @@
+.pen_topdiv {
+  display: flex;
+/* width: 100%; */
+justify-content: space-between;
+align-items: flex-end;
+}
+
+
+.threeIcons {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+gap: 6px;
+flex: 1 0 0;
+  }
+
+  .articleLayer{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    justify-content: center;
+    gap: 11px;
+    margin-top: 56px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .readlayer{
+    justify-content: space-between;
+    display: flex;
+  align-items: center;
+  gap: 222px;
+  }
+
+
+  .readDate{
+    /* width: 75px;
+    height: 22px; */
+    color: var(--penaid-grey-g-800, #3C3B39);
+/* text-align: right; */
+
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+cursor: pointer;
+line-height: 22px; /* 183.333% */
+  }
+
+  .point{
+    cursor: pointer;
+  }
+
+  .cl{
+    color: var(--penaid-orange-o-400, #B37300);
+  text-align: right;
+  }
+  @media (max-width: 728){
+    .cl{
+      gap: 32.888px;
+    }
+  }

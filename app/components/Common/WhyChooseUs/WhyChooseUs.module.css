@@ -1,0 +1,67 @@
+.cardEffect {
+  background: var(--penaid-grey-g-20);
+   transition: all 0.5s ease-in-out 0.1s;
+}
+.cardEffect:hover {
+  transform: scale(1.02);
+}
+.whyChooseUs{
+font-size: 48px;
+line-height: 72px;
+}
+.rowMarginbottom{
+  margin-bottom: 102px
+}
+.mainContent{
+margin-top: 145px;  
+}
+.fwBolder{
+  font-weight: 900
+}
+
+.stroke {
+  position: relative;
+  display: inline-block;
+}
+.starSize{
+width: 5%;
+  top: 125px;
+  left: 0px;
+}
+.stroke::before {
+  content: ' ';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 200px;
+  height: 20px;
+  background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+  background-position: bottom center;
+}
+
+
+@media (max-width: 768px) {
+ .whyChooseUs{
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.stroke{
+  font-size: 20px;
+  line-height: 32px;
+}
+.stroke::before {
+  width: 80px; 
+}
+  .fwMobile{
+    line-height: 0;   
+  }
+  .rowMarginbottom{
+      margin-bottom: 32px
+  }
+  .starSize{
+  top: 0px;
+}
+}

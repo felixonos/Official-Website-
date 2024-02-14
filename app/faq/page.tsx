@@ -1,21 +1,48 @@
-import React from 'react'
+import React from "react";
+import FaqBlock from "../components/Faq/Faq";
+import Subscription from "../components/Common/Subscribe/Subscription";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "FAQ",
+  description: "FAQ",
+  keywords:
+    "loans, students, student loan,pensioners,Retirement,School fees, pensioners loan, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",
+  alternates: {
+    canonical: `https://devwebsite.penaid.co/faq`,
+    languages: {
+      "en-US": `en-US`,
+    },
+  },
+  verification: {
+    google: "google-verification add your ID here",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    nocache: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      // noimageindex: true,
+      // 'max-video-preview': -1,
+      // 'max-image-preview': 'large',
+      // 'max-snippet': -1,
+    },
+  },
+};
 
 const Faq = () => {
   return (
     <main>
-        FAQ
-      NOTE: <strong>MAIN TAG</strong> wrapper is full width. THE WHITE BACKGROUND I AM ON.
-      
       <section>
-        <div> <strong>SECTION TAG</strong> Wrapper  has a constant margin throughout the application.
-          If you need to add the constant side margin inside a page  use <strong>SECTION TAG</strong> JUST LIKE YOU SEE THE GREEN COVER</div>
+        <FaqBlock showTabs={true} showHeader={true} showFooter={true} />
       </section>
-
-      <div> If inside a page you have a mix of full width and no full width, you can use any other block tags aside header, section, and footer to get full width</div>
-
-      <p>SATOSHI FONT IS APPLIED GLOBALLY</p>
+      <div className="d-block d-md-none">
+        <Subscription />
+      </div>
     </main>
-  )
-}
+  );
+};
 
-export default Faq
+export default Faq;

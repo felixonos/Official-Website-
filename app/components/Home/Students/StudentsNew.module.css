@@ -1,0 +1,66 @@
+.greenStudent {
+  padding: 20px;
+  margin-bottom: 40px;
+  position: relative;
+  width: 100%;
+  background-position-x: 100%;
+  background-position-y: 100%;
+  background-size: 80px;
+  background-image: url("/assets/images/common/newgreenStar.svg");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnlayer {
+  gap: 10px;
+}
+
+h2 em.edu::before {
+  background: url("/assets/images/common/VectorStroke.svg") no-repeat;
+  width: 200px;
+  position: absolute;
+  background-size: 200px;
+  top: 80%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-position-x: -10px;
+  background-position-y: 20px;
+}
+
+.learn {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .greenStudent {
+    background-position-y: 108%;
+    background-size: 30px;
+    padding: 0px;
+  }
+  .h3head {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25.557px;
+  }
+  .h6list {
+    font-size: 12px;
+  }
+  .learn {
+    font-size: 12px;
+  }
+  .btnlayer {
+    gap: 10px;
+  }
+
+  h2 em.edu::before {
+    width: 100px;
+    position: absolute;
+    background-size: 100%;
+    top: 73%;
+    left: 57%;
+    transform: translateX(-50%);
+  }
+}

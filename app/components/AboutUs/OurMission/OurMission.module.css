@@ -1,0 +1,11 @@
+@media (max-width: 757px) {
+  .smallScreenFont{
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+  }
+}
+.customStyle{
+  letter-spacing: 3.36px;
+}

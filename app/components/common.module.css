@@ -1,0 +1,302 @@
+.wordEmp {
+  background: linear-gradient(
+    158deg,
+    #ffa500 17.32%,
+    rgba(83, 194, 115, 0.91) 57.39%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Satoshi;
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 72px;
+}
+
+.h1LightWeight {
+  color: #494846;
+  font-family: Satoshi;
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 80px;
+}
+
+.testimonialCard {
+  border-radius: 32px;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+.testimonialCard .title {
+  font-size: 12px;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.primaryButtonGradient {
+  /* color: var(--penaid-grey-g-0, #FFF); */
+  background: linear-gradient(
+    94deg,
+    #ffa500 25.45%,
+    rgba(83, 194, 115, 0.94) 114.93%
+  );
+}
+
+.titleChip {
+  border-radius: 20px;
+  padding: 12px 20px;
+  gap: 8px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 2.88px;
+  display: inline;
+}
+
+.fontFourTeen {
+  color: #494846;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.fontSixTeen {
+  color: #494846;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+.fontSixTeen.lightGreBg {
+  color: var(--penaid-grey-g-60, #bfbfbf);
+}
+.titleChipSmall {
+  display: flex;
+  padding: 12px 20px;
+  align-items: center;
+  color: #32312f;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border-radius: 32px;
+  background: #f7f7f7;
+}
+
+.orangeHeader {
+  border-radius: 20px;
+  background: #fff6e6;
+  color: #ffa500;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 3.36px;
+}
+.titleChip.green {
+  color: var(--penaid-green-g-300, #54c174);
+  background: var(--penaid-green-g-50, #eef9f1);
+}
+
+.titleChip.grey {
+  color: var(--penaid-grey-g-600, #575654);
+  background: var(--penaid-grey-g-30, #efefee);
+  text-align: center;
+}
+
+.titleChip.orange {
+  color: var(--penaid-orange-o-300, #ffa500);
+  background: var(--penaid-orange-o-50, #fff6e6);
+}
+
+.subtitleText {
+  color: #494846;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.greyContainer {
+  background: rgba(247, 247, 247, 1);
+}
+
+.listContainer {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  align-self: stretch;
+  border-radius: 32px;
+  flex-grow: 1;
+}
+.listContent {
+  background: var(--penaid-grey-g-20, #f7f7f7);
+}
+
+.typeColor {
+  background: linear-gradient(143deg, #ffa500 16.58%, #53c273 122.51%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -1.44px;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.p1 {
+  color: var(--penaid-grey-g-100, #90908f);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px; /* 157.143% */
+}
+
+.readMore {
+  width: 61px;
+  height: 22px;
+  color: var(--penaid-orange-o-400, #b37300);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 22px; /* 183.333% */
+  text-decoration-line: underline;
+}
+
+.read {
+  color: var(--penaid-grey-g-900, #32312f);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  justify-content: center;
+  margin-top: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.buttonProp {
+  padding: 16px 48px;
+  border-radius: 2.5rem;
+  color: white;
+  font-weight: 700;
+  border-style: none;
+  background: rgb(83, 194, 115);
+  background: linear-gradient(
+    90deg,
+    rgba(83, 194, 115, 1) 0%,
+    rgba(152, 182, 69, 1) 75%,
+    rgba(255, 165, 0, 1) 100%
+  );
+}
+
+.buttonProp:hover {
+  background: #ffa500;
+}
+
+@media (max-width: 996px) {
+  .buttonProp {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .primaryButtonGradient {
+    /* padding: 7px; */
+    font-size: 12px;
+  }
+  .typeColor {
+    font-size: 20px;
+  }
+  .listContainer {
+    padding: 20px;
+  }
+}
+@media (max-width: 436px) {
+  .buttonProp {
+    padding: 16px;
+  }
+}
+
+.strokeColor {
+  background: linear-gradient(
+    92deg,
+    #ffa500 19.18%,
+    rgba(83, 194, 115, 0.94) 51.61%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Satoshi;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 72px;
+}
+.strokeTypeA {
+  background: linear-gradient(
+    120deg,
+    #ffa500 0.26%,
+    rgba(83, 177, 115, 0.91) 55.09%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Satoshi;
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 4.5rem;
+}
+
+@media (max-width: 379px) {
+  .buttonProp {
+    /* padding: 11px; */
+    font-size: 11px;
+  }
+}
+
+.gradientGreen {
+  background: rgb(83, 194, 115);
+  background: linear-gradient(
+    90deg,
+    rgba(83, 194, 115, 1) 0%,
+    rgba(152, 182, 69, 1) 75%,
+    rgba(255, 165, 0, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.chooseUsChip {
+  background: radial-gradient(
+    1952.2% 100.9% at 100% 110.19%,
+    #ffa500 0%,
+    rgba(83, 194, 115, 0.91) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

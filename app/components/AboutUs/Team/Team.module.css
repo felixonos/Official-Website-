@@ -1,0 +1,31 @@
+.addOnStyleCOO{
+    border-radius: 24px;
+    background:  #32312F; 
+    color: #fff; 
+    letter-spacing: 3.36px;
+}
+.addOnStyleCEO{
+    border-radius: 24px;
+    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
+    background: var(--penaid-grey-g-20, #F7F7F7);  
+    letter-spacing: 3.36px;
+}
+.addOnStyleCTO{
+    border-radius: 24px;
+    border: 1px solid var(--penaid-grey-g-50, #CCCCCB);
+    background: var(--penaid-grey-g-20, #F7F7F7);  
+    letter-spacing: 3.36px;
+}
+.cooCardStyle{
+    border-radius: 16px;
+    background: var(--penaid-grey-g-20, #F7F7F7);  
+    letter-spacing: 3.36px;
+}
+.imgTxt1{
+    color:  #494846;
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}

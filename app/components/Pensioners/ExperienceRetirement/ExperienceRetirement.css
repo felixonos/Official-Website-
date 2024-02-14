@@ -1,0 +1,26 @@
+.striker {
+    position: relative;
+    display: inline-block;
+    color: var(--penaid-green-g-300)
+}
+
+.striker::before {
+    content: " ";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 90px;
+    height: 20px;
+    background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+    background-position: bottom center;
+}
+
+@media (max-width: 768px) {
+	.striker{
+    font-size: 20px;
+    line-height: 32px;
+  }
+  .striker::before {
+    width: 45px; 
+  }
+}

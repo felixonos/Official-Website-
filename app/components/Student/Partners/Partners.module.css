@@ -1,0 +1,134 @@
+.formInput{
+  display: flex;
+  padding: 16px 24px;
+  align-items: center;
+  gap: 8px;
+  border-radius: 40px;
+  border: 1px solid  #CCCCCB; 
+}
+.buttonElementMargin{
+  margin: 8px 13px;
+}
+.logCardStyle{
+  width: 310px;
+  margin-bottom: 80px;
+  border-radius: 16px;
+  border: 1px solid var(--penaid-grey-g-30, #EFEFEE);
+  background: var(--penaid-grey-g-0, #FFF);
+}
+.listUniSection{
+  margin-top: 60px;
+  margin-bottom: 88px;
+}
+.iconMobile{
+  position: relative;
+  top: 0.2rem;
+}
+.bottomSection{
+  margin-top: 93px;
+  margin-bottom: 82px;
+}
+.titleChipExtra{
+  border-radius: 20px;
+ background:  #FFF6E6;
+ color:  #FFA500;
+ text-align: center;
+ font-size: 14px;
+ font-style: normal;
+ font-weight: 500;
+ line-height: normal;
+ letter-spacing: 3.36px;
+}
+.ourPartnerHeaderTxt{
+     font-size: 48px;
+    line-height: 72px;
+}
+.inputContainer{
+  display: flex;
+  align-items: center;
+  margin-top: 44px;
+}
+.iconContainer {
+  position: relative;
+  right: 2.5rem;
+  top: -1.5rem;
+}
+.ourPartnerContainer{
+  margin-top: 81px;
+}
+.uniApplyLink{
+  color: #54C174;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal; 
+}
+.stroke {
+	position: relative;
+	display: inline-block;
+}
+.stroke::before {
+	content: ' ';
+	position: absolute;
+	bottom: -5px;
+	left: 0;
+	width: 200px;
+	height: 20px;
+	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
+	background-position: bottom center;
+}
+@media (min-width:768px) {
+  .logoMobile{
+    margin-top: 0rem;
+  }
+}
+@media (max-width:768px) {
+  .headerMobile{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  .mobileSize{
+    width:100% !important;
+  }
+  .iconMobile{
+    position: relative;
+  }
+  .listUniSection{
+    margin-top: 32px;
+    margin-bottom: 46px;
+  }
+  .btnMobileView{
+    padding: 16px 48px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+}
+  .inputContainer{
+    margin-bottom: 0 !important;
+  }
+  .logoMobile{
+    margin-top: 3rem;
+  }
+  .formInput{
+    display: flex;
+    font-size: 14px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .stroke{
+    font-size: 20px;
+    line-height: 32px;
+  }
+  .stroke::before {
+    width: 60px; 
+  }
+  .chipMobile{
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center !important;
+  }
+}

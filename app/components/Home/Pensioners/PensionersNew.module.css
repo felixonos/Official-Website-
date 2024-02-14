@@ -1,0 +1,103 @@
+/* .P5{
+    font-size: 12px;
+  } */
+.getStart {
+  font-size: 24px;
+  /* font-style: normal; */
+  font-weight: 700;
+}
+
+.h2head {
+  font-size: 40px;
+}
+.header {
+  padding: 20px;
+  padding: 20px;
+  margin-bottom: 40px;
+  position: relative;
+  width: 100%;
+  background-position-x: 5%;
+  background-position-y: 50%;
+  background-size: 100px;
+  background-image: url("/assets/images/common/pensionStar.svg");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imgStar {
+  width: 100%;
+}
+.btnlayer {
+  gap: 10px;
+}
+
+h2 em.padi:before {
+  width: 6%;
+  background-size: 100%;
+  background-position-x: 2px;
+  background-position-y: 60px;
+}
+
+.learn {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .r3 {
+    position: relative;
+    margin-top: -55px;
+    left: 10px;
+  }
+  .p1 {
+    font-size: 12px;
+  }
+
+  .h2head {
+    font-size: 18px;
+    /* margin-bottom: 30px; */
+    font-weight: 500;
+    line-height: 30px;
+  }
+  .h3head {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25.557px;
+  }
+  .h6list {
+    font-size: 12px;
+  }
+  .learn {
+    font-size: 12px;
+  }
+
+  .header {
+    padding: 0px;
+    background-position-x: 5%;
+    background-position-y: -9%;
+    background-size: 50px;
+  }
+
+  .imgStar {
+    width: 50%;
+  }
+  .btnlayer {
+    gap: 10px;
+  }
+
+  h2 em.padi:before {
+    width: 12%;
+    background-size: 100%;
+    /* background-position-x: px; */
+    background-position-y: 19px;
+  }
+
+  .getStart {
+    display: none;
+  }
+  .penBtn {
+    padding: 10px;
+  }
+}

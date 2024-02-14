@@ -1,0 +1,49 @@
+.mainContainerContact {
+  margin-top: 60px;
+  margin-bottom: 30px;
+  /* line-height: 32px; */
+}
+
+.contactheaderh1 {
+  font-size: 56px;
+  font-weight: 900;
+  font-family: Satoshi Bold;
+  /* line-height: 75.6px; */
+  color: #3c3b39;
+}
+
+.contactheaderp {
+  font-size: 20px;
+  font-weight: 400;
+  font-family: Satoshi Medium;
+  color: #3c3b39;
+}
+
+.imageIcon {
+  margin-left: 68%;
+  height: 72px;
+  width: 72px;
+}
+
+/* media  queries */
+@media screen and (max-width: 700px) {
+  /* Your CSS rules for mobile screens go here */
+
+  .contactheaderh1 {
+    font-size: Satoshi Bold;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 40px;
+    letter-spacing: 0em;
+    text-align: center;
+  }
+
+  .contactheaderp {
+    font-family: Satoshi Medium;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0em;
+    text-align: center;
+  }
+}

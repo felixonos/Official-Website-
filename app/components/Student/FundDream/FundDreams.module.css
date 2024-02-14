@@ -1,0 +1,62 @@
+.bgHeader{
+    color:  #3C3B39;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 72px;
+}
+.subTitleTxt{
+    font-style: normal;
+    font-weight: 200;
+    position: relative;
+    top: 16px;
+}
+.btnSection{
+   margin-top: 32px; 
+   margin-bottom: 137px;
+}
+
+
+@media (min-width:768px) {
+    .secondImgMobileView{
+        display: none;
+    }  
+    .firstImgDesktop{
+        display:block; 
+    } 
+}
+@media (max-width: 768px) {
+    .titleResponsive{
+        padding: 6px !important;
+        width: max-content;
+        font-size: 12px !important;
+    }
+    .btnSection{
+        margin-top: 32px; 
+        margin-bottom: 30px;
+     }
+    .btnMobileView{
+        padding: 16px 20px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+    }
+    .firstImgDesktop{
+       display: none; 
+    }
+    .secondImgMobileView{
+        display: block;
+    } 
+    .bgHeader{
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 40px;
+    }
+    .subTitleTxt{
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;  
+    }
+}

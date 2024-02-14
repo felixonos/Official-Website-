@@ -1,0 +1,132 @@
+.header-content {
+color: var(--penaid-grey-g-700);
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+padding: 8px 0px;
+}
+.faq{
+  color: var(--penaid-grey-g-800);
+  font-size: 54px;
+}
+.icon-style {
+  height: 24px;
+  width: 24px;
+}
+
+.accordion-button::after,
+.accordion-button:not(.collapsed)::after {
+  display: none;
+}
+
+.accordion-header {
+  border: none;
+}
+
+.nav-item {
+  margin-bottom: 20px;
+}
+
+.nav-tabs{
+  display:flex;
+  flex-direction: column;
+  border: none
+}
+
+.nav-tabs .nav-link {
+  display:flex;
+  gap:12px;
+  width: 92%;
+  padding: 16px 16px;
+  text-align: left;
+  border-radius: 12px;
+  border: none;
+  color: var(--penaid-grey-g-80);
+  background: var(--penaid-grey-g-20);
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--penaid-green-g-300);
+  background: var(--penaid-green-g-50);
+}
+
+.accordion-button:not(.collapsed),
+.accordion-body,
+.accordion-item:last-of-type .accordion-button.collapsed {
+  background: var(--penaid-grey-g-20)
+}
+
+.accordion-button:not(.collapsed) {
+  box-shadow: none
+}
+
+.accordion-button:focus,
+.accordion-button:active {
+  border-color: var(--penaid-grey-g-20);
+  box-shadow: none
+}
+.accordion-button,
+.accordion-item {
+  border: none;
+  background: var(--penaid-grey-g-20);
+  border-radius: 14px
+}
+
+.accordion-item-custom .accordion-item,
+.accordion-item:first-of-type,
+.accordion-item:first-of-type .accordion-button {
+  border-radius: 14px
+}
+
+.accordion-item-custom:not(:last-child) {
+  margin-bottom: 12px;
+}
+.accordion-body {
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  color: var(--penaid-grey-g-300)
+}
+@media (max-width: 768px) {
+    .nav-tabs{
+      flex-direction: row;
+      justify-content: center;
+      background: var(--penaid-grey-g-20);
+      align-items: center;
+      font-size: 16px;
+      border-radius: 40px;
+      margin-bottom: 32px
+    }
+    .nav-item{
+      width:50%;
+    }
+    .icon-style {
+      width: 10.2px;
+      height: 10.2px;
+      }
+   .nav-link {
+       width:100%;
+    }
+
+    .nav-item{
+      padding: 8px 0px 8px 8px;
+      margin-bottom:0;
+    }
+    .nav-tabs .nav-link.active {
+      background: var(--penaid-green-g-300);
+      border-radius: 30px;
+      color: white;
+    }
+    .header-content {
+      line-height: 18px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .accordion-body {
+      line-height: 18px;
+      font-size: 12px;
+      font-weight: 400;
+    }
+}

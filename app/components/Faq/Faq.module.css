@@ -1,0 +1,47 @@
+.fontStyle{
+width: 70%;
+text-align: center;
+}
+
+.faqTitleDetails {
+    margin: 92px auto 64px;
+}
+
+.faqFooterMargin{
+    margin: 120px auto 137px
+}
+
+.reachOutText{
+color: var(--penaid-grey-g-700);
+width: 35%;
+line-height: 24px;
+}
+
+.customRight{
+right: 34.5%
+}
+
+.loaderWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
+@media (max-width: 768px) {
+    .faqTitleDetails {
+    margin: 63px auto 64px;
+    }
+   .faqFooterMargin{
+    margin-top: 72px
+   }
+   .reachOutText{
+    width: 40%
+   }
+   .faqFooterMargin{
+    margin-bottom:  0px
+}
+    .fontStyle{
+    width: 100%;
+    }
+}

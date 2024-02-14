@@ -71,7 +71,11 @@ const Footer = () => {
                 }`}
                 href="/pensioners"
               >
-                <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
+                <img 
+                  src="/assets/images/common/PadiBlack.png" 
+                  alt="padiLogo" 
+                  height={15}
+                />
                 {/* Padi{" "} */}
               </Link>{" "}
             </li>
@@ -86,6 +90,8 @@ const Footer = () => {
                 <img
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
+                  height={15}
+
                 />
                 {/* Certifi{" "} */}
               </Link>{" "}
@@ -177,7 +183,11 @@ const Footer = () => {
                 }`}
                 href="/pensioners"
               >
-                <img src="/assets/images/common/PadiBlack.png" alt="padiLogo" />
+                <img 
+                  src="/assets/images/common/PadiBlack.png" 
+                  alt="padiLogo"                   
+                  height={15}
+                />
               </Link>{" "}
             </li>
 
@@ -191,6 +201,7 @@ const Footer = () => {
                 <img
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
+                  height={15}
                 />
               </Link>{" "}
             </li>

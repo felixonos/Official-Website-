@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   keywords:
     "loans, students, student loan,pensioners,Retirement,School fees, pensioners loan, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",
   alternates: {
-    canonical: `https://devwebsite.penaid.co/`,
+    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL,
     languages: {
       "en-US": `en-US`,
     },
@@ -42,12 +42,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://devwebsite.penaid.co",
+    url: process.env.NEXT_PUBLIC_SEO_BASE_URL!,
     title: "Penaid Limited",
     description: "Financing for Learners and Pensioners",
     images: [
       {
-        url: "https://devwebsite.penaid.co/assets/images/common/MicrosoftTeams-image.png",
+        url:
+          process.env.NEXT_PUBLIC_SEO_BASE_URL! +
+          "assets/images/common/MicrosoftTeams-image.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

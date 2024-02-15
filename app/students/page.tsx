@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   keywords:
     "loans, students, student loan,School fees, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, fintech, sdg, tuition finance, specialty finance,",
   alternates: {
-    canonical: `https://devwebsite.penaid.co/students`,
+    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `students`,
     languages: {
       "en-US": `en-US`,
     },
@@ -37,12 +37,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://devwebsite.penaid.co/students",
+    url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "students",
     title: "Penaid Limited",
     description: "Penaid for students | making education accessible for all",
     images: [
       {
-        url: "https://devwebsite.penaid.co/assets/images/common/Certifi.png",
+        url:
+          process.env.NEXT_PUBLIC_SEO_BASE_URL! +
+          "assets/images/common/Certifi.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

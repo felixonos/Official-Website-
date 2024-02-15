@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   keywords:
     "loans,pensioners,Retirement, pensioners loan, Best loan rates, Low interest loans, loan repayment options, Impact, consumer finance, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",
   alternates: {
-    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `/pensioners`,
+    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `pensioners`,
     languages: {
       "en-US": `en-US`,
     },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "/pensioners",
+    url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "pensioners",
     title: "Penaid Limited",
     description:
       "Penaid for pensioners | financial solution easily accessible for pensioners",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       {
         url:
           process.env.NEXT_PUBLIC_SEO_BASE_URL! +
-          "/assets/images/common/Padi.png",
+          "assets/images/common/Padi.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

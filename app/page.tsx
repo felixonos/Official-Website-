@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       {
         url:
           process.env.NEXT_PUBLIC_SEO_BASE_URL! +
-          "/assets/images/common/MicrosoftTeams-image.png",
+          "assets/images/common/MicrosoftTeams-image.png",
         width: 1200,
         height: 630,
         alt: "Text Image",

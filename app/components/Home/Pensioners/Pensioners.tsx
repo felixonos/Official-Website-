@@ -164,7 +164,7 @@ const Pensioners = () => {
               className={`${gbStyle.primaryButtonGradient} ${style.penBtn} penButton`}
               onClick={scrollToLoanCalculator}
             >
-              Get a Loaddn in less than 5 minutes
+              Get a Loan in less than 5 minutes
             </button>
             <a
               className={`${style.learn} text-center align-self-center`}

@@ -6,7 +6,7 @@ const callApi = async (
   method = "get",
   data: any = null,
 ) => {
-  const baseURL = config.devPLA;
+  const baseURL = process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL
   try {
     const response = await axios({
       url: `${baseURL}${url}`,

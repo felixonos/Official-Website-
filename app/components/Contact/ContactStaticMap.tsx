@@ -8,12 +8,14 @@ const ContactStaticMap = () => {
   return (
     <div className="container d-flex justify-content-center align-items-center mt-5">
       {/* <div className={contactFormMap}> */}
-        <iframe
-          src={mapUrl}
-          loading="lazy"
-            className={contactFormMap}
-        />{" "}
-      {/* </div> */}
+
+      <iframe
+        width="720"
+        height="600"
+        scrolling="no"
+        src="https://maps.google.com/maps?width=720&amp;height=600&amp;hl=en&amp;q=Penaid,%2010%20Bode%20Thomas%20Rd,%20Surulere,%20Lagos%20100001,%20Lagos+(Penaid)&amp;t=&amp;z=19&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+      >
+      </iframe>
     </div>
   );
 };

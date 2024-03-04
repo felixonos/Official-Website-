@@ -39,7 +39,7 @@ const ContactForm: React.FC = () => {
     { resetForm }: { resetForm: () => void }
   ) => {
     // Handle your API request here (e.g., using Axios)
-    callApi("/contactdetail/send-form-entry", "POST", values)
+    callApi("contactdetail/send-form-entry", "POST", values)
       .then((res) => {
         console.log(res);
         resetForm();

@@ -10,6 +10,8 @@ import styles from "./Faq.module.css";
 import { useRouter } from "next/navigation";
 import userService from "@/services/user";
 import RoundLoader from "../Common/Loader/RoundLoader";
+import plaFaq from "../../../public/assets/faqs/faq.json";
+import slaFaq from "../../../public/assets/faqs/faq1.json";
 
 const {
   faqTitleDetails,
@@ -46,10 +48,10 @@ const FaqBlock = ({
   useEffect(() => {
     const fetchFAQ = async () => {
       try {
-        const studentFAQData = await userService.loadFAQData();
-        const pensionersFAQData = await userService.loadPlaFAQData();
-        setStudentFAQs(studentFAQData?.data as FAQs);
-        setPensionersFAQs(pensionersFAQData?.data as FAQs);
+        const studentFAQData = slaFaq as FAQs;
+        const pensionersFAQData = plaFaq as FAQs;
+        setStudentFAQs(studentFAQData);
+        setPensionersFAQs(pensionersFAQData);
       } catch (error) {
         console.log(error);
       } finally {

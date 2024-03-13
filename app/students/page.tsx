@@ -113,11 +113,11 @@ const Students = () => {
     <main>
       <FundDreams />
       <PartnerSection />
-      <LoanCalculator />
-      <HowItWorkSection
+      {/* <LoanCalculator /> */}
+      {/* <HowItWorkSection
         steps={stepsData}
         imagePath="/assets/images/students/StudentLadypix.svg"
-      />
+      /> */}
       <WhyChooseUs cardData={cardDetails} />
       <StudentEligibility />
       <Subscription />

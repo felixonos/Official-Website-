@@ -1,17 +1,58 @@
-.txtWidth{
-    /* width: 70% */
+.txtWidth {
+  /* width: 70% */
+  color: var(--Penaid-Green-G500, #337647);
+  text-align: center;
+  font-family: ROLNER;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 72px;
 }
+
 .iframeHeight {
   height: 630px;
 }
 
-
 @media (max-width: 768px) {
-  .iframeHeight {
-    height: 300px; 
-  }
-  .txtWidth{
-    width: 90%
-}
+  /* .iframeHeight {
+    height: 300px;
+  } */
+  /* .txtWidth {
+    width: 90%;
+  } */
 }
 
+.imgContainer {
+  position: relative;
+  /* background: url("/assets/images/pensioners/penBackdrop.png") no-repeat; */
+  background: url("../../../../public/assets/images/pensioners/penBackdrop.png")
+    no-repeat;
+  background-size: cover;
+  width: 100%; /* Set width of container */
+  /* height: 630px; */
+  /* padding-inline: 30px; */
+  /* background-size: contain; */
+  background-position: center;
+}
+
+.txtCont {
+  border-radius: 24px;
+  background: var(--Penaid-Grey-G20, #f7f7f7);
+  display: flex;
+  /* width: 1068px; */
+  padding-inline: 25%;
+  height: 455px;
+  align-self: center;
+  align-items: center;
+}
+
+.wrapperTxt {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  padding-bottom: 40px;
+}
+
+.content {
+  align-self: center;
+}

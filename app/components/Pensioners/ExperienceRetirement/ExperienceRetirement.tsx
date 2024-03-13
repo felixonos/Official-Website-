@@ -19,20 +19,22 @@ const ExperienceRetirement = () => {
   const processedVideoSrc = "https://www.youtube.com/embed/qonmqDJpptA";
 
   return (
-    <Container>
-      <Row className="justify-content-center">
-        <div className="text-center">
-          <div className={`${commonStyle.titleChip} ${commonStyle.green}`}>
-            <span className={`${commonStyle.gradientGreen}`}>PENSIONERS</span>
-          </div>
-          <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
-            Choose <span className={`striker`}>Padi</span> for an Empowered
-            Retirement Journey
-          </h2>
-        </div>
+    <Card
+      className={`${styles.imgContainer} w-100 mt-md-5 border-0 mb-5 rounded-0`}
+    >
+      <Row className="d-flex justify-content-center">
+        <Col className={styles.wrapperTxt}>
+          <Col xs={12} md={8} className={styles.content}>
+            <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
+              No one loves pensioners like we do
+            </h2>
+          </Col>
+          <Card className={`${styles.txtCont} border-0`}>i want this</Card>
+          {/* </div> */}
+        </Col>
       </Row>
 
-      <Card className="border-0 mt-5">
+      {/* <Card className="border-0 mt-5">
         <Card.Body className="border-0 p-0">
           <iframe
             className={styles.iframeHeight}
@@ -42,8 +44,8 @@ const ExperienceRetirement = () => {
             allowFullScreen
           ></iframe>
         </Card.Body>
-      </Card>
-    </Container>
+      </Card> */}
+    </Card>
   );
 };
 

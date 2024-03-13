@@ -60,9 +60,9 @@
 .heroRightImageContainer {
     min-height: 300px;
     min-width: 300px;
-    background: linear-gradient(#fff, #fff) padding-box,
+    /* background: linear-gradient(#fff, #fff) padding-box,
         linear-gradient(90.67deg, #ffa500 3.26%, rgba(83, 194, 115, 0.91) 77.63%) border-box !important;
-    border-radius: 1.5rem 0rem;
+    border-radius: 1.5rem 0rem; */
     border: 3px solid transparent;
     overflow: hidden;
 }

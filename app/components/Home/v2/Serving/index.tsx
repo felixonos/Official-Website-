@@ -15,12 +15,24 @@ const Serving = () => {
       </div>
       <div className={styles.videoWrapper}>
         <div className={styles.videoBox}>
-          <img
+          <div className={styles.videoBoxInner}>
+            <iframe
+              width="100%"
+              height="100%"
+              src="https://www.youtube-nocookie.com/embed/9YIFYV0EjMw?si=JFp_E2C6MiSJDkBU&amp;controls=0"
+              title="THE UNUSUAL - The Penaid Story"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen={true}
+            ></iframe>
+          </div>
+
+          {/* <img
             className={styles.playVideoBtn}
             src="/assets/icons/Play.png"
             alt="Play Button Icon"
             loading="lazy"
-          />
+          /> */}
         </div>
       </div>
     </section>

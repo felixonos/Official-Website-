@@ -1,6 +1,7 @@
 import React from "react";
 import styles from "./styles.module.css";
 import { Col, Container, Form, Row } from "react-bootstrap";
+
 function Subscription() {
   return (
     <Container className={`container2 ${styles.neverMissUpdateSection}`}>
@@ -24,6 +25,7 @@ function Subscription() {
             <div className={`${styles.borderContainer} d-flex flex-row`}>
               <Form.Control
                 aria-label="Recipient's username"
+                className={styles.input}
                 aria-describedby="basic-addon2"
                 placeholder="Enter your email address here"
               />

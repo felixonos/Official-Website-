@@ -87,6 +87,22 @@ const Header2 = () => {
           </li>
 
           <li className={styles.navItem}>
+            <Link
+              className={`${styles.navListLink} ${
+                pathname === "/contact/" ? styles.navListLinkActive : ""
+              }`}
+              href="/contact"
+            >
+              <span className="about">Contact Us </span>
+              <img
+                className={styles.mobileOnly}
+                src="/assets/icons/arrow-right.png"
+                alt="arrow right"
+              />
+            </Link>
+          </li>
+
+          <li className={styles.navItem}>
             <button
               className={`${styles.loginBtn} ${styles.mobileOnly}`}
               onClick={redirect}

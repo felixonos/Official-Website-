@@ -58,7 +58,7 @@
 
 .addressBoxGradient {
     color: var(--Penaid-Grey-G0, #FFF);
-    background: var(--Linear2, radial-gradient(1952.2% 100.9% at 100% 110.19%, #FFA500 0%, rgba(83, 194, 115, 0.91) 100%));
+    background: var(--Linear2, radial-gradient(28% 157.9% at 98% 83.19%, orange 0, rgba(83, 194, 115, .91) 100%));
 }
 
 .addressBoxLeft {

@@ -23,6 +23,7 @@ const Hero = () => {
                 <img
                   src="/assets/icons/arrow-right_white.png"
                   alt="Arrow Right Icon"
+                  loading="lazy"
                 />
               </Link>
             </div>

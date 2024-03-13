@@ -19,6 +19,7 @@ const Serving = () => {
             className={styles.playVideoBtn}
             src="/assets/icons/Play.png"
             alt="Play Button Icon"
+            loading="lazy"
           />
         </div>
       </div>

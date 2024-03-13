@@ -101,6 +101,7 @@ const HowItWorks = () => {
                 className={styles.gridLeftImage}
                 src={STEPS[tab].sideImg}
                 alt={tab}
+                loading="lazy"
               />
             </div>
           </div>
@@ -117,6 +118,7 @@ const HowItWorks = () => {
                     src={step.icon}
                     alt={step.title}
                     className={styles.gridRightStepImg}
+                    loading="lazy"
                   />
                 </div>
                 <div className={styles.gridRightStepContents}>
@@ -137,6 +139,7 @@ const HowItWorks = () => {
                 <img
                   src="/assets/icons/arrow-right_white.png"
                   alt="Arrow Right Icon"
+                  loading="lazy"
                 />
               </Link>
             )}
@@ -146,6 +149,7 @@ const HowItWorks = () => {
                 <img
                   src="/assets/icons/ion_arrow-forward.png"
                   alt="Arrow Right Icon"
+                  loading="lazy"
                 />
               </Link>
             )}

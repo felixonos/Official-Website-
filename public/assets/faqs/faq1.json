@@ -1,0 +1,57 @@
+[
+    {
+      "id": "65438e73e22b8579282e5625",
+      "title": "How long does it take before the loan is approved?",
+      "description": "Worried you might not get the right loan for your dream school? Rest assured, Penaid is here for you. We aim to provide the most. We aim to provide the most."
+    },
+    {
+        "id": "654e04bc4cf8785a87533372",
+        "title": "What types of loans are available?",
+        "description": "The types of loans available depend on the lender (Penaid). However, Penaid offers student Loans and Pension Loans currently. We would make sure to communicate new products as soon as available."
+    },
+    {
+        "id": "654e04bc4cf8785a87533373",
+        "title": "What is the interest rate for the loan?",
+        "description": "The interest rate for the loan depends on several factors, such as the type of loan, if the tertiary institute covers interest discounts, and the lender's policies. The interest rate will be stipulated in the loan calculator upon application."
+    },
+    {
+        "id": "654e04bc4cf8785a87533374",
+        "title": "What are the eligibility requirements for the loan?",
+        "description": "Learner or student must have gained admission from a registered Tertiary institution partner to Penaid LTD."
+    },
+    {
+        "id": "654e04bc4cf8785a87533375",
+        "title": "How much can I borrow?",
+        "description": "The amount you can borrow depends on your tuition fee, your income, credit score and other factors to determine how much you can borrow."
+    },
+    {
+        "id": "654e04bc4cf8785a87533376",
+        "title": "How long does the loan application process take?",
+        "description": "The loan application process is within 24 hours to 72 hours after all documents have been verified. This is dependent on how soon the documentation is verified."
+    },
+    {
+        "id": "654e04bc4cf8785a87533377",
+        "title": "What happens if I can't make my loan payments?",
+        "description": "Learners / Students are expected to make loan repayments in a timely manner as stipulated and agreed in the loan agreement. However, If there are circumstances outside the borrower’s control, that should be communicated to the lender before the repayment is due for an extension or restructure."
+    },
+    {
+        "id": "654e04bc4cf8785a87533378",
+        "title": "Can I pay off my loan early?",
+        "description": "Yes, a learner / student can clear their loan at their earliest convenience."
+    },
+    {
+        "id": "654e04bc4cf8785a87533379",
+        "title": "Can I apply for a loan if I am self-employed or have irregular income?",
+        "description": "Yes, you can apply for a loan if you are self-employed. Your financials will be reviewed based on our credit risk acceptance criteria."
+    },
+    {
+        "id": "654e04bc4cf8785a8753337a",
+        "title": "Is it possible to get a loan without collateral or a guarantor?",
+        "description": "Yes it is."
+    },
+    {
+        "id": "654e04bc4cf8785a8753337b",
+        "title": "Can I get a loan for a specific purpose, such as buying a car or renovating my house?",
+        "description": "NO, the loans are specific for students for education / study and Pensioners."
+    }
+  ]

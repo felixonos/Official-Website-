@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 
 const Header2 = () => {
   const pathname = usePathname();
-  const [menuOpen, setMenuOpen] = useState(true);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const toggleMenu = () => {
     setMenuOpen((prev) => !prev);

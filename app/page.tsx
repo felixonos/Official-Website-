@@ -13,6 +13,7 @@ import PenPay from "./components/Home/PenPay/Penpay";
 import Padi from "./components/Home/Padi/Padi";
 import { Metadata } from "next";
 import Hero from "./components/Home/v2/Hero";
+import Serving from "./components/Home/v2/Serving";
 
 export const metadata: Metadata = {
   title: "Penaid Limited",
@@ -63,6 +64,7 @@ export default function Home() {
   return (
     <main>
       <Hero />
+      <Serving />
       {/* <PensionVideo />
       <Calculator />
       <Padi />

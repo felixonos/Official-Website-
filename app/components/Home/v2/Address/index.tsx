@@ -36,7 +36,7 @@ const ADDRESS: Address[] = [
 const Address = () => {
   return (
     <section className={styles.wrapper}>
-      <div className="container2">
+      <div style={{ position: "relative" }} className="container2">
         <h2 className={styles.title}>We are really close to you</h2>
         <div className={styles.grid}>
           <div className={styles.address}>

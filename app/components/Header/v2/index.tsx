@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import styles from "./styles.module.css";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import "./_styles.css";
 
 const Header2 = () => {
   const pathname = usePathname();

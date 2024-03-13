@@ -4,13 +4,15 @@ import HowItWorkSection from "../components/Common/HowItWorks/HowItWorkSection";
 import PensionerHowItWorks from "../components/Common/PensionerHowItWorks/PensionerHowItWorks";
 import PensionerSubscription from "../components/Pensioners/PensionerSubscribe/PensionerSubscription";
 import PensionerCalculator from "../components/Pensioners/PensionerCalculator/PensionerCalculator";
-import Testimonials from "../components/Home/Testimonials/Testimonials";
+import Testimonialsold from "../components/Home/Testimonials/Testimonials";
 import ExperienceRetirement from "../components/Pensioners/ExperienceRetirement/ExperienceRetirement";
 import PensionerHero from "../components/Pensioners/PensionerHero/PensionerHero";
 import MyPensionerEligibility from "../components/Pensioners/MyPensionerEligibility/MyPensionerEligibility";
 import PensionerWhyChooseUs from "../components/Pensioners/PensionerWhyChooseUs/PensionerWhyChooseUs";
 import PensionLoanRequirement from "../components/Pensioners/PensionLoanRequirement/PensionLoanRequirement";
 import { Metadata } from "next";
+import Testimonials from "../components/Home/v2/Testimonials";
+import Subscribe from "../components/Home/v2/Subscribe";
 
 export const metadata: Metadata = {
   title: "Padi",
@@ -124,7 +126,7 @@ const Pensioners = () => {
       <PensionerWhyChooseUs cardData={cardDetails} />
       <MyPensionerEligibility />
       <Testimonials />
-      <PensionerSubscription />
+      <Subscribe />
     </main>
   );
 };

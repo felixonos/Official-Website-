@@ -1,5 +1,4 @@
 import React from "react";
-import LoanCalculator from "../components/Common/Calculator/Calculator";
 import FundDreams from "../components/Student/FundDream/FundDreams";
 import PartnerSection from "../components/Student/Partners/Partners";
 import WhyChooseUs from "../components/Common/WhyChooseUs/WhyChooseUs";

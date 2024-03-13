@@ -8,7 +8,7 @@ const STEPS = {
   padi: {
     sideImg: "",
     apply: "",
-    learnMore: "",
+    learnMore: "/pensioners",
     steps: [
       {
         icon: "/assets/images/students/studentStep1.svg",
@@ -34,8 +34,8 @@ const STEPS = {
   },
   certifi: {
     sideImg: "",
-    apply: "",
-    learnMore: "",
+    apply: `${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE!}auth/login`,
+    learnMore: "/students",
     steps: [
       {
         icon: "/assets/images/common/gradIcon.svg",
@@ -141,10 +141,7 @@ const HowItWorks = () => {
               </Link>
             )}
             {STEPS[tab].learnMore && (
-              <Link
-                href={STEPS[tab].learnMore}
-                className="penaid-gradient-2 box"
-              >
+              <Link href={STEPS[tab].learnMore} className="box">
                 <span className="learn-more">Learn More</span>{" "}
                 <img
                   src="/assets/icons/ion_arrow-forward.png"

@@ -17,7 +17,7 @@
 @font-face {
   font-family: 'Rolner';
   src: url('./fonts/ROLNER.woff2') format('woff2'),
-    url('./fonts/ROLNER.woff') format('woff');
+    url('./fonts/ROLNER.woff') format('woff'), url("./fonts/rolner.otf");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -332,6 +332,7 @@ ol {
   font-weight: 500;
   line-height: normal;
   letter-spacing: 0.21rem;
+  padding: 0.75rem 1.25rem;
 }
 
 .chip.green {
@@ -342,4 +343,11 @@ ol {
 .chip.orange {
   color: var(--Penaid-Orange-O300, #FFA500);
   background: var(--Penaid-Orange-O50, #FFF6E6);
+}
+
+.strip {
+  margin-top: .625rem;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(-270deg, rgba(84, 193, 116, 0.50) 0%, rgba(255, 255, 255, 0.50) 100%);
 }

@@ -347,7 +347,22 @@ ol {
 
 .strip {
   margin-top: .625rem;
-  height: 1px;
+  height: 2px;
   width: 100%;
   background: linear-gradient(-270deg, rgba(84, 193, 116, 0.50) 0%, rgba(255, 255, 255, 0.50) 100%);
+}
+
+.learn-more {
+  color: var(--Penaid-Grey-G900, #32312F);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
 }

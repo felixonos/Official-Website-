@@ -15,7 +15,6 @@ const Header2 = () => {
 
   const redirect = () => {
     window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
-    // console.log("hello");
   };
 
   return (

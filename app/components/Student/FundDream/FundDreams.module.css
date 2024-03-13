@@ -1,3 +1,32 @@
+.heroWrapper {
+  min-height: 70vh;
+  background-image: url("/assets/images/students/vectorLeft.png"),
+    url("/assets/images/students/vectorRight.png");
+  background-repeat: no-repeat;
+  /* background-position: left top, right 95%;
+  background-size: 100px, 180px; */
+
+  /* background-position: left 96%, right -172%;
+  background-size: 15%, 185px; */
+  background-position: left 96%, right -14%;
+  background-size: 10%, 106px;
+  position: relative;
+}
+
+.heroWrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.78)
+  );
+  backdrop-filter: blur(5px);
+}
+
 .bgHeader {
   color: #3c3b39;
   font-size: 56px;
@@ -17,8 +46,10 @@
 }
 
 .fontProps {
-  font-size: 3rem;
+  font-size: 4.5rem;
   font-weight: 900;
+  color: var(--Penaid-Grey-G800, #3c3b39);
+  line-height: 5.75rem;
   color: var(--Penaid-Grey-G800, #3c3b39);
 }
 .containerLeft {
@@ -41,18 +72,8 @@
 .wrapperCont {
   justify-content: center;
   margin-top: 4.9375rem;
-  gap: 20px;
-
-  /* position: "relative";
-  width: 100%;
-  background-position-x: 100%;
-  background-position-y: -16%;
-  background-size: 80px;
-  background-image: url("/assets/images/students/vectorRight.png");
-  background-repeat: no-repeat;
-  display: flex;
-  justify-content: center;
-  align-items: center; */
+  /* gap: 3.125rem; */
+  position: relative;
 }
 
 .primaryButtonGradient {
@@ -78,6 +99,13 @@
   }
 }
 @media (max-width: 768px) {
+  .fontProps {
+    font-size: 20px;
+    font-weight: 900;
+    line-height: none;
+    color: var(--Penaid-Grey-G800, #3c3b39);
+  }
+
   .titleResponsive {
     padding: 6px !important;
     width: max-content;
@@ -93,9 +121,9 @@
     font-style: normal;
     font-weight: 500;
   }
-  .firstImgDesktop {
+  /* .firstImgDesktop {
     display: none;
-  }
+  } */
   .secondImgMobileView {
     display: block;
   }

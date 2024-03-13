@@ -27,11 +27,12 @@
   /* background: url("/assets/images/pensioners/penBackdrop.png") no-repeat; */
   background: url("../../../../public/assets/images/pensioners/penBackdrop.png")
     no-repeat;
-  background-size: cover;
+  /* background-size: cover; */
   width: 100%; /* Set width of container */
   /* height: 630px; */
   /* padding-inline: 30px; */
-  /* background-size: contain; */
+  background-size: contain;
+  height: 46.125rem;
   background-position: center;
 }
 
@@ -40,10 +41,29 @@
   background: var(--Penaid-Grey-G20, #f7f7f7);
   display: flex;
   /* width: 1068px; */
-  padding-inline: 25%;
+  /* border: 1px solid; */
   height: 455px;
+  border: 3px solid var(--Linear-Angular, #ffa500);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.15) 2.27%,
+    rgba(255, 255, 255, 0.15) 100.17%
+  );
+  box-shadow: 0px 12px 10px 0px rgba(255, 165, 0, 0.05);
+  backdrop-filter: blur(25px);
+  /* padding: 102px; */
   align-self: center;
   align-items: center;
+}
+
+.txt {
+  color: #000;
+  text-align: center;
+  font-family: "Satoshi Variable";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 72px; /* 300% */
 }
 
 .wrapperTxt {

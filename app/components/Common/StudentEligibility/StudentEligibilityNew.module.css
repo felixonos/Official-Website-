@@ -16,6 +16,20 @@ h2 em.hiden.typeTwo::before {
   cursor: pointer;
 }
 
+.primaryButtonGradient {
+  padding: 16px 48px;
+  border: none;
+  color: white;
+  border-radius: 100px;
+  /* border: 1px solid var(--Penaid-Orange-O400, #B37300); */
+  background: linear-gradient(
+    180deg,
+    #ffa500 -8.93%,
+    rgba(83, 194, 115, 0.94) 218.75%
+  );
+  box-shadow: 0px -1px 10px 0px #ffa500 inset;
+}
+
 @media (max-width: 768px) {
   .greenStudent {
     padding: 0px;

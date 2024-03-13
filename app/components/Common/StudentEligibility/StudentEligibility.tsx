@@ -132,10 +132,10 @@ const PentionerEligibility = () => {
             className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
           >
             <Button
-              className={`${gbStyle.primaryButtonGradient} penButton`}
+              className={style.primaryButtonGradient}
               onClick={scrollToLoanCalculator}
             >
-              Get a Loan in less than 5 minutes
+              Get Started
             </Button>
             <a
               onClick={scrollToLoanCalculator}

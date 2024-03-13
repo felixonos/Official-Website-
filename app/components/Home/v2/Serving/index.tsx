@@ -13,6 +13,7 @@ const Serving = () => {
         </h2>
         <p className={styles.contentsText}>the Penaid way!</p>
       </div>
+
       <div className={styles.videoWrapper}>
         <div className={styles.videoBox}>
           <img

@@ -1,0 +1,145 @@
+.heroWrapper {
+    overflow: hidden;
+    min-height: 70vh;
+}
+
+.heroContentsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+
+.heroMain {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+.heroLeft {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.heroLeftHeading {
+    color: var(--Penaid-Grey-G800, #3C3B39);
+    font-size: 3.125rem;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.heroLeftText {
+    color: var(--Penaid-Grey-G700, #494846);
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.heroRight {
+    width: 100%;
+}
+
+.heroRightImageContainer {
+    min-height: 300px;
+    min-width: 300px;
+    background: linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(90.67deg, #ffa500 3.26%, rgba(83, 194, 115, 0.91) 77.63%) border-box !important;
+    border-radius: 1.5rem 0rem;
+    border: 3px solid transparent;
+    overflow: hidden;
+}
+
+
+.heroStats {
+    display: grid;
+    gap: 2rem;
+    place-content: center;
+    width: 100%;
+    margin-inline: auto;
+}
+
+
+.heroStat {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+
+.heroStatHeader {
+    color: #F08810;
+    text-align: center;
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+}
+
+
+.heroStatText {
+    color: var(--Penaid-Grey-G200, #848382);
+    text-align: center;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.02rem;
+}
+
+
+@media screen and (min-width: 768px) {
+    .heroMain {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .heroLeft,
+    .heroRight {
+        flex: 1;
+        width: initial;
+    }
+
+    .heroLeftHeading {
+        font-size: 3rem;
+    }
+
+    .heroRightImageContainer {
+        border-width: 6px;
+    }
+
+    .heroStats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+@media screen and (min-width: 1024px) {
+
+    .heroContentsWrapper {
+        padding-block: 2.5rem;
+        gap: 6rem;
+    }
+
+    .heroLeftHeading {
+        font-size: 4.125rem;
+    }
+
+    .heroRightImageContainer {
+        min-height: 450px;
+    }
+
+
+    .heroStats {
+        max-width: 720px;
+    }
+
+}
+
+
+@media screen and (min-width: 1300px) {
+    .heroLeft {
+        padding-top: 2rem;
+    }
+}

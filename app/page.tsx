@@ -10,8 +10,12 @@ import Students from "./components/Home/Students/Students";
 import Subscribe from "./components/Home/Subscribe/Subscribe";
 import Testimonials from "./components/Home/Testimonials/Testimonials";
 import PenPay from "./components/Home/PenPay/Penpay";
-import Padi from "./components/Home/Padi/Padi";
+import PadiOld from "./components/Home/Padi/Padi";
 import { Metadata } from "next";
+import Hero from "./components/Home/v2/Hero";
+import Serving from "./components/Home/v2/Serving";
+import Padi from "./components/Home/v2/Padi";
+import Certifi from "./components/Home/v2/Certifi";
 
 export const metadata: Metadata = {
   title: "Penaid Limited",
@@ -61,7 +65,11 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
-      <PensionVideo />
+      <Hero />
+      <Serving />
+      <Padi />
+      <Certifi />
+      {/* <PensionVideo />
       <Calculator />
       <Padi />
       <Pensioners />
@@ -73,7 +81,7 @@ export default function Home() {
       <Articles />
       <Testimonials />
       <FAQ />
-      <Subscribe />
+      <Subscribe /> */}
     </main>
   );
 }

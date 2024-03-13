@@ -1,14 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
-import React, { useRef } from "react";
+import React from "react";
 import styles from "./styles.module.css";
 
 const Serving = () => {
-  // const frameRef = useRef<HTMLIFrameElement | null>(null);
-
-  // const playVideo = () => {
-  //   frameRef?.current?.click();
-  // };
   return (
     <section className={`container2 ${styles.wrapper}`}>
       <div className={styles.contentsWrapper}>

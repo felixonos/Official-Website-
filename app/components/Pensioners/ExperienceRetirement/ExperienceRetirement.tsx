@@ -19,20 +19,29 @@ const ExperienceRetirement = () => {
   const processedVideoSrc = "https://www.youtube.com/embed/qonmqDJpptA";
 
   return (
-    <Card
-      className={`${styles.imgContainer} w-100 mt-md-5 border-0 mb-5 rounded-0`}
+    <section
+      className={`${styles.imgContainer}  mt-md-5 border-0 mb-5 rounded-0`}
     >
-      <Row className="d-flex justify-content-center">
-        <Col className={styles.wrapperTxt}>
-          <Col xs={12} md={8} className={styles.content}>
-            <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
-              No one loves pensioners like we do
-            </h2>
+      <div className="container2">
+        <Row className="d-flex justify-content-center">
+          <Col className={styles.wrapperTxt}>
+            <Col xs={12} md={8} className={styles.content}>
+              <h2 className={`${styles.txtWidth} mt-3 mx-auto `}>
+                No one loves pensioners like we do
+              </h2>
+            </Col>
+            <div className={`${styles.txtCont} border-0`}>
+              <p className={styles.txt}>
+                No one understands the needs of pensioners quite like us. Our
+                commitment to providing financial support to retirees without
+                the hassle. With Padi, pensioners find reliable assistance,
+                minimal interest rates, and a team dedicated to their
+                well-being. Let us be your trusted companion through retirement.
+              </p>
+            </div>
           </Col>
-          <Card className={`${styles.txtCont} border-0`}>i want this</Card>
-          {/* </div> */}
-        </Col>
-      </Row>
+        </Row>
+      </div>
 
       {/* <Card className="border-0 mt-5">
         <Card.Body className="border-0 p-0">
@@ -45,7 +54,7 @@ const ExperienceRetirement = () => {
           ></iframe>
         </Card.Body>
       </Card> */}
-    </Card>
+    </section>
   );
 };
 

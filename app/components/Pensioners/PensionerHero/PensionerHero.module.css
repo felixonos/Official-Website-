@@ -1,10 +1,25 @@
-.pensionHeroSection {
-  margin-top: 100px;
-  margin-bottom: 10rem;
+.heroWrapper {
+  min-height: 70vh;
+  background-image: url("/assets/images/students/vectorLeft.png"),
+    url("/assets/images/students/vectorRight.png");
+  background-repeat: no-repeat;
+  background-position: left 99%, right -34%;
+  background-size: 10%, 106px;
+  position: relative;
 }
-.pensionHeroContent {
-  display: flex;
-  height: 460px;
+
+.heroWrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.78)
+  );
+  backdrop-filter: blur(5px);
 }
 
 .containerLeft {
@@ -37,13 +52,19 @@
 
 .wrapperCont {
   /* justify-content-center */
+  position: relative;
+  margin-top: 4.69rem;
   justify-content: center;
-  gap: 3.315em;
+  /* gap: 3.315em; */
 }
 
 .fontProps {
-  font-size: 3rem;
+  /* font-size: 3rem; */
   font-weight: 900;
+  margin-bottom: 1rem;
+  color: var(--Penaid-Grey-G800, #3c3b39);
+  font-size: 4.5rem;
+  line-height: 5.75rem;
   /* line-height: 4.5rem; */
 }
 
@@ -98,10 +119,10 @@
   }
 
   .fontProps {
-    font-size: 4.5rem;
+    /* font-size: 1.4rem; */
     font-style: normal;
     font-weight: 900;
-    line-height: 5.75rem;
+    line-height: 1rem;
   }
   .pensionHeroSection {
     margin-bottom: 70px;

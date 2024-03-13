@@ -16,58 +16,49 @@ export const FundDreams = () => {
   };
   return (
     <>
-      <Container className={styles.Wrapper2}>
-        <Row className={styles.wrapperCont}>
-          {/* <Row className="justify-content-end">
-            <Col xs={12} md={4} className="d-flex  justify-content-end">
+      <section className={styles.heroWrapper}>
+        <div className="container2">
+          <Row className={styles.wrapperCont}>
+            <Col xs={12} md={6} className={styles.containerLeft}>
+              <Col xs={12} md={10}>
+                <img
+                  src="/assets/images/students/CertifiGraphics.png"
+                  alt=""
+                  style={{ width: "30%", paddingBottom: "16px" }}
+                />
+                <h1 className={`text-start ${styles.fontProps} m-0 mb-3`}>
+                  Fund your dreams, build your future!
+                </h1>
+              </Col>
+
+              <Col xs={12} md={8}>
+                <p className={`${styles.pWidth}`}>
+                  We are committed to make settling tuition fees easy and
+                  affordable to students in underserved communities.
+                </p>
+              </Col>
+
+              <div>
+                <button
+                  onClick={scrollToLoanCalculator}
+                  className={styles.primaryButtonGradient}
+                >
+                  Get Started
+                </button>
+              </div>
+            </Col>
+
+            <Col xs={12} md={5} className="d-flex justify-content-center">
               <img
-                src="/assets/images/students/vectorRight.png"
-                className="d-flex"
-                alt="A3"
-                style={{ width: "20%" }}
+                src="/assets/images/students/studentCert.png"
+                alt="image here"
                 loading="lazy"
+                className={styles.firstImgDesktop}
               />
             </Col>
-          </Row> */}
-          <Col xs={12} md={5} className={styles.containerLeft}>
-            <Col xs={12} md={9}>
-              <img
-                src="/assets/images/students/CertifiGraphics.png"
-                alt=""
-                style={{ width: "30%" }}
-              />
-              <h1 className={`text-start ${styles.fontProps} m-0 mb-3`}>
-                Fund your dreams, build your future!
-              </h1>
-            </Col>
-
-            <Col xs={12} md={10}>
-              <p className={`${styles.pWidth}`}>
-                We are committed to make settling tuition fees easy and
-                affordable to students in underserved communities.
-              </p>
-            </Col>
-
-            <div>
-              <button
-                onClick={scrollToLoanCalculator}
-                className={styles.primaryButtonGradient}
-              >
-                Get Started
-              </button>
-            </div>
-          </Col>
-
-          <Col xs={12} md={5} className="d-flex justify-content-start">
-            <img
-              src="/assets/images/students/studentCert.png"
-              alt="image here"
-              loading="lazy"
-              className={styles.firstImgDesktop}
-            />
-          </Col>
-        </Row>
-      </Container>
+          </Row>
+        </div>
+      </section>
     </>
   );
 };

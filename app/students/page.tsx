@@ -7,6 +7,7 @@ import HowItWorkSection from "../components/Common/HowItWorks/HowItWorkSection";
 import Subscription from "../components/Common/Subscribe/Subscription";
 import StudentEligibility from "../components/Common/StudentEligibility/StudentEligibility";
 import { Metadata } from "next";
+import CommunityVideo from "../components/Student/CommunityVideo/CommunityVideo";
 
 export const metadata: Metadata = {
   title: "Certifi",
@@ -113,11 +114,7 @@ const Students = () => {
     <main>
       <FundDreams />
       <PartnerSection />
-      {/* <LoanCalculator /> */}
-      {/* <HowItWorkSection
-        steps={stepsData}
-        imagePath="/assets/images/students/StudentLadypix.svg"
-      /> */}
+      <CommunityVideo />
       <WhyChooseUs cardData={cardDetails} />
       <StudentEligibility />
       <Subscription />

@@ -121,12 +121,6 @@ const Pensioners = () => {
     <main>
       <PensionerHero />
       <ExperienceRetirement />
-      {/* <PensionLoanRequirement /> */}
-      {/* <PensionerCalculator /> */}
-      {/* <PensionerHowItWorks
-        steps={stepsData}
-        imagePath="/assets/images/pensioners/howitworks-pensioner.svg"
-      /> */}
       <PensionerWhyChooseUs cardData={cardDetails} />
       <MyPensionerEligibility />
       <Testimonials />

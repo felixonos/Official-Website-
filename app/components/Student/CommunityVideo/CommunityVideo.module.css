@@ -1,0 +1,148 @@
+.wrapper {
+  padding-block: 4rem;
+}
+
+.contentsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.contentsHeader {
+  color: #000;
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+
+  font-family: "Satoshi Variable";
+  background: var(
+    --Linear-Angular,
+    conic-gradient(
+      from 270deg at 50% 50%,
+      #ffa500 120.00000357627869deg,
+      rgba(83, 194, 115, 0.91) 360deg
+    )
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* .contentsHeader .contentsSubHeader {
+  background: var(
+    --Linear-Angular,
+    conic-gradient(
+      from 270deg at 50% 50%,
+      #ffa500 120.00000357627869deg,
+      rgba(83, 194, 115, 0.91) 360deg
+    )
+  );
+
+} */
+
+.contentsText {
+  color: #000;
+  text-align: center;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.videoWrapper {
+  margin-top: 1.5rem;
+  width: 95%;
+  max-width: 820px;
+  margin-inline: auto;
+}
+
+.videoBox {
+  position: relative;
+  border-radius: 2rem;
+  border-bottom: 3px solid var(--Linear-Angular, #ffa500);
+  background-color: #302f2f;
+  height: 320px;
+  cursor: pointer;
+}
+
+.videoBox::before,
+.videoBox::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.videoBox::before {
+  left: -10px;
+  right: -10px;
+  border-radius: 2.5rem;
+  background: var(--Penaid-Grey-G40, #e4e4e4);
+  height: 85%;
+  z-index: -1;
+}
+
+.videoBox::after {
+  left: -5px;
+  right: -5px;
+  border-radius: 2rem;
+  background: var(--Penaid-Grey-G50, #cccccb);
+  height: 92%;
+  z-index: -1;
+}
+
+.playVideoBtn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+}
+
+@media screen and (min-width: 768px) {
+  .wrapper {
+    padding-block: 2rem;
+  }
+
+  .videoBox {
+    margin-top: 1.75rem;
+    height: 480px;
+  }
+
+  .videoBox::before {
+    left: -20px;
+    right: -20px;
+  }
+
+  .videoBox::after {
+    left: -12px;
+    right: -12px;
+  }
+
+  .playVideoBtn {
+    width: initial;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .contentsHeader {
+    font-size: 4rem;
+  }
+
+  .contentsSubHeader {
+    font-size: 4.8125rem;
+  }
+
+  .contentsText {
+    font-size: 2rem;
+  }
+
+  .videoBox {
+    margin-top: 2rem;
+    height: 520px;
+  }
+}

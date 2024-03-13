@@ -29,7 +29,7 @@ const Hero = () => {
             </div>
             <div className={styles.heroRight}>
               <div className={styles.heroRightImageContainer}>
-                <img src="" alt="" />
+                <img src="/assets/images/common/hero-image.png" alt="" />
               </div>
             </div>
           </div>
@@ -40,8 +40,8 @@ const Hero = () => {
             </div>
 
             <div className={styles.heroStat}>
-              <h4 className={styles.heroStatHeader}>8,000+</h4>
-              <p className={styles.heroStatText}>Active Running Loans</p>
+              <h4 className={styles.heroStatHeader}>120k+</h4>
+              <p className={styles.heroStatText}>Lives Impacted</p>
             </div>
 
             <div className={styles.heroStat}>

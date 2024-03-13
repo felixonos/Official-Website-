@@ -169,6 +169,10 @@ h2 em.typeTwo {
 
 }
 
+img {
+  max-width: 100%;
+}
+
 
 button {
   border: 1px solid transparent;

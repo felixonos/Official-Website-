@@ -4,21 +4,41 @@
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: 'Satoshi medium';
   src: url('./fonts/Satoshi-Medium.woff2') format('opentype');
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: 'Satoshi light';
   src: url('./fonts/Satoshi-Light.woff2') format('opentype');
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: 'Satoshi bold';
   src: url('./fonts/Satoshi-Bold.woff2') format('opentype');
   font-weight: normal;
   font-style: normal;
+}
+@font-face {
+  font-family: 'sail';
+  src: url('./fonts/Sail-Regular.woff2') format('woff2'),
+    url('./fonts/Sail-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'rolner';
+  src: url('./fonts/ROLNER.woff2') format('woff2'),
+    url('./fonts/ROLNER.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }

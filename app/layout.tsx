@@ -5,6 +5,7 @@ import localFont from "next/font/local";
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
 import Head from "next/head";
+import Header2 from "./components/Header/v2";
 
 export const metadata: Metadata = {
   title: {
@@ -47,7 +48,7 @@ export default function RootLayout({
     <html lang="en">
       <body suppressHydrationWarning={true}>
         <div className="header">
-          <Header />
+          <Header2 />
         </div>
         <div className="main-content">{children}</div>
         <div className="footer">

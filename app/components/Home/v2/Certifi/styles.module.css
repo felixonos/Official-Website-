@@ -1,0 +1,81 @@
+.wrapper {
+    padding-block: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+.contentsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contentsHeaderWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.chip {
+    max-width: max-content;
+    margin-bottom: 1rem;
+}
+
+.contentsHeaderText {
+    color: var(--Penaid-Grey-G800, #3C3B39);
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.contentsHeaderTextSub {
+    background: linear-gradient(95deg, #FFA500 2.68%, rgba(83, 194, 115, 0.91) 25.26%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.contentsText {
+    color: var(--Penaid-Grey-G700, #494846);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+@media screen and (min-width: 768px) {
+    .wrapper {
+        padding-block: 4rem;
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .imageWrapper,
+    .contentsWrapper {
+        flex: 1
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .contentsHeaderText {
+        font-size: 3rem;
+    }
+
+    .contentsText {
+        font-size: 1.25rem;
+    }
+}
+
+@media screen and (min-width: 1300px) {
+
+    .wrapper {
+        align-items: center;
+        gap: 2.28rem;
+    }
+
+}

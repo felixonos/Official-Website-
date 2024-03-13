@@ -4,7 +4,7 @@ import styles from "./styles.module.css";
 import Link from "next/link";
 
 const Padi = () => {
-  const padiLink = "";
+  const padiLink = "/pensioners";
   return (
     <section className={`container2 ${styles.wrapper}`}>
       <div className={styles.imageWrapper}>
@@ -31,7 +31,7 @@ const Padi = () => {
           life, ensuring your golden years are truly golden.
         </p>
         <Link href={padiLink} className="penaid-gradient-2">
-          Get Started Now{" "}
+          Flex with Padi{" "}
           <img
             src="/assets/icons/arrow-right_white.png"
             alt="Arrow Right Icon"

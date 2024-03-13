@@ -15,6 +15,7 @@ import { Metadata } from "next";
 import Hero from "./components/Home/v2/Hero";
 import Serving from "./components/Home/v2/Serving";
 import Padi from "./components/Home/v2/Padi";
+import Certifi from "./components/Home/v2/Certifi";
 
 export const metadata: Metadata = {
   title: "Penaid Limited",
@@ -67,6 +68,7 @@ export default function Home() {
       <Hero />
       <Serving />
       <Padi />
+      <Certifi />
       {/* <PensionVideo />
       <Calculator />
       <Padi />

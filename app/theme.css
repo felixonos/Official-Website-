@@ -309,11 +309,11 @@ ol {
   border: 1px solid var(--Penaid-Orange-O400, #B37300);
   background: linear-gradient(180deg, #FFA500 -8.93%, rgba(83, 194, 115, 0.94) 218.75%);
   box-shadow: 0px -1px 10px 0px #FFA500 inset;
-  padding: 0.625rem;
+  padding: 0.625rem 1.25rem;
   color: var(--Penaid-Grey-G0, #FFF);
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: .625rem;
   text-align: center;
   font-size: 1rem;
   font-style: normal;

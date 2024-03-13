@@ -1,62 +1,114 @@
-.bgHeader{
-    color:  #3C3B39;
-    font-size: 56px;
-    font-style: normal;
-    font-weight: 900;
-    line-height: 72px;
+.bgHeader {
+  color: #3c3b39;
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 72px;
 }
-.subTitleTxt{
-    font-style: normal;
-    font-weight: 200;
-    position: relative;
-    top: 16px;
+.subTitleTxt {
+  font-style: normal;
+  font-weight: 200;
+  position: relative;
+  top: 16px;
 }
-.btnSection{
-   margin-top: 32px; 
-   margin-bottom: 137px;
+.btnSection {
+  margin-top: 32px;
+  margin-bottom: 137px;
 }
 
+.fontProps {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--Penaid-Grey-G800, #3c3b39);
+}
+.containerLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 0.25rem;
+  align-self: center;
+  gap: 0.1875rem;
+}
 
-@media (min-width:768px) {
-    .secondImgMobileView{
-        display: none;
-    }  
-    .firstImgDesktop{
-        display:block; 
-    } 
+.pWidth {
+  margin-bottom: 2rem !important;
+  /* font-size: 1.25rem; */
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.wrapperCont {
+  justify-content: center;
+  margin-top: 4.9375rem;
+  gap: 20px;
+
+  /* position: "relative";
+  width: 100%;
+  background-position-x: 100%;
+  background-position-y: -16%;
+  background-size: 80px;
+  background-image: url("/assets/images/students/vectorRight.png");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+.primaryButtonGradient {
+  color: white;
+  border: none;
+  padding: 16px 48px;
+  border-radius: 100px;
+  /* border: 1px solid var(--Penaid-Orange-O400, #b37300); */
+  background: linear-gradient(
+    180deg,
+    #ffa500 -8.93%,
+    rgba(83, 194, 115, 0.94) 218.75%
+  );
+  /* box-shadow: 0px -1px 10px 0px #ffa500; */
+}
+
+@media (min-width: 768px) {
+  .secondImgMobileView {
+    display: none;
+  }
+  .firstImgDesktop {
+    display: block;
+  }
 }
 @media (max-width: 768px) {
-    .titleResponsive{
-        padding: 6px !important;
-        width: max-content;
-        font-size: 12px !important;
-    }
-    .btnSection{
-        margin-top: 32px; 
-        margin-bottom: 30px;
-     }
-    .btnMobileView{
-        padding: 16px 20px;
-        font-size: 16px;
-        font-style: normal;
-        font-weight: 500;
-    }
-    .firstImgDesktop{
-       display: none; 
-    }
-    .secondImgMobileView{
-        display: block;
-    } 
-    .bgHeader{
-        font-size: 28px;
-        font-style: normal;
-        font-weight: 900;
-        line-height: 40px;
-    }
-    .subTitleTxt{
-        font-size: 16px;
-        font-style: normal;
-        font-weight: 400;
-        line-height: 28px;  
-    }
+  .titleResponsive {
+    padding: 6px !important;
+    width: max-content;
+    font-size: 12px !important;
+  }
+  .btnSection {
+    margin-top: 32px;
+    margin-bottom: 30px;
+  }
+  .btnMobileView {
+    padding: 16px 20px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+  }
+  .firstImgDesktop {
+    display: none;
+  }
+  .secondImgMobileView {
+    display: block;
+  }
+  .bgHeader {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 40px;
+  }
+  .subTitleTxt {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+  }
 }

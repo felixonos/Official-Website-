@@ -8,6 +8,7 @@ import Subscription from "../components/Common/Subscribe/Subscription";
 import StudentEligibility from "../components/Common/StudentEligibility/StudentEligibility";
 import { Metadata } from "next";
 import CommunityVideo from "../components/Student/CommunityVideo/CommunityVideo";
+import Subscribe from "../components/Home/v2/Subscribe";
 
 export const metadata: Metadata = {
   title: "Certifi",
@@ -117,7 +118,7 @@ const Students = () => {
       <CommunityVideo />
       <WhyChooseUs cardData={cardDetails} />
       <StudentEligibility />
-      <Subscription />
+      <Subscribe />
     </main>
   );
 };

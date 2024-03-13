@@ -13,6 +13,7 @@ const Padi = () => {
           className={styles.image}
           src="/assets/images/common/padi_img.png"
           alt="PADI"
+          loading="lazy"
         />
       </div>
       <div className={styles.contentsWrapper}>
@@ -36,6 +37,7 @@ const Padi = () => {
           <img
             src="/assets/icons/arrow-right_white.png"
             alt="Arrow Right Icon"
+            loading="lazy"
           />
         </Link>
       </div>

@@ -8,7 +8,7 @@ const STEPS = {
   padi: {
     sideImg: "",
     apply: "",
-    learnMore: "",
+    learnMore: "/pensioners",
     steps: [
       {
         icon: "/assets/images/students/studentStep1.svg",
@@ -34,8 +34,8 @@ const STEPS = {
   },
   certifi: {
     sideImg: "",
-    apply: "",
-    learnMore: "",
+    apply: `${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE!}auth/login`,
+    learnMore: "/students",
     steps: [
       {
         icon: "/assets/images/common/gradIcon.svg",
@@ -101,6 +101,7 @@ const HowItWorks = () => {
                 className={styles.gridLeftImage}
                 src={STEPS[tab].sideImg}
                 alt={tab}
+                loading="lazy"
               />
             </div>
           </div>
@@ -117,6 +118,7 @@ const HowItWorks = () => {
                     src={step.icon}
                     alt={step.title}
                     className={styles.gridRightStepImg}
+                    loading="lazy"
                   />
                 </div>
                 <div className={styles.gridRightStepContents}>
@@ -137,18 +139,17 @@ const HowItWorks = () => {
                 <img
                   src="/assets/icons/arrow-right_white.png"
                   alt="Arrow Right Icon"
+                  loading="lazy"
                 />
               </Link>
             )}
             {STEPS[tab].learnMore && (
-              <Link
-                href={STEPS[tab].learnMore}
-                className="penaid-gradient-2 box"
-              >
+              <Link href={STEPS[tab].learnMore} className="box">
                 <span className="learn-more">Learn More</span>{" "}
                 <img
                   src="/assets/icons/ion_arrow-forward.png"
                   alt="Arrow Right Icon"
+                  loading="lazy"
                 />
               </Link>
             )}

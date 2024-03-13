@@ -3,27 +3,59 @@
 import React from "react";
 import styles from "./styles.module.css";
 
+type Address = {
+  city: string;
+  location: string;
+  main?: boolean;
+};
+const ADDRESS: Address[] = [
+  {
+    city: "Lagos",
+    location: "10, Bode Thomas Street, Surulere",
+    main: true,
+  },
+  {
+    city: "Ibadan",
+    location: "3B, Aare Avenue, New Bodija, Ibadan, Oyo State",
+  },
+  {
+    city: "Port Harcourt",
+    location:
+      "13, G.U. Ake Eliozu Road, beside Benita Oil & Gas Filling Station, Eliozu, PH.",
+  },
+  {
+    city: "Abuja",
+    location: "Z20 Asokoro Ultra Modern Market by Mammy Market Car Park",
+  },
+  {
+    city: "Ogun",
+    location: "56, Omida Shopping Mall, Ibara, Abeokuta, Ogun State",
+  },
+];
+
 const Address = () => {
   return (
-    <section className={`container2 ${styles.wrapper}`}>
-      <h2 className={styles.title}>We are really close to you</h2>
-
-      <div className={styles.address}>
-        <div className={styles.addressImg}></div>
-
-        <div className={styles.addressContents}>
-          <h3 className={styles.addressContentsTitle}>
-            Penaid has dedicated agents present in every state across Nigeria,
-            ensuring accessibility and personalized service nationwide.
-          </h3>
-          <div className={styles.boxGroup}>
-            <div
-              className={`${styles.addressBox} ${styles.addressBoxGradient}`}
-            >
-              <p className={styles.addressBoxLeft}>Lagos</p>
-              <p className={styles.addressBoxRight}>
-                10, Bode Thomas Street, Surulere
-              </p>
+    <section className={styles.wrapper}>
+      <div className="container2">
+        <h2 className={styles.title}>We are really close to you</h2>
+        <div className={styles.grid}>
+          <div className={styles.address}>
+            <h3 className={styles.addressTitle}>
+              Penaid has dedicated agents present in every state across Nigeria,
+              ensuring accessibility and personalized service nationwide.
+            </h3>
+            <div className={styles.boxGroup}>
+              {ADDRESS.map((address) => (
+                <div
+                  key={address.city}
+                  className={`${styles.addressBox} ${
+                    address.main ? styles.addressBoxGradient : ""
+                  }`}
+                >
+                  <p className={styles.addressBoxLeft}>{address.city}</p>
+                  <p className={styles.addressBoxRight}>{address.location}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>

@@ -8,6 +8,11 @@ import Team from "../components/AboutUs/Team/Team";
 import Subscription from "../components/Common/Subscribe/Subscription";
 import Subscribe from "../components/Home/v2/Subscribe";
 
+export const metadata: Metadata = {
+  title: "About Us",
+  description: "About Us",
+};
+
 const About = () => {
   return (
     <main>

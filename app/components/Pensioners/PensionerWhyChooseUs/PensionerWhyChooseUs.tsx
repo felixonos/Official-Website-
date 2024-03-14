@@ -41,7 +41,7 @@ const PensionerWhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
             </div>
 
             <img
-              src="/assets/images/students/studentShape.svg"
+              src="/assets/images/pensioners/ShapeStar.png"
               alt="Burst Icon"
               className={`mb-3 position-absolute ${styles.starSize}`}
               loading="lazy"

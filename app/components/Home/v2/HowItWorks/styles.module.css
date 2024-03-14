@@ -1,0 +1,238 @@
+.wrapper {
+    padding-block: 4.84rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.headerContents {}
+
+.headerContentsTitle {
+    text-align: center;
+    font-size: 2.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    background: var(--Linear-4, linear-gradient(91deg, #FFA500 3.26%, rgba(83, 194, 115, 0.91) 77.63%));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tabs {
+    display: flex;
+    padding: 0.625rem .75rem;
+    gap: 1rem;
+    border-radius: 2rem;
+    border: 1px solid var(--Penaid-Grey-G30, #EFEFEE);
+    background: var(--Penaid-Grey-G20, #F7F7F7);
+    max-width: max-content;
+    margin-inline: auto;
+}
+
+.tab {
+    background-color: transparent;
+    text-align: center;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.21rem;
+    border-radius: 1.25rem;
+    padding: .625rem .75rem;
+}
+
+.padiTab[data-active="true"] {
+    background: var(--Penaid-Green-G300, #54C174);
+    color: white;
+}
+
+.certifiTab[data-active="true"] {
+    background: var(--Penaid-Orange-O300, #FFA500);
+    color: white;
+}
+
+
+.grids {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 1rem;
+}
+
+.gridLeftImageWrapper {
+    position: relative;
+
+}
+
+.gridLeftImageWrapper::before,
+.gridLeftImageWrapper::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+    z-index: -1;
+    border-radius: 1.71506rem;
+    left: -5px;
+    right: 0;
+}
+
+.gridLeftImageWrapper::before {
+    left: -10px;
+    height: 80%;
+    background: var(--Penaid-Grey-G30, #EFEFEE);
+}
+
+.gridLeftImageWrapper::after {
+    height: 90%;
+    background: var(--Penaid-Grey-G40, #E4E4E4);
+}
+
+
+.gridLeftImageClip {
+    position: relative;
+    border-radius: 1.84594rem;
+    overflow: hidden;
+    min-height: 300px;
+}
+
+.gridLeftImageClip::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.05), white 95%)
+}
+
+.gridLeftImage {
+    object-fit: cover;
+    width: 100%;
+    position: relative
+}
+
+
+.gridRight {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.gridRightSteps {
+    display: grid;
+    gap: 1rem;
+}
+
+
+.gridRightStep {
+    display: flex;
+    flex-direction: column;
+    gap: .625rem;
+}
+
+.gridRightStepSubTitle {
+    display: block;
+    color: var(--Penaid-Grey-G60, #BFBFBF);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.gridRightStepContents {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+
+.gridRightStepContentsTitle {
+    color: var(--Penaid-Grey-G900, #32312F);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.gridRightStepContentsText {
+    color: var(--Penaid-Grey-G200, #848382);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.gridRightActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+@media screen and (min-width: 768px) {
+
+    .header {
+        gap: 1.75rem;
+    }
+
+    .headerContentsTitle {
+        font-size: 2.75rem;
+    }
+
+
+    .grids {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2rem;
+    }
+
+    .gridLeft {
+        grid-column: 1/span 5;
+    }
+
+    .gridRight {
+        grid-column: 6/span 7;
+    }
+
+    .gridRightSteps {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .wrapper {
+        gap: 4rem;
+    }
+
+
+    .grids {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2.5rem;
+    }
+
+    .headerContentsTitle {
+        font-size: 4rem;
+    }
+
+
+    .gridLeftImageClip {
+        min-height: 420px;
+    }
+}
+
+@media screen and (min-width: 1300px) {
+    .wrapper {
+        gap: 6rem;
+    }
+
+}

@@ -17,6 +17,14 @@
   cursor: pointer;
 }
 
+.primaryButtonGradient {
+  padding: 16px 48px;
+  border: none;
+  color: white;
+  border-radius: 40px;
+  background: var(--Penaid-Green-G300, #54c174);
+}
+
 @media (max-width: 768px) {
   .greenStudent {
     padding: 0px;

@@ -1,5 +1,4 @@
 import React from "react";
-import LoanCalculator from "../components/Common/Calculator/Calculator";
 import FundDreams from "../components/Student/FundDream/FundDreams";
 import PartnerSection from "../components/Student/Partners/Partners";
 import WhyChooseUs from "../components/Common/WhyChooseUs/WhyChooseUs";
@@ -7,6 +6,8 @@ import HowItWorkSection from "../components/Common/HowItWorks/HowItWorkSection";
 import Subscription from "../components/Common/Subscribe/Subscription";
 import StudentEligibility from "../components/Common/StudentEligibility/StudentEligibility";
 import { Metadata } from "next";
+import CommunityVideo from "../components/Student/CommunityVideo/CommunityVideo";
+import Subscribe from "../components/Home/v2/Subscribe";
 
 export const metadata: Metadata = {
   title: "Certifi",
@@ -113,14 +114,10 @@ const Students = () => {
     <main>
       <FundDreams />
       <PartnerSection />
-      <LoanCalculator />
-      <HowItWorkSection
-        steps={stepsData}
-        imagePath="/assets/images/students/StudentLadypix.svg"
-      />
+      {/* <CommunityVideo /> */}
       <WhyChooseUs cardData={cardDetails} />
       <StudentEligibility />
-      <Subscription />
+      <Subscribe />
     </main>
   );
 };

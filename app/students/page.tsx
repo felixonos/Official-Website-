@@ -114,7 +114,7 @@ const Students = () => {
     <main>
       <FundDreams />
       <PartnerSection />
-      <CommunityVideo />
+      {/* <CommunityVideo /> */}
       <WhyChooseUs cardData={cardDetails} />
       <StudentEligibility />
       <Subscribe />

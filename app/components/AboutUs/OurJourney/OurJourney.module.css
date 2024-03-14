@@ -1,31 +1,120 @@
-.descriptionFont{
+.descriptionFont {
   color: #494846;
   font-size: 24px;
   font-style: normal;
   font-weight: 200;
-  line-height: 44px; 
+  line-height: 44px;
 }
-.imageSpace{
+
+.imageSpace {
   display: flex;
   gap: 2rem;
   flex-grow: 1;
 }
+
 @media (max-width:575px) {
-  .smallScreenFont{
-  font-size: 28px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: 40px; 
-  letter-spacing: -0.84px
+  .smallScreenFont {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: -0.84px
   }
-  .descriptionFont{
-    font-size: 16px; 
+
+  .descriptionFont {
+    font-size: 16px;
     line-height: 32px
   }
-  .desSmallFont{
+
+  .desSmallFont {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
     line-height: 32px;
   }
+}
+
+
+.videoWrapper {
+  margin-top: 1.5rem;
+  width: 95%;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.videoBox {
+  position: relative;
+  height: 320px;
+}
+
+.videoBox::before,
+.videoBox::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.videoBox::before {
+  left: -10px;
+  right: -10px;
+  border-radius: 2.5rem;
+  background: var(--Penaid-Grey-G40, #E4E4E4);
+  height: 85%;
+  z-index: -1;
+}
+
+.videoBox::after {
+  left: -5px;
+  right: -5px;
+  border-radius: 2rem;
+  background: var(--Penaid-Grey-G50, #CCCCCB);
+  height: 92%;
+  z-index: -1;
+}
+
+.videoBoxInner {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 2rem;
+  border-bottom: 3px solid var(--Linear-Angular, #FFA500);
+  cursor: pointer;
+}
+
+
+@media screen and (min-width: 768px) {
+
+  .videoBox {
+    margin-top: 1.75rem;
+    height: 480px;
+  }
+
+  .videoBox::before {
+    left: -20px;
+    right: -20px;
+
+  }
+
+  .videoBox::after {
+    left: -12px;
+    right: -12px;
+  }
+
+}
+
+@media screen and (min-width: 1024px) {
+
+  .videoBox {
+    margin-top: 2rem;
+    height: 520px;
+  }
+
+}
+
+@media screen and (min-width: 1280px) {
+  .videoBox {
+    height: 560px;
+  }
+
 }

@@ -21,7 +21,7 @@ const Certifi = () => {
           Unlock your academic journey with &apos;Certifi.&apos; Whether
           you&apos;re pursuing a bachelor&apos;s degree, postgraduate studies,
           or an MBA, Penaid offers tailored financial support to make your
-          dreams a reality. Shape your future with Penpay&apos;s student loans.
+          dreams a reality. Shape your future with Penaid&apos;s student loans.
         </p>
         <Link href={certifiLink} className="penaid-gradient-2">
           Soar with Certifi{" "}

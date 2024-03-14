@@ -59,7 +59,7 @@ function Team() {
               </Card.Body>
               <Card.Img
                 variant="top"
-                className="rounded-4"
+                className="rounded-4 h-100"
                 src="/assets/images/aboutus/eyitayo_2.jpeg"
                 alt="Eyitayo Kanadet"
               />

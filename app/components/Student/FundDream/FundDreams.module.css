@@ -85,7 +85,7 @@
   );
 }
 
-@media (min-width: 428px) {
+/* @media screen and (min-width: 428px) {
   .pWidth {
     margin-bottom: 0rem !important;
   }
@@ -96,7 +96,7 @@
     margin-bottom: 0rem;
     color: var(--Penaid-Grey-G800, #3c3b39);
   }
-}
+} */
 
 @media (min-width: 768px) {
   .secondImgMobileView {
@@ -105,7 +105,7 @@
   .firstImgDesktop {
     display: block;
   }
-  .pWidth {
+  /* .pWidth {
     margin-bottom: 0rem;
   }
   .fontProps {
@@ -114,10 +114,10 @@
     line-height: none;
     margin-bottom: 0rem;
     color: var(--Penaid-Grey-G800, #3c3b39);
-  }
+  } */
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
   .fontProps {
     font-size: 20px;
     font-weight: 900;

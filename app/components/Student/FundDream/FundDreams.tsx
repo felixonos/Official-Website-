@@ -26,7 +26,7 @@ export const FundDreams = () => {
                   alt=""
                   style={{ width: "30%", paddingBottom: "16px" }}
                 />
-                <h1 className={`text-start ${styles.fontProps} m-0 mb-3`}>
+                <h1 className={`text-start ${styles.fontProps} m-0 `}>
                   Fund your dreams, build your future!
                 </h1>
               </Col>

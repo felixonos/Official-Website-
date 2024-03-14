@@ -20,29 +20,14 @@
 
   font-family: "Satoshi Variable";
   background: var(
-    --Linear-Angular,
-    conic-gradient(
-      from 270deg at 50% 50%,
-      #ffa500 120.00000357627869deg,
-      rgba(83, 194, 115, 0.91) 360deg
+      --Linear-4,
+      linear-gradient(228deg, #ffa500 3.26%, rgba(83, 194, 115, 0.91))
     )
-  );
+    77.63%;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-
-/* .contentsHeader .contentsSubHeader {
-  background: var(
-    --Linear-Angular,
-    conic-gradient(
-      from 270deg at 50% 50%,
-      #ffa500 120.00000357627869deg,
-      rgba(83, 194, 115, 0.91) 360deg
-    )
-  );
-
-} */
 
 .contentsText {
   color: #000;
@@ -101,6 +86,12 @@
   left: 50%;
   transform: translate(-50%, -50%);
   width: 50px;
+}
+
+@media (max-width: 768px) {
+  .contentsHeader {
+    font-size: 1.25rem;
+  }
 }
 
 @media screen and (min-width: 768px) {

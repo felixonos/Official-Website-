@@ -43,6 +43,7 @@
 .fontProps {
   font-size: 4.5rem;
   font-weight: 900;
+  margin-bottom: 0.1875rem;
   color: var(--Penaid-Grey-G800, #3c3b39);
   line-height: 5.75rem;
   color: var(--Penaid-Grey-G800, #3c3b39);
@@ -82,7 +83,19 @@
     #ffa500 -8.93%,
     rgba(83, 194, 115, 0.94) 218.75%
   );
-  /* box-shadow: 0px -1px 10px 0px #ffa500; */
+}
+
+@media (min-width: 428px) {
+  .pWidth {
+    margin-bottom: 0rem !important;
+  }
+  .fontProps {
+    font-size: 20px;
+    font-weight: 900;
+    line-height: none;
+    margin-bottom: 0rem;
+    color: var(--Penaid-Grey-G800, #3c3b39);
+  }
 }
 
 @media (min-width: 768px) {
@@ -92,13 +105,29 @@
   .firstImgDesktop {
     display: block;
   }
+  .pWidth {
+    margin-bottom: 0rem;
+  }
+  .fontProps {
+    font-size: 20px;
+    font-weight: 900;
+    line-height: none;
+    margin-bottom: 0rem;
+    color: var(--Penaid-Grey-G800, #3c3b39);
+  }
 }
+
 @media (max-width: 768px) {
   .fontProps {
     font-size: 20px;
     font-weight: 900;
     line-height: none;
+    margin-bottom: 0rem;
     color: var(--Penaid-Grey-G800, #3c3b39);
+  }
+
+  .pWidth {
+    margin-bottom: 0rem;
   }
 
   .titleResponsive {

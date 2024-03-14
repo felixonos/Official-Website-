@@ -10,7 +10,7 @@ type Address = {
 };
 const ADDRESS: Address[] = [
   {
-    city: "Lagos",
+    city: "Lagos (Headquarters)",
     location: "10, Bode Thomas Street, Surulere",
     main: true,
   },

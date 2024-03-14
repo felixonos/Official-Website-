@@ -1,7 +1,7 @@
 .heroWrapper {
   min-height: 70vh;
-  background-image: url("/assets/images/students/vectorLeft.png"),
-    url("/assets/images/students/vectorRight.png");
+  background-image: url("../../../../public/assets/images/students/VectorLeft.png"),
+    url("../../../../public/assets/images/students/VectorRight.png");
   background-repeat: no-repeat;
   background-position: left 99%, right -34%;
   background-size: 10%, 106px;

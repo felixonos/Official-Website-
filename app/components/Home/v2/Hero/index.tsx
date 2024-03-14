@@ -18,8 +18,8 @@ const Hero = () => {
                 Whether it&apos;s shaping your future aspirations or securing
                 your golden years, Penaid is your shelter for a rainy day.
               </p>
-              <Link href="" className="penaid-gradient-2">
-                Get Started Now{" "}
+              <Link href="#serving" className="penaid-gradient-2">
+                Learn More{" "}
                 <img
                   src="/assets/icons/arrow-right_white.png"
                   alt="Arrow Right Icon"

@@ -5,7 +5,7 @@ import styles from "./styles.module.css";
 
 const Serving = () => {
   return (
-    <section className={`container2 ${styles.wrapper}`}>
+    <section id="serving" className={`container2 ${styles.wrapper}`}>
       <div className={styles.contentsWrapper}>
         <h2 className={styles.contentsHeader}>
           Serving the{" "}

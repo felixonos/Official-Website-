@@ -102,9 +102,24 @@
     position: relative;
     border-radius: 1.84594rem;
     overflow: hidden;
-    background: #32312F;
     min-height: 300px;
 }
+
+.gridLeftImageClip::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.05), white 95%)
+}
+
+.gridLeftImage {
+    object-fit: cover;
+    width: 100%;
+    position: relative
+}
+
 
 .gridRight {
     display: flex;

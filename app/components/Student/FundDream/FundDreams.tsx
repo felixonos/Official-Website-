@@ -5,14 +5,12 @@ import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import gbStyle from "../../common.module.css";
-import smallImg from "../../../../public/assets/images/students/studentFSImageSmall.svg";
+
+import { useRouter } from "next/navigation";
 
 export const FundDreams = () => {
-  const scrollToLoanCalculator = () => {
-    const loanCalculatorElement = document.getElementById("LonCalculator");
-    if (loanCalculatorElement) {
-      loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
-    }
+  const onGetStarted = () => {
+    window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
   };
   return (
     <>
@@ -40,7 +38,7 @@ export const FundDreams = () => {
 
               <div>
                 <button
-                  onClick={scrollToLoanCalculator}
+                  onClick={onGetStarted}
                   className={styles.primaryButtonGradient}
                 >
                   Get Started

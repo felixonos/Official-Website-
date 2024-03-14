@@ -85,19 +85,6 @@
   );
 }
 
-/* @media screen and (min-width: 428px) {
-  .pWidth {
-    margin-bottom: 0rem !important;
-  }
-  .fontProps {
-    font-size: 20px;
-    font-weight: 900;
-    line-height: none;
-    margin-bottom: 0rem;
-    color: var(--Penaid-Grey-G800, #3c3b39);
-  }
-} */
-
 @media (min-width: 768px) {
   .secondImgMobileView {
     display: none;

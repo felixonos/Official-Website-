@@ -72,7 +72,9 @@ ul {
   font-family: Satoshi;
 }
 
-
+html {
+  scroll-behavior: smooth;
+}
 
 *,
 *:before,

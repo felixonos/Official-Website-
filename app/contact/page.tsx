@@ -8,8 +8,8 @@ import ContactFooter from "../components/Contact/ContactFooter/ContactFooter";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "contact us",
-  description: "contact Us",
+  title: "Contact Us",
+  description: "Contact Us",
 };
 const Contact = () => {
   return (

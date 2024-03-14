@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import styles from "./styles.module.css";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -10,8 +10,16 @@ const Header2 = () => {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  useEffect(() => {
+    document.body.style.overflow = !menuOpen ? "auto" : "hidden";
+  }, [menuOpen]);
+
   const toggleMenu = () => {
     setMenuOpen((prev) => !prev);
+  };
+
+  const closeMenu = () => {
+    setMenuOpen(false);
   };
 
   const redirect = () => {
@@ -22,6 +30,7 @@ const Header2 = () => {
     <header className={styles.header}>
       <nav className={styles.nav}>
         <Link
+          onClick={closeMenu}
           href="/"
           className="d-flex justify-content-center align-items-center"
         >
@@ -31,7 +40,7 @@ const Header2 = () => {
         <ul
           className={`${styles.navList} ${menuOpen ? styles.navListOpen : ""}`}
         >
-          <li className={styles.navItem}>
+          <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
                 pathname === "/pensioners/" ? styles.navListLinkActive : ""
@@ -51,7 +60,7 @@ const Header2 = () => {
             </Link>
           </li>
 
-          <li className={styles.navItem}>
+          <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
                 pathname === "/students/" ? styles.navListLinkActive : ""
@@ -71,7 +80,7 @@ const Header2 = () => {
             </Link>
           </li>
 
-          <li className={styles.navItem}>
+          <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
                 pathname === "/about/" ? styles.navListLinkActive : ""
@@ -87,7 +96,7 @@ const Header2 = () => {
             </Link>
           </li>
 
-          <li className={styles.navItem}>
+          <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
                 pathname === "/contact/" ? styles.navListLinkActive : ""
@@ -103,7 +112,7 @@ const Header2 = () => {
             </Link>
           </li>
 
-          <li className={styles.navItem}>
+          <li onClick={closeMenu} className={styles.navItem}>
             <button
               className={`${styles.loginBtn} ${styles.mobileOnly}`}
               onClick={redirect}

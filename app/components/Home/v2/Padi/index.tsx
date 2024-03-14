@@ -11,7 +11,7 @@ const Padi = () => {
       <div className={styles.imageWrapper}>
         <img
           className={styles.image}
-          src="/assets/images/common/padi_img.png"
+          src="/assets/images/common/padi_img2.png"
           alt="PADI"
           loading="lazy"
         />

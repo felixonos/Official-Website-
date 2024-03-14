@@ -17,10 +17,10 @@
 .title {
     color: var(--Penaid-Grey-G900, #32312F);
     text-align: center;
-    font-family: Rolner;
+    /* font-family: Rolner; */
     font-size: 2rem;
     font-style: normal;
-    font-weight: 400;
+    font-weight: 700;
     letter-spacing: 0.06rem;
     text-transform: uppercase;
 }

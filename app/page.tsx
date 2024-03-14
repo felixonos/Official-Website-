@@ -1,16 +1,3 @@
-import Articles from "./components/Home/Articles/Articles";
-import Calculator from "./components/Common/Calculator/Calculator";
-import FAQ from "./components/Home/FAQ/FAQ";
-import HowItWorks2 from "./components/Home/HowItWorks/HowItWorks";
-import PentionerEligibility from "./components/Home/PensionerEligibility/PentionerEligibility";
-import Pensioners from "./components/Home/Pensioners/Pensioners";
-import PensionVideo from "./components/Home/PensionVideoScreen/PensionVideo";
-import StudentEligibility from "./components/Common/StudentEligibility/StudentEligibility";
-import Students from "./components/Home/Students/Students";
-import Subscribe2 from "./components/Home/Subscribe/Subscribe";
-import Testimonials2 from "./components/Home/Testimonials/Testimonials";
-import PenPay from "./components/Home/PenPay/Penpay";
-import PadiOld from "./components/Home/Padi/Padi";
 import { Metadata } from "next";
 import Hero from "./components/Home/v2/Hero";
 import Serving from "./components/Home/v2/Serving";
@@ -42,10 +29,6 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      // noimageindex: true,
-      // 'max-video-preview': -1,
-      // 'max-image-preview': 'large',
-      // 'max-snippet': -1,
     },
   },
   openGraph: {
@@ -77,19 +60,6 @@ export default function Home() {
       <Address />
       <Testimonials />
       <Subscribe />
-      {/* <PensionVideo />
-      <Calculator />
-      <Padi />
-      <Pensioners />
-      <PentionerEligibility />
-      <PenPay />
-      <Students />
-      <StudentEligibility />
-      <HowItWorks />
-      <Articles />
-      <Testimonials />
-      <FAQ />
-      <Subscribe /> */}
     </main>
   );
 }

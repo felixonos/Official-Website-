@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const STEPS = {
   padi: {
-    sideImg: "/assets/images/common/how_it_works.png",
+    sideImg: "/assets/images/common/how_it_works.gif",
     apply: "",
     learnMore: "/pensioners",
     steps: [
@@ -33,7 +33,7 @@ const STEPS = {
     ],
   },
   certifi: {
-    sideImg: "/assets/images/common/how_it_works.png",
+    sideImg: "/assets/images/common/how_it_works.gif",
     apply: `${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE!}auth/login`,
     learnMore: "/students",
     steps: [

@@ -65,3 +65,135 @@ const satoshi = localFont({
     },
   ],
 })
+
+const rolner = localFont({
+  variable: "--rolner",
+  src: [
+    {
+      path: "./rolner.otf",
+      weight: "900",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "900",
+      style: "italic",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "300",
+      style: "italic",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "500",
+      style: "italic",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./rolner.otf",
+      weight: "700",
+      style: "italic",
+    },
+  ],
+});
+
+const sail = localFont({
+  variable: "--sail",
+  src: [
+    {
+      path: "./sail.ttf",
+      weight: "900",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "900",
+      style: "italic",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "300",
+      style: "italic",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "500",
+      style: "italic",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./sail.ttf",
+      weight: "700",
+      style: "italic",
+    },
+  ],
+});

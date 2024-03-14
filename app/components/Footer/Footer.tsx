@@ -13,7 +13,7 @@ const Footer = () => {
 
   return (
     <Container>
-      <ChatWidget/>
+      <ChatWidget />
       <Row className="justify-content-between">
         <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
           <Link href="/">
@@ -71,9 +71,9 @@ const Footer = () => {
                 }`}
                 href="/pensioners"
               >
-                <img 
-                  src="/assets/images/common/PadiBlack.png" 
-                  alt="padiLogo" 
+                <img
+                  src="/assets/images/common/PadiBlack.png"
+                  alt="padiLogo"
                   height={15}
                 />
                 {/* Padi{" "} */}
@@ -91,7 +91,6 @@ const Footer = () => {
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
                   height={15}
-
                 />
                 {/* Certifi{" "} */}
               </Link>{" "}
@@ -183,9 +182,9 @@ const Footer = () => {
                 }`}
                 href="/pensioners"
               >
-                <img 
-                  src="/assets/images/common/PadiBlack.png" 
-                  alt="padiLogo"                   
+                <img
+                  src="/assets/images/common/PadiBlack.png"
+                  alt="padiLogo"
                   height={15}
                 />
               </Link>{" "}
@@ -255,7 +254,7 @@ const Footer = () => {
       </Row>
       <Row className="justify-content-center copyright">
         <Col xs={12} className="text-center">
-          <small>Copyright 2022 © Penaid</small>
+          <small>Copyright {new Date().getFullYear()} &copy; Penaid</small>
         </Col>
       </Row>
     </Container>

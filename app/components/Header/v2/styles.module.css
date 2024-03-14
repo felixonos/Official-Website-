@@ -1,0 +1,145 @@
+.header {
+    width: 100%;
+    max-width: 1355px;
+    margin-inline: auto;
+    padding: 1rem;
+    background-color: white;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.navList {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    position: fixed;
+    right: -480px;
+    top: 60px;
+    bottom: 0;
+    transition: right .5s;
+    padding: 2.5rem 1rem 1.5rem;
+    background-color: white;
+    z-index: 155;
+}
+
+.navListOpen {
+    width: 100%;
+    right: 0;
+}
+
+.navItem {
+    color: #1E1E1E;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 700;
+
+}
+
+.navListLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.navListLinkActive {
+    color: var(--penaid-green-g-300);
+}
+
+.loginBtn {
+    border-radius: 6.25rem;
+    border: 2px solid transparent;
+    background: linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(90.67deg, #ffa500 3.26%, rgba(83, 194, 115, 0.91) 77.63%) border-box !important;
+    width: 100%;
+    color: var(--Penaid-Orange-O300, #FFA500);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.4rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.loginBtn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    display: block;
+    background: var(--Penaid-Green-G50, #EEF9F1);
+}
+
+.loginBtnSpan {
+    padding: .625rem 2rem;
+    position: relative;
+    display: block;
+}
+
+.mobileToggle {
+    background-color: transparent;
+}
+
+.mobileOnly {
+    display: block;
+}
+
+.desktopOnly {
+    display: none;
+}
+
+@media screen and (min-width: 768px) {
+    .header {
+        margin-block: 1.5rem;
+        width: 95%;
+        margin-inline: auto;
+        padding: 1.5rem 2rem;
+        border-radius: 6.25rem;
+        background: linear-gradient(90deg, rgba(255, 255, 255, 0.15) 2.27%, rgba(255, 255, 255, 0.15) 100.17%);
+        box-shadow: 0px 12px 10px 0px rgba(255, 165, 0, 0.05);
+        backdrop-filter: blur(5px);
+    }
+
+
+    .navList {
+        flex-direction: row;
+        align-items: center;
+        gap: 2.5rem;
+        position: static;
+        transition: none;
+        padding: 0;
+        background-color: transparent;
+        z-index: initial;
+        width: initial;
+    }
+
+    .loginBtn {
+        max-width: max-content;
+    }
+
+    .mobileOnly {
+        display: none;
+    }
+
+    .desktopOnly {
+        display: block;
+    }
+
+}
+
+
+@media screen and (min-width: 1024px) {
+    .navList {
+        gap: 3rem;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .navList {
+        gap: 4rem;
+    }
+}

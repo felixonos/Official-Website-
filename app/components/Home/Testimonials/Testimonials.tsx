@@ -44,7 +44,7 @@ const Testimonials = () => {
               className="row g-0 d-flex align-items-center p-3"
               style={{ padding: "20px 112px 20px 20px" }}
             >
-              <div className="col-md-4">
+              {/* <div className="col-md-4">
                 <img
                   src="/assets/images/common/testyImage1.svg"
                   className="rounded-start w-100"
@@ -52,7 +52,7 @@ const Testimonials = () => {
                   style={{ borderRadius: "20px" }}
                   loading="lazy"
                 />
-              </div>
+              </div> */}
               <div className="col-md-7">
                 <div className="card-body p-md-3 gap-1 ">
                   <img
@@ -88,14 +88,14 @@ const Testimonials = () => {
               className="row g-0 d-flex align-items-center p-3"
               style={{ padding: "20px 112px 20px 20px" }}
             >
-              <div className="col-md-4">
+              {/* <div className="col-md-4">
                 <img
                   src="/assets/images/common/testyImage2.svg"
                   className="img-fluid rounded-start w-100"
                   alt="test2"
                   loading="lazy"
                 />
-              </div>
+              </div> */}
               <div className="col-md-7">
                 <div className="card-body p-md-3 gap-1">
                   <img
@@ -131,13 +131,13 @@ const Testimonials = () => {
               className="row g-0 d-flex align-items-center p-3"
               style={{ padding: "20px 112px 20px 20px" }}
             >
-              <div className="col-md-4">
+              {/* <div className="col-md-4">
                 <img
                   src="/assets/images/common/testyImage3.svg"
                   className="img-fluid rounded-start w-100"
                   alt="..."
                 />
-              </div>
+              </div> */}
               <div className="col-md-7">
                 <div className="card-body p-md-3">
                   <img

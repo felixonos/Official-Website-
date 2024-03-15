@@ -1,9 +1,16 @@
-import React from 'react'
+import React from "react";
 import { FaSpinner } from "react-icons/fa";
 
 const RoundLoader = () => {
   return (
-    <div style={{ display: "flex", justifyContent: "center", alignItems: "center" }}>
+    <div
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+      }}
+      className="spin"
+    >
       {" "}
       <FaSpinner
         className="loader-icon"
@@ -14,10 +21,6 @@ const RoundLoader = () => {
       />
     </div>
   );
-}
+};
 
-
-
-
-
-export default RoundLoader
+export default RoundLoader;

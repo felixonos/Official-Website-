@@ -18,7 +18,7 @@ export const FundDreams = () => {
         <div className="container2">
           <Row className={styles.wrapperCont}>
             <Col xs={12} md={6} className={styles.containerLeft}>
-              <Col xs={12} md={10}>
+              <Col xs={12}>
                 <img
                   src="/assets/images/students/CertifiGraphics.png"
                   alt=""
@@ -29,7 +29,7 @@ export const FundDreams = () => {
                 </h1>
               </Col>
 
-              <Col xs={12} md={8}>
+              <Col xs={12}>
                 <p className={`${styles.pWidth}`}>
                   We are committed to make settling tuition fees easy and
                   affordable to students in underserved communities.
@@ -46,7 +46,7 @@ export const FundDreams = () => {
               </div>
             </Col>
 
-            <Col xs={12} md={5} className="d-flex justify-content-center">
+            <Col xs={12} md={6} className="d-flex justify-content-center">
               <img
                 src="/assets/images/students/studentCert.png"
                 alt="image here"

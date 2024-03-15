@@ -14,11 +14,9 @@
   inset: 0;
   height: 100%;
   width: 100%;
-  background: linear-gradient(
-    to bottom right,
-    rgba(255, 255, 255, 0.08),
-    rgba(255, 255, 255, 0.78)
-  );
+  background: linear-gradient(to bottom right,
+      rgba(255, 255, 255, 0.08),
+      rgba(255, 255, 255, 0.78));
   backdrop-filter: blur(5px);
 }
 
@@ -55,7 +53,7 @@
   position: relative;
   margin-top: 4.69rem;
   justify-content: center;
-  /* gap: 3.315em; */
+  gap: 2rem;
 }
 
 .fontProps {
@@ -84,34 +82,41 @@
     height: 460px;
   }
 }
+
 @media (max-width: 1376px) {
   .imageContainer {
     background-size: contain;
     height: 400px;
   }
 }
+
 @media (max-width: 1299px) {
   .imageContainer {
     right: 0px;
     width: auto;
     height: 300px;
   }
+
   .fontProps {
-    font-size: 2.2rem;
-    line-height: 3rem;
+    font-size: 3.75rem;
+    line-height: 1.2;
   }
 }
+
 @media (max-width: 990px) {
   .fontProps {
-    font-size: 2rem;
+    font-size: 3rem;
   }
+
   .pWidth {
     width: 90%;
   }
+
   .pensionHeroSection {
     margin-bottom: 90px;
   }
 }
+
 @media (max-width: 767px) {
   .widthBtn {
     width: 100%;
@@ -119,26 +124,29 @@
   }
 
   .fontProps {
-    /* font-size: 1.4rem; */
     font-style: normal;
     font-weight: 900;
-    line-height: 1rem;
+    line-height: 1.2;
   }
+
   .pensionHeroSection {
     margin-bottom: 70px;
   }
 }
+
 @media (max-width: 430px) {
   .fontProps {
-    font-size: 20px;
+    font-size: 3.125rem;
   }
+
   .pensionHeroSection {
     margin-bottom: 0px !important;
   }
 }
+
 @media (max-width: 384px) {
   .fontProps {
-    font-size: 20px;
+    font-size: 3.125rem;
   }
 }
 
@@ -171,12 +179,14 @@
   height: 8.7rem;
   width: 8.7rem;
 }
+
 .starImage {
   position: absolute;
   right: 3rem;
   z-index: 10;
   top: -0.5rem;
 }
+
 .loanCollectedImage {
   position: absolute;
   z-index: 10;
@@ -210,20 +220,22 @@
   left: 420px;
 }
 
-@media (max-width: 363px) {
-}
+@media (max-width: 363px) {}
 
 @media (max-width: 768px) {
   .pWidth {
     width: 90%;
   }
+
   .mbSize {
     margin-bottom: 71px;
   }
+
   .pensionHeroSection {
     margin-top: 50px;
     margin-bottom: 102px;
   }
+
   .buttonProp {
     margin-bottom: 65px;
   }
@@ -233,6 +245,7 @@
   .greenImageCurve {
     bottom: 0.2rem;
   }
+
   .loanCollectedImage {
     left: -2.5rem;
   }
@@ -242,12 +255,14 @@
   .pensionHeroContent {
     flex-direction: column;
   }
+
   .loanCollectedImage {
     left: -0.2rem;
     top: 12rem;
     width: 9rem;
     height: 2rem;
   }
+
   .pensionHeroContentLeft {
     max-width: 100%;
     background-size: contain;
@@ -259,10 +274,12 @@
     height: 17.9rem;
     margin-right: 0;
   }
+
   .pensionHeroContentLeft {
     max-width: 25.78rem;
     justify-content: center;
   }
+
   .greenImageCurve {
     width: 5.6rem;
     height: 5.6rem;

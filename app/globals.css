@@ -89,8 +89,8 @@ body {
 }
 
 .header {
-  background: var(--white-background-color);
-  /* position: sticky; */
+  /* background: var(--white-background-color); */
+  position: sticky;
   top: 0;
   z-index: 10000;
 }

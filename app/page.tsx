@@ -7,6 +7,8 @@ import HowItWorks from "./components/Home/v2/HowItWorks";
 import Address from "./components/Home/v2/Address";
 import Subscribe from "./components/Home/v2/Subscribe";
 import Testimonials from "./components/Home/v2/Testimonials";
+import SliderTestimonials from "./components/Home/v2/Testimonials/SliderTestimonials";
+import { TESTIMONIALS } from "./components/Home/v2/Testimonials/data";
 
 export const metadata: Metadata = {
   title: "Penaid Limited",
@@ -58,7 +60,8 @@ export default function Home() {
       <Certifi />
       <HowItWorks />
       <Address />
-      <Testimonials />
+      {/* <Testimonials /> */}
+      <SliderTestimonials testimonials={TESTIMONIALS} />
       <Subscribe />
     </main>
   );

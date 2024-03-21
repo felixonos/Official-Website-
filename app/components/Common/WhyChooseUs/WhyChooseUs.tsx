@@ -14,7 +14,7 @@ interface Step {
   text: string;
   image: string;
 }
-
+// ------------======
 interface WhyChooseUsProps {
   cardData: Step[];
 }
@@ -44,15 +44,17 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
               loading="lazy"
             />
             <Row className="d-flex text-center justify-content-center">
-              <Col xs={12} md={8}>
+              <Col xs={12} md={10}>
                 <h2 className={`${styles.whyChooseUs} mt-4`}>
-                  Here's why we are the ultimate choice for{" "}
+                  {/* Here's why we are the ultimate choice for{" "}
                   <span
                     className={`${styles.stroke} ${commonStyle.strokeColor}`}
                   >
                     affordable
                   </span>{" "}
-                  tuition loans
+                  tuition loans */}
+                  Discover why we're the go-to solution for learners seeking
+                  affordable academic support
                 </h2>
               </Col>
             </Row>
@@ -65,10 +67,10 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
             <Col key={index} md={5} xs={12} className="mb-4 flex-grow-1">
               <Card className={`${styles.cardEffect} h-100 rounded-4 border-0`}>
                 <Card.Body className="p-3 p-md-4">
-                  <Card.Title className="mb-2">
+                  <Card.Title className="mb-2 d-flex gap-2">
                     <div
                       role="img"
-                      className="mb-3"
+                      className="mb-1"
                       aria-label={card.title.toLowerCase()}
                     >
                       <img
@@ -92,10 +94,10 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
             <Col key={index} md={5} xs={12} className="mb-4 flex-grow-1">
               <Card className={`${styles.cardEffect} h-100 rounded-4 border-0`}>
                 <Card.Body className="p-3 p-md-4">
-                  <Card.Title className="mb-2">
+                  <Card.Title className="mb-2 d-flex gap-2">
                     <div
                       role="img"
-                      className="mb-3"
+                      className="mb-1"
                       aria-label={card.title.toLowerCase()}
                     >
                       <img
@@ -118,10 +120,10 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
           <Col className="col-12 col-md-6">
             <Card className={`${styles.cardEffect}  rounded-4 border-0`}>
               <Card.Body className="p-3 p-md-4">
-                <Card.Title className="mb-2">
+                <Card.Title className="mb-2 d-flex gap-2">
                   <div
                     role="img"
-                    className="mb-3"
+                    className="mb-1"
                     aria-label="we truly care about you"
                   >
                     <img

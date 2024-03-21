@@ -41,8 +41,9 @@ const Address = () => {
         <div className={styles.grid}>
           <div className={styles.address}>
             <h3 className={styles.addressTitle}>
-              Penaid has dedicated agents present in every state across Nigeria,
-              ensuring accessibility and personalized service nationwide.
+              Discover our network of dedicated agents across Nigeria, ensuring
+              personalized assistance at every step. Find below our physical
+              offices in key regions.
             </h3>
             <div className={styles.boxGroup}>
               {ADDRESS.map((address) => (

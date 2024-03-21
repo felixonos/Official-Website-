@@ -17,7 +17,7 @@ function Team() {
         </Row>
         <Row className="justify-content-center gap-5">
           <Col xs={12} md={3} className="flex-grow-1">
-            <Card className="border-0">
+            <Card className={`${styles.cardBody} border-0`}>
               <Card.Body>
                 <Col xs={4} md={3}>
                   <Card.Title>
@@ -38,11 +38,18 @@ function Team() {
                 src="/assets/images/aboutus/ola.png"
                 alt="Akinola Sowemimo"
               />
+              <Card.Text>
+                <span className={styles.bioTxt}>
+                  17+ years investment and finance experience across global
+                  emerging markets. MBA from Imperial College London, Chief
+                  Investment Officer (CIO), Ecobank Development Corporation.
+                </span>
+              </Card.Text>
             </Card>
           </Col>
 
           <Col xs={12} md={3} className="flex-grow-1">
-            <Card className="border-0 h-100">
+            <Card className={`${styles.cardBody} border-0`}>
               <Card.Body>
                 <Col xs={4} md={3}>
                   <Card.Title>
@@ -60,14 +67,21 @@ function Team() {
               <Card.Img
                 variant="top"
                 className="rounded-4 h-100"
-                src="/assets/images/aboutus/eyitayo_2.jpeg"
+                src="/assets/images/aboutus/eyitayoCoo.jpg"
                 alt="Eyitayo Kanadet"
               />
+              <Card.Text>
+                <span className={styles.bioTxt}>
+                  11+ years in strategic partnerships and portfolio management
+                  for fintechs and banks across West Africa. Revenue expert with
+                  unparalleled operational excellence.
+                </span>
+              </Card.Text>
             </Card>
           </Col>
 
           <Col xs={12} md={3} className="flex-grow-1 ">
-            <Card className="border-0">
+            <Card className={`${styles.cardBody} border-0`}>
               <Card.Body>
                 <Col xs={4} md={3}>
                   <Card.Title>
@@ -90,6 +104,14 @@ function Team() {
                 src="/assets/images/aboutus/toheeb.png"
                 alt="Toheeb Ogunleye"
               />
+              <Card.Text>
+                <span className={styles.bioTxt}>
+                  9+ years in software engineering, cyber-security, and
+                  enterprise IT development with a focus on Financial
+                  Technologies. Worked across Nigeria’s private and public
+                  sector.
+                </span>
+              </Card.Text>
             </Card>
           </Col>
         </Row>

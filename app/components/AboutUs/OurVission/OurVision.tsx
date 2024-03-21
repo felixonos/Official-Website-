@@ -15,8 +15,8 @@ function OurVision() {
           className="d-flex text-center justify-content-center"
         >
           <h1 className={`${styles.ourVisionTxtPart}`}>
-            We are building a platform that makes it easy for pensioners and
-            academicians to find affordable loans.
+            We are developing a platform that enables Pensioners and Learners
+            access affordable loans with ease.
           </h1>
         </Col>
       </Col>

@@ -1,49 +1,50 @@
-.formInput{
+.formInput {
   display: flex;
   padding: 16px 24px;
   align-items: center;
   gap: 8px;
   border-radius: 40px;
-  border: 1px solid  #CCCCCB; 
+  border: 1px solid #cccccb;
 }
-.buttonElementMargin{
+.buttonElementMargin {
   margin: 8px 13px;
 }
-.logCardStyle{
+.logCardStyle {
   width: 310px;
   margin-bottom: 80px;
   border-radius: 16px;
-  border: 1px solid var(--penaid-grey-g-30, #EFEFEE);
-  background: var(--penaid-grey-g-0, #FFF);
+  border: 1px solid var(--penaid-grey-g-30, #efefee);
+  background: var(--penaid-grey-g-0, #fff);
 }
-.listUniSection{
+.listUniSection {
   margin-top: 60px;
   margin-bottom: 88px;
 }
-.iconMobile{
+.iconMobile {
   position: relative;
   top: 0.2rem;
 }
-.bottomSection{
+.bottomSection {
   margin-top: 93px;
   margin-bottom: 82px;
 }
-.titleChipExtra{
+.titleChipExtra {
   border-radius: 20px;
- background:  #FFF6E6;
- color:  #FFA500;
- text-align: center;
- font-size: 14px;
- font-style: normal;
- font-weight: 500;
- line-height: normal;
- letter-spacing: 3.36px;
+  background: #fff6e6;
+  color: #ffa500;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 3.36px;
 }
-.ourPartnerHeaderTxt{
-     font-size: 48px;
-    line-height: 72px;
+.ourPartnerHeaderTxt {
+  font-size: 48px;
+  line-height: 72px;
+  margin-bottom: 3.5rem;
 }
-.inputContainer{
+.inputContainer {
   display: flex;
   align-items: center;
   margin-top: 44px;
@@ -53,79 +54,80 @@
   right: 2.5rem;
   top: -1.5rem;
 }
-.ourPartnerContainer{
+.ourPartnerContainer {
   margin-top: 81px;
 }
-.uniApplyLink{
-  color: #54C174;
+.uniApplyLink {
+  color: #54c174;
   font-size: 16px;
   font-style: normal;
   font-weight: 500;
-  line-height: normal; 
+  line-height: normal;
 }
 .stroke {
-	position: relative;
-	display: inline-block;
+  position: relative;
+  display: inline-block;
 }
 .stroke::before {
-	content: ' ';
-	position: absolute;
-	bottom: -5px;
-	left: 0;
-	width: 200px;
-	height: 20px;
-	background: url('../../../../public/assets/images/common/signature.svg') no-repeat;
-	background-position: bottom center;
+  content: " ";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 200px;
+  height: 20px;
+  background: url("../../../../public/assets/images/common/signature.svg")
+    no-repeat;
+  background-position: bottom center;
 }
-@media (min-width:768px) {
-  .logoMobile{
+@media (min-width: 768px) {
+  .logoMobile {
     margin-top: 0rem;
   }
 }
-@media (max-width:768px) {
-  .headerMobile{
+@media (max-width: 768px) {
+  .headerMobile {
     font-size: 20px;
     font-style: normal;
     font-weight: 700;
     line-height: 32px;
   }
-  .mobileSize{
-    width:100% !important;
+  .mobileSize {
+    width: 100% !important;
   }
-  .iconMobile{
+  .iconMobile {
     position: relative;
   }
-  .listUniSection{
+  .listUniSection {
     margin-top: 32px;
     margin-bottom: 46px;
   }
-  .btnMobileView{
+  .btnMobileView {
     padding: 16px 48px;
     font-size: 16px;
     font-style: normal;
     font-weight: 500;
-}
-  .inputContainer{
+  }
+  .inputContainer {
     margin-bottom: 0 !important;
   }
-  .logoMobile{
+  .logoMobile {
     margin-top: 3rem;
   }
-  .formInput{
+  .formInput {
     display: flex;
     font-size: 14px;
     justify-content: center;
     align-items: center;
     flex-shrink: 0;
   }
-  .stroke{
+  .stroke {
     font-size: 20px;
     line-height: 32px;
   }
   .stroke::before {
-    width: 60px; 
+    width: 60px;
   }
-  .chipMobile{
+  .chipMobile {
     font-size: 14px;
     display: flex;
     align-items: center;

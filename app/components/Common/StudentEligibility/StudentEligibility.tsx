@@ -115,17 +115,6 @@ const PentionerEligibility = () => {
                 School fees bill / Invoice in students name
               </h6>
             </ListGroup.Item>
-            <ListGroup.Item style={listGroupItemStyle}>
-              <img
-                className={style.img}
-                src="/assets/images/common/tick-circle-solid.svg"
-                alt="circle"
-                loading="lazy"
-              />
-              <h6 className={style.h6list}>
-                Proof of Activated Remita by Sponsor
-              </h6>
-            </ListGroup.Item>
           </ListGroup>
 
           <div

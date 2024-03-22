@@ -1,10 +1,7 @@
 import "normalize.css";
 import "./globals.css";
 import type { Metadata } from "next";
-import localFont from "next/font/local";
-import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
-import Head from "next/head";
 import Header2 from "./components/Header/v2";
 
 export const metadata: Metadata = {

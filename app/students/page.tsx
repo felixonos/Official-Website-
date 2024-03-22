@@ -83,31 +83,32 @@ const Students = () => {
       imgSrc: "/assets/images/students/studentStep4.svg",
     },
   ];
+
   const cardDetails = [
     {
-      image: "/assets/images/students/studentStep1.svg",
-      title: "Student loans tailored to your needs",
-      text: "We have the right loans to accommodate your tuition fees against your monthly income. Our loan calculator shows you your eligibility to apply and the duration of your repayment.",
+      image: "/assets/images/students/certIco1.png",
+      title: "No Collateral Needed",
+      text: "Secure your pension loan with Penaid without the need for any collateral.",
     },
     {
-      image: "/assets/images/students/studentStep2.svg",
-      title: "No Collateral",
-      text: "Applying for a loan at a bank mostly requires that you provide collateral but with us, it's not the case. All we need is your bank statement and a few documents.",
+      image: "/assets/images/students/certIco2.png",
+      title: "Dedicated Support Team",
+      text: "Our dedicated support team is here to address all your queries and concerns, ensuring a seamless experience.",
     },
     {
-      image: "/assets/images/students/studentStep3.svg",
-      title: "Low Interest Rates",
-      text: "Our monthly interest rates go as low as 2.5% with no extra charges. Interest rates like these are hard to come by these days.",
+      image: "/assets/images/students/certIco3.png",
+      title: "Stress-Free Process",
+      text: "Experience a hassle-free journey with Penaid, where every step is smooth and devoid of unnecessary stress.",
     },
     {
-      image: "/assets/images/students/studentStep4.svg",
-      title: "Customer Support",
-      text: "Our team of customer service experts are readily available 24/7 to answer your questions and to guide you when and where necessary.",
+      image: "/assets/images/students/certIco4.png",
+      title: "Quick Application Process",
+      text: "Sign up for your pension loan and receive credit approval in a timely manner, ensuring you get the support you need without delay.",
     },
     {
-      image: "/assets/images/students/studentStep5.svg",
-      title: "We truly care about you",
-      text: "It's more than the loan, it's about being there for you when you need us the most through our value-added services we aim to enrich lives.",
+      image: "/assets/images/students/certIco5.png",
+      title: "Enhanced Credit Profile",
+      text: "Penaid helps you build and strengthen your creditworthiness, opening doors to more financial opportunities in the future. ",
     },
   ];
   return (

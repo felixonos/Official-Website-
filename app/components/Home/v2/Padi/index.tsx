@@ -33,7 +33,7 @@ const Padi = () => {
           life, ensuring your golden years are truly golden.
         </p>
         <Link href={padiLink} className="penaid-gradient-2">
-          Flex with Padi{" "}
+          Relax with Padi{" "}
           <img
             src="/assets/icons/arrow-right_white.png"
             alt="Arrow Right Icon"

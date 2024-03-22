@@ -92,7 +92,7 @@ const ContactFooter = () => {
             Eliozu Port Harcourt, Rivers State, Nigeria.{" "}
           </p>
 
-          <p className={`${footerBody} mt-2`}>01-4544827</p>
+          <p className={`${footerBody} mt-2`}>0201-4544827</p>
         </div>
       </div>
     </Container>

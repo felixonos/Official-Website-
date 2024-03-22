@@ -3,7 +3,8 @@
     max-width: 1355px;
     margin-inline: auto;
     padding: 1rem;
-    background-color: white;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.90) 2.27%, rgba(255, 255, 255, 0.95) 100.17%);
+    box-shadow: 0px 8px 10px 0px rgba(255, 165, 0, 0.05);
 }
 
 .nav {

@@ -53,7 +53,7 @@ const PensionerWhyChooseUs: React.FC<WhyChooseUsProps> = ({ cardData }) => {
                   <span className={`${styles.stroke} ${styles.greenColor}`}>
                     affordable
                   </span>{" "}
-                  tuition loans
+                  loans to pensioners
                 </h2>
               </Col>
             </Row>

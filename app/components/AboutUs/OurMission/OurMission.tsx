@@ -23,64 +23,37 @@ function OurMission() {
             </h2>
           </Col>
         </Row>
-        <Row className="text-center  mb-md-5  pb-5 justify-content-center">
+        <Row className="text-center  mb-md-3  pb-5 justify-content-center">
           <Col xs={12} md={6} className="d-flex justify-content-center gap-4">
             <img src="/assets/images/aboutus/aboutusIcon1.svg" alt="" />
             <img src="/assets/images/aboutus/aboutusIcon2.svg" alt="" />
             <img src="/assets/images/aboutus/aboutusIcon3.svg" alt="" />
           </Col>
         </Row>
-        <Row>
-          <Col xs={12} md={6} className="mt-4">
-            <h3 className={`${styles.smallScreenFont} mt-md-5`}>
+        <Row className={styles.wrapRow}>
+          <Col xs={12} md={11} className="mt-2 mb-4">
+            <h3 className={`${styles.smallScreenFont} mt-md-3`}>
               We hope to become the most impactful specialist consumer lender in
               West Africa by providing best-in-class products and services to
               underserved segments of the economy via direct retail lending and
               strategic partnerships
             </h3>
           </Col>
-          <Col xs={12} md={6} className="mt-4">
-            <img
-              src="/assets/images/common/padi_img2.png"
-              style={{
-                width: "100%",
-                height: "100%",
-              }}
-              className={styles.contentImg}
-              alt=""
-            />
-          </Col>
-        </Row>
-        <Row className="text-center mt-md-5 mb-md-5 pt-5 pb-5 justify-content-center">
-          <Col xs={12} md={6} className="d-flex justify-content-center gap-4">
-            <img src="/assets/images/aboutus/aboutusIcon1.svg" alt="" />
-            <img src="/assets/images/aboutus/aboutusIcon2.svg" alt="" />
-            <img src="/assets/images/aboutus/aboutusIcon3.svg" alt="" />
-          </Col>
-        </Row>
-        <Row>
-          <Col
-            xs={12}
-            md={6}
-            className="d-flex text-start order-2 mt-5 mt-md-0 order-md-1"
-          >
-            <img
-              src="/assets/images/common/about_us_img4.png"
-              style={{
-                width: "100%",
-              }}
-              className="text-start"
-              alt=""
-            />
-          </Col>
-          <Col xs={12} md={6} className="order-1 order-md-2">
-            <h3 className={`${styles.smallScreenFont} mt-md-5 pt-md-5`}>
-              We aim to provide tangible support to pensioners, students and
+          <img
+            src="/assets/images/aboutus/lineup.png"
+            alt="line"
+            className={styles.line}
+          />
+          {/* <hr className={styles.line} /> */}
+          <Col xs={12} md={11} className="mt-2">
+            <h3 className={`${styles.smallScreenFont} mt-md-3`}>
+              We aim to provide tangible support to pensioners, learners and
               underserved communities in Nigeria, Africa and other continents.
             </h3>
           </Col>
         </Row>
       </Container>
+      <section className={styles.wrapper}></section>
     </>
   );
 }

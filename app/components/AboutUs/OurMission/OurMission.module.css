@@ -1,11 +1,75 @@
-@media (max-width: 757px) {
-  .smallScreenFont{
+.smallScreenFont {
+  text-align: center;
+}
+
+.smallScreenFont {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.customStyle {
+  letter-spacing: 3.36px;
+}
+
+.wrapRow {
+  display: flex;
+  justify-content: center;
+}
+
+.line {
+  margin: 0.9375rem 0.9375rem;
+  width: 90%;
+}
+
+.wrapper {
+  background: url("/assets/images/aboutus/global.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center top;
+  min-height: 10.125rem;
+  margin-top: 2rem;
+  padding-block: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    min-height: 480px;
+    padding-block: 2rem;
+  }
+  .smallScreenFont {
     font-size: 24px;
     font-style: normal;
     font-weight: 500;
     line-height: 32px;
   }
 }
-.customStyle{
-  letter-spacing: 3.36px;
+@media (min-width: 1024px) {
+  .wrapper {
+    min-height: 480px;
+    padding-block: 2rem;
+  }
+  .smallScreenFont {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    min-height: 765px;
+    padding-block: 3rem;
+    background-size: 100%;
+  }
+  .smallScreenFont {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+  }
 }

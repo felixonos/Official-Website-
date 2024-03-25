@@ -30,6 +30,23 @@ h2 em.hiden.typeTwo::before {
   box-shadow: 0px -1px 10px 0px #ffa500 inset;
 }
 
+.listContainer {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  align-self: stretch;
+  border-radius: 32px;
+  /* flex-grow: 1; */
+}
+
+.imgCont {
+  display: flex;
+  justify-content: center;
+}
+
 @media (max-width: 768px) {
   .greenStudent {
     padding: 0px;

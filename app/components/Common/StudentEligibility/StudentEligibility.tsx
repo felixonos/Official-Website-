@@ -58,7 +58,7 @@ const PentionerEligibility = () => {
       </Row>
 
       <Row>
-        <Col xs={12} md={5} className={gbStyle.listContainer}>
+        <Col xs={12} md={5} className={style.listContainer}>
           <h3 className={style.h3head}>
             You qualify for a loan if you can provide these;
           </h3>
@@ -141,12 +141,9 @@ const PentionerEligibility = () => {
           </div>
         </Col>
 
-        <Col xs={12} md={5} className="flex-grow-1">
+        <Col xs={12} md={6} className={style.imgCont}>
           <img
-            src="/assets/images/common/PensionEligibilityImage.svg"
-            style={{
-              width: "100%",
-            }}
+            src="/assets/images/students/certifiForm4.png"
             alt="responsibility"
             loading="lazy"
           />

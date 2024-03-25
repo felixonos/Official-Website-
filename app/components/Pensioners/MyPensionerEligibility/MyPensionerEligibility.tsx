@@ -148,9 +148,9 @@ const MyPensionerEligibility = () => {
           </div>
         </Col>
 
-        <Col xs={12} md={5} className="flex-grow-1">
+        <Col xs={12} md={5} className="flex-grow-1 align-self-center">
           <img
-            src="/assets/images/common/PensionEligibilityImage.svg"
+            src="/assets/images/pensioners/eligibilityForm.png"
             sizes="100vw"
             alt="pension"
             style={{

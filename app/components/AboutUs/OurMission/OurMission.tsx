@@ -19,7 +19,7 @@ function OurMission() {
         <Row className="d-flex text-center justify-content-center">
           <Col xs={12} md={8}>
             <h2 className={`${styles.headerTxt} mt-3 mb-4`}>
-              Where we are going
+              Our Focus is Africa
             </h2>
           </Col>
         </Row>
@@ -36,7 +36,7 @@ function OurMission() {
               We hope to become the most impactful specialist consumer lender in
               West Africa by providing best-in-class products and services to
               underserved segments of the economy via direct retail lending and
-              strategic partnerships
+              strategic partnerships.
             </h3>
           </Col>
           <img
@@ -48,7 +48,7 @@ function OurMission() {
           <Col xs={12} md={11} className="mt-2">
             <h3 className={`${styles.smallScreenFont} mt-md-3`}>
               We aim to provide tangible support to pensioners, learners and
-              underserved communities in Nigeria, Africa and other continents.
+              underserved communities in Nigeria and Africa.
             </h3>
           </Col>
         </Row>

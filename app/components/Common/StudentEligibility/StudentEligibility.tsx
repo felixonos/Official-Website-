@@ -116,29 +116,6 @@ const PentionerEligibility = () => {
               </h6>
             </ListGroup.Item>
           </ListGroup>
-
-          <div
-            className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
-          >
-            <Button
-              className={style.primaryButtonGradient}
-              onClick={scrollToLoanCalculator}
-            >
-              Get Started
-            </Button>
-            <a
-              onClick={scrollToLoanCalculator}
-              className={`${style.learn} text-center align-self-center`}
-              style={{ color: "#3B8751", textDecoration: "none" }}
-            >
-              Learn More
-              <img
-                src="/assets/images/common/greenArrow.svg"
-                alt="arrow"
-                loading="lazy"
-              />
-            </a>
-          </div>
         </Col>
 
         <Col xs={12} md={6} className={style.imgCont}>

@@ -4,14 +4,20 @@ import { Container, Row, Col, Button } from "react-bootstrap";
 import badgeStyle from "../../Home/PensionVideoScreen/PensionVideoNew.module.css";
 import gbStyle from "../../common.module.css";
 import styles from "./PensionerHero.module.css";
+import { useRouter } from "next/navigation";
 
 const PensionerHero = () => {
+  const route = useRouter();
   // const scrollToLoanCalculator = () => {
   //   // const loanCalculatorElement = document.getElementById("LonCalculator");
   //   // if (loanCalculatorElement) {
   //   //   loanCalculatorElement.scrollIntoView({ behavior: "smooth" });
   //   // }
   // };
+
+  const goToContact = () => {
+    route.push("/contact");
+  };
 
   return (
     <section className={styles.heroWrapper}>
@@ -33,8 +39,8 @@ const PensionerHero = () => {
             </p>
 
             <div>
-              <button className={`${styles.widthBtn}`}>
-                {/*  onClick={scrollToLoanCalculator} */} Get Started
+              <button className={`${styles.widthBtn}`} onClick={goToContact}>
+                Get Started
               </button>
             </div>
           </Col>

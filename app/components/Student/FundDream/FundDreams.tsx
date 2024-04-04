@@ -10,7 +10,9 @@ import { useRouter } from "next/navigation";
 
 export const FundDreams = () => {
   const onGetStarted = () => {
-    window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
+    window.open(
+      `${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}registration/select-university`
+    );
   };
   return (
     <>

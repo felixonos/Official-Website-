@@ -1,5 +1,5 @@
 .greenStudent {
-  padding: 20px;
+  padding: 20px 20px 40px;
 }
 
 .btnlayer {
@@ -28,6 +28,23 @@ h2 em.hiden.typeTwo::before {
     rgba(83, 194, 115, 0.94) 218.75%
   );
   box-shadow: 0px -1px 10px 0px #ffa500 inset;
+}
+
+.listContainer {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  align-self: stretch;
+  border-radius: 32px;
+  /* flex-grow: 1; */
+}
+
+.imgCont {
+  display: flex;
+  justify-content: end;
 }
 
 @media (max-width: 768px) {

@@ -58,7 +58,7 @@ const PentionerEligibility = () => {
       </Row>
 
       <Row>
-        <Col xs={12} md={5} className={gbStyle.listContainer}>
+        <Col xs={12} md={5} className={style.listContainer}>
           <h3 className={style.h3head}>
             You qualify for a loan if you can provide these;
           </h3>
@@ -115,49 +115,12 @@ const PentionerEligibility = () => {
                 School fees bill / Invoice in students name
               </h6>
             </ListGroup.Item>
-            <ListGroup.Item style={listGroupItemStyle}>
-              <img
-                className={style.img}
-                src="/assets/images/common/tick-circle-solid.svg"
-                alt="circle"
-                loading="lazy"
-              />
-              <h6 className={style.h6list}>
-                Proof of Activated Remita by Sponsor
-              </h6>
-            </ListGroup.Item>
           </ListGroup>
-
-          <div
-            className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
-          >
-            <Button
-              className={style.primaryButtonGradient}
-              onClick={scrollToLoanCalculator}
-            >
-              Get Started
-            </Button>
-            <a
-              onClick={scrollToLoanCalculator}
-              className={`${style.learn} text-center align-self-center`}
-              style={{ color: "#3B8751", textDecoration: "none" }}
-            >
-              Learn More
-              <img
-                src="/assets/images/common/greenArrow.svg"
-                alt="arrow"
-                loading="lazy"
-              />
-            </a>
-          </div>
         </Col>
 
-        <Col xs={12} md={5} className="flex-grow-1">
+        <Col xs={12} md={6} className={style.imgCont}>
           <img
-            src="/assets/images/common/PensionEligibilityImage.svg"
-            style={{
-              width: "100%",
-            }}
+            src="/assets/images/students/certifiForm4.png"
             alt="responsibility"
             loading="lazy"
           />

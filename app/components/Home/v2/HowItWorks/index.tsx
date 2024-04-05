@@ -133,16 +133,6 @@ const HowItWorks = () => {
             ))}
           </div>
           <div className={styles.gridRightActions}>
-            {STEPS[tab].apply && (
-              <Link href={STEPS[tab].apply} className="penaid-gradient-2">
-                Apply with ease{" "}
-                <img
-                  src="/assets/icons/arrow-right_white.png"
-                  alt="Arrow Right Icon"
-                  loading="lazy"
-                />
-              </Link>
-            )}
             {STEPS[tab].learnMore && (
               <Link href={STEPS[tab].learnMore} className="box">
                 <span className="learn-more">Learn More</span>{" "}

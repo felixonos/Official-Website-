@@ -128,7 +128,7 @@ const MyPensionerEligibility = () => {
               </h6>
             </ListGroup.Item>
           </ListGroup>
-
+          {/*
           <div
             className={`${style.btnlayer} d-flex justify-content-start  mt-1`}
           >
@@ -145,12 +145,12 @@ const MyPensionerEligibility = () => {
                 loading="lazy"
               />
             </a>
-          </div>
+          </div> */}
         </Col>
 
-        <Col xs={12} md={5} className="flex-grow-1">
+        <Col xs={12} md={5} className="flex-grow-1 align-self-center">
           <img
-            src="/assets/images/common/PensionEligibilityImage.svg"
+            src="/assets/images/pensioners/eligibilityForm.png"
             sizes="100vw"
             alt="pension"
             style={{

@@ -97,6 +97,22 @@ const Header2 = () => {
           <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
+                pathname === "/blogs/" ? styles.navListLinkActive : ""
+              }`}
+              href="/blogs"
+            >
+              <span className="about">Blogs</span>
+              <img
+                className={styles.mobileOnly}
+                src="/assets/icons/arrow-right.png"
+                alt="arrow right"
+              />
+            </Link>
+          </li>
+
+          <li onClick={closeMenu} className={styles.navItem}>
+            <Link
+              className={`${styles.navListLink} ${
                 pathname === "/contact/" ? styles.navListLinkActive : ""
               }`}
               href="/contact"

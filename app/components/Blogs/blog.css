@@ -1,0 +1,43 @@
+.txt {
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  color: var(--Penaid-Grey-G900, #32312f);
+}
+
+.infoTabContainer.nav-tabs .nav-link {
+  /* border-radius: 0px;
+  width: ; */
+  background: none;
+  gap: 0;
+  width: 100%;
+}
+
+.infoTabContainer.nav-tabs .nav-link.active {
+  background: none;
+  border-radius: 0px;
+  display: block;
+
+  text-align: center;
+}
+
+.nav-item .nav-link {
+  border: none;
+  color: var(--penaid-grey-g-70);
+  border-bottom: 4px solid var(--penaid-grey-g-30);
+  /* background: none; */
+}
+
+.nav-item .nav-link.active {
+  color: #54c174;
+  border-bottom: 4px solid var(--penaid-green-g-300);
+}
+
+.nav-tabs {
+  /* display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background: none; */
+  border: none;
+}

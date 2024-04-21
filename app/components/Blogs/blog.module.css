@@ -17,8 +17,8 @@
   display: flex;
   flex-direction: row;
   position: relative;
-  justify-content: center;
-  gap: 11px;
+  /* justify-content: center; */
+  /* gap: 11px; */
   margin-top: 56px;
 }
 
@@ -40,6 +40,7 @@
   font-weight: 400;
   cursor: pointer;
   line-height: 22px; /* 183.333% */
+  padding-bottom: 15px;
 }
 
 .point {
@@ -177,6 +178,16 @@
   display: none;
 }
 
+.readCont {
+  gap: 0px;
+  justify-content: space-between;
+  display: flex;
+}
+
+.pagination {
+  justify-content: center;
+}
+
 @media screen and (min-width: 768px) {
   .typeColor {
     font-size: 35px;
@@ -203,6 +214,9 @@
   .imgWrap {
     align-items: center;
     display: flex;
+  }
+  .readCont {
+    gap: 3rem;
   }
 }
 
@@ -240,6 +254,9 @@
   .imgWrap {
     align-items: center;
     display: flex;
+  }
+  .readCont {
+    gap: 3rem;
   }
 }
 

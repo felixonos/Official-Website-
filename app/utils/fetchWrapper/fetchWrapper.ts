@@ -38,6 +38,17 @@ const createAxiosInstance = (
   return instance;
 };
 
+const createBlogAxiosInstance = (baseUrl: string): AxiosInstance => {
+  const instance = axios.create({
+    baseURL: baseUrl,
+    maxBodyLength: Infinity,
+    headers: {
+      Cookie: "nfdbrandname=bluehost",
+    },
+  });
+  return instance;
+};
+
 // Wrapper function to create CRUD operations
 const createFetchWrapper = (instance: AxiosInstance) => ({
   get: (url: string, config?: AxiosRequestConfig) => instance.get(url, config),
@@ -94,6 +105,9 @@ const kycAxiosInstance = createAxiosInstance(
 const requiredDocumentInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/`
 );
+const blogInstance = createBlogAxiosInstance(
+  `${process.env.NEXT_PUBLIC_BLOGS_BASEURL}`
+);
 
 const iwdAxiosInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/send-personal-mail`
@@ -119,7 +133,7 @@ const fetchRequiredDocumentWrapper = createFetchWrapper(
 );
 const fetchFAQWrapper = createFetchWrapper(faqAxiosInstance);
 const fetchPlaFAQWrapper = createFetchWrapper(faqPlaAxiosInstance);
-const fetchIwdWrapper = createFetchWrapper(iwdAxiosInstance);
+const fetchBlogWrapper = createFetchWrapper(blogInstance);
 
 export {
   fetchAuthWrapper,
@@ -137,5 +151,5 @@ export {
   fetchRequiredDocumentWrapper,
   fetchFAQWrapper,
   fetchPlaFAQWrapper,
-  fetchIwdWrapper,
+  fetchBlogWrapper,
 };

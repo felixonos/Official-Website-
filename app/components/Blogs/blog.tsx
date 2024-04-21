@@ -1,20 +1,50 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import style from "./blog.module.css";
-// import gbStyle from "../../common.module.css";
 import gbStyle from "../common.module.css";
-import { Card, Col, Row, Tab, Tabs } from "react-bootstrap";
+import { Card, Col, Pagination, Row, Tab, Tabs } from "react-bootstrap";
 import "./blog.css";
+import blogService from "@/services/blog/blogServices";
+import Link from "next/link";
 
 const Blog = () => {
-  const [activateTab, setActivateTab] = useState("pensioners");
+  const [selectedCategory, setSelectedCategory] = useState(null as any);
+
+  const fetchCategory = async () => {
+    const res = await blogService.listCategories("16");
+    console.log(res, "response");
+
+    if (res.length > 0) {
+      setSelectedCategory(res[1]);
+    }
+  };
+
+  const getPost = async (categoryId: string) => {
+    const res = await blogService.listBlogs({
+      page: "1",
+      per_page: "10",
+      categories: categoryId,
+    });
+    console.log(res, "resp");
+  };
+
+  useEffect(() => {
+    fetchCategory();
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory) {
+      getPost(selectedCategory.id);
+      console.log(selectedCategory.id, "selected");
+    }
+  }, [selectedCategory]);
 
   return (
     <section className="container2">
       <Row className={style.pen_topdiv}>
         <Col xs={12} md={8} className={style.pen_bigtext}>
           <h2 className={style.typeColor}>Blog: all the fun stories... </h2>
-          <p className="txt">All the stories right at your fingertips!</p>
+          <p className="txt">All the stories right at your fingertips!...</p>
         </Col>
 
         {/* search filter */}
@@ -40,6 +70,51 @@ const Blog = () => {
       </Row>
 
       {/* Top story page */}
+      <TopStories />
+    </section>
+  );
+};
+export default Blog;
+
+const TopStories = () => {
+  const [activateTab, setActivateTab] = useState("pensioners");
+  const [selectedCategory, setSelectedCategory] = useState(null as any);
+  const [topStories, setTopStories] = useState([]);
+
+  const fetchCategory = async () => {
+    const res = await blogService.listCategories("0");
+    console.log(res, "response");
+
+    setSelectedCategory(res[1]);
+    if (res.length > 0) {
+    }
+  };
+
+  const getPost = async (categoryId: string) => {
+    const res = await blogService.listBlogs({
+      page: "1",
+      per_page: "10",
+      categories: categoryId,
+    });
+    console.log(res, "resp");
+    setTopStories(res);
+    // .then((res) => {
+    // });
+  };
+
+  useEffect(() => {
+    fetchCategory();
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory) {
+      getPost(selectedCategory.id);
+      console.log(selectedCategory.id, "selected");
+    }
+  }, [selectedCategory]);
+
+  return (
+    <>
       <Row>
         <Col>
           <div className={style.topWrapper}>
@@ -53,68 +128,64 @@ const Blog = () => {
             </span>
           </div>
         </Col>
+        {topStories.map((item: any) => (
+          <Card
+            style={{ border: "none" }}
+            className={style.wrapperCont}
+            key={item?.id}
+          >
+            <img
+              src={item?.jetpack_featured_media_url}
+              alt="article"
+              loading="lazy"
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+              }}
+            />
 
-        <Card style={{ border: "none" }} className={style.wrapperCont}>
-          <img
-            src="/assets/images/students/penaidDay.png"
-            alt="article"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
+            <div className="d-inline-flex flex-column align-items-start gap-3 justify-content-center">
+              <Col xs={12} md={12}>
+                <div className={style.headCont}>
+                  <h2 className={style.headtxt}>Penaid Day</h2>
+                  <span>
+                    <p className={style.date}>
+                      {new Date(item?.date).toLocaleDateString("en-US", {
+                        month: "short",
+                        day: "numeric",
+                        year: "numeric",
+                      })}
+                    </p>
+                  </span>
+                </div>
+              </Col>
 
-          <div className="d-inline-flex flex-column align-items-start gap-3 justify-content-center">
-            <Col xs={12} md={12}>
-              <div className={style.headCont}>
-                <h2 className={style.headtxt}>Penaid Day</h2>
-                <span>
-                  <p className={style.date}>Oct 10th, 2023</p>
-                </span>
-              </div>
-            </Col>
+              <Col xs={12} md={10}>
+                <h5 className={style.htxt}>{item?.title?.rendered}</h5>
+              </Col>
 
-            <Col xs={12} md={10}>
-              <h5 className={style.htxt}>
-                We are developing a platform that enables Pensioners and
-                Learners access affordable loans with ease.
-              </h5>
-            </Col>
+              <Col xs={12} md={10}>
+                <div
+                  className={style.p1}
+                  dangerouslySetInnerHTML={{ __html: item?.excerpt?.rendered }}
+                ></div>
+              </Col>
 
-            <Col xs={12} md={10}>
-              <div className={style.p1}>
-                We are currently engaged in the development of a specialized
-                platform aimed at enhancing access to affordable loans for both
-                Pensioners and Learners. Our platform is designed to simplify
-                the loan application process, ensuring ease and convenience for
-                individuals in these specific demographics. By leveraging
-                innovative technology, we strive to create a seamless experience
-                that prioritizes accessibility and affordability. Our goal is to
-                empower Pensioners and Learners by providing them with financial
-                opportunities that cater to their unique needs. Through this
-                initiative, we aim to foster financial inclusion and contribute
-                to the overall well-being of these communities.
-              </div>
-            </Col>
-
-            <Col xs={12} md={3} className={style.view}>
-              View full story
-              <span>
-                <img src="/assets/images/students/arrow1123.png" alt="icon" />
-              </span>
-            </Col>
-
-            {/* <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-
-              <Col className={style.readDate}>May 30, 2023</Col>
-            </Row> */}
-          </div>
-        </Card>
+              <Col xs={12} md={3}>
+                <Link href={`/blog?id=${item?.id}`} className={style.view}>
+                  View full story
+                  <span>
+                    <img
+                      src="/assets/images/students/arrow1123.png"
+                      alt="icon"
+                    />
+                  </span>
+                </Link>
+              </Col>
+            </div>
+          </Card>
+        ))}
       </Row>
 
       <Tabs
@@ -135,350 +206,381 @@ const Blog = () => {
           <Articles />
         </Tab>
       </Tabs>
-    </section>
+    </>
   );
 };
-
-export default Blog;
 
 const Pensioners = () => {
+  const [selectedCategory, setSelectedCategory] = useState(null as any);
+  const [pensionersData, setPensionersData] = useState([]);
+  const [currentPage, setCurrentPage] = useState(1);
+  const [itemsPerPage] = useState(10);
+
+  const fetchCategory = async () => {
+    const res = await blogService.listCategories("16");
+    console.log(res, "response");
+
+    if (res.length > 0) {
+      setSelectedCategory(res[2]);
+    }
+  };
+
+  const getPost = async (categoryId: string) => {
+    const res = await blogService.listBlogs({
+      page: "1",
+      per_page: "10",
+      categories: categoryId,
+    });
+    console.log(res, "resp");
+    setPensionersData(res);
+    // .then((res) => {
+    // });
+  };
+
+  useEffect(() => {
+    fetchCategory();
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory) {
+      getPost(selectedCategory.id);
+      console.log(selectedCategory.id, "selected");
+    }
+  }, [selectedCategory]);
+
+  const indexOfLastPost = currentPage * itemsPerPage;
+  const indexOfFirstPost = indexOfLastPost - itemsPerPage;
+  const currentLearners = pensionersData.slice(
+    indexOfFirstPost,
+    indexOfLastPost
+  );
+  const totalPages = Math.ceil(pensionersData.length / itemsPerPage);
+
+  const handlePageChange = (pageNumber: number) => {
+    setCurrentPage(pageNumber);
+  };
+
   return (
     <Row className={style.articleLayer}>
       {/* first step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage.svg"
-            alt="article"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students
-            </h5>
+      {currentLearners.map((item: any) => (
+        <Col xs={12} md={4} key={item?.id}>
+          <Card style={{ border: "none" }}>
+            <img
+              src={item?.jetpack_featured_media_url}
+              alt="article"
+              loading="lazy"
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+                borderRadius: "35px",
+              }}
+            />
+            <div className="d-inline-flex flex-column align-items-start gap-2">
+              <h5>{item?.title?.rendered}</h5>
 
-            <div className={gbStyle.p1}>
-              {" "}
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
+              <div
+                className={gbStyle.p1}
+                dangerouslySetInnerHTML={{
+                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                  }`,
+                }}
+              ></div>
+
+              <Row className={style.readCont} style={{ alignSelf: "normal" }}>
+                <Col xs={12} md={4}>
+                  <Link
+                    href={`/blog?id=${item?.id}`}
+                    className={gbStyle.readMore}
+                  >
+                    Read More
+                  </Link>
+                </Col>
+                <Col xs={12} md={4} className={style.readDate}>
+                  {new Date(item?.date).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  })}
+                </Col>
+              </Row>
             </div>
+          </Card>
+        </Col>
+      ))}
 
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 30, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* second step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage2.svg"
-            alt="article2"
-            sizes="100vw"
-            loading="lazy"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 31, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* last step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage3.svg"
-            alt="article3"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 31, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
+      <Pagination className={style.pagination}>
+        <Pagination.First
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === 1}
+        >
+          <img src="/assets/images/pensioners/arrow-left.png" alt="" /> Previous
+        </Pagination.First>
+        {[...Array(totalPages)].map((_, index) => (
+          <Pagination.Item
+            key={index + 1}
+            active={index + 1 === currentPage}
+            onClick={() => handlePageChange(index + 1)}
+          >
+            {index + 1}
+          </Pagination.Item>
+        ))}
+        <Pagination.Last
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === totalPages}
+        >
+          Next{" "}
+          <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
+        </Pagination.Last>
+      </Pagination>
     </Row>
   );
 };
 
+// Learners Component
 const Learners = () => {
+  const [selectedCategory, setSelectedCategory] = useState(null as any);
+  const [learnersData, setLearnersData] = useState([]);
+  const [currentPage, setCurrentPage] = useState(1);
+  const [itemsPerPage] = useState(10);
+
+  const fetchCategory = async () => {
+    const res = await blogService.listCategories("16");
+    console.log(res, "response");
+
+    if (res.length > 0) {
+      setSelectedCategory(res[1]);
+    }
+  };
+
+  const getPost = async (categoryId: string) => {
+    const res = await blogService.listBlogs({
+      page: "1",
+      per_page: "10",
+      categories: categoryId,
+    });
+    console.log(res, "resp");
+    setLearnersData(res);
+    // .then((res) => {
+    // });
+  };
+
+  useEffect(() => {
+    fetchCategory();
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory) {
+      getPost(selectedCategory.id);
+      console.log(selectedCategory.id, "selected");
+    }
+  }, [selectedCategory]);
+
+  // const active = 1;
+  // const total = [];
+  // for (let index = 0; index < 10; index++) {
+  //   // const element = array[index];
+  //   total.push(<Pagination.Item key={index} active={index===active}>
+  //     {index}
+  //   </Pagination.Item>)
+
+  // }
+  const indexOfLastPost = currentPage * itemsPerPage;
+  const indexOfFirstPost = indexOfLastPost - itemsPerPage;
+  const currentLearners = learnersData.slice(indexOfFirstPost, indexOfLastPost);
+  const totalPages = Math.ceil(learnersData.length / itemsPerPage);
+
+  const handlePageChange = (pageNumber: number) => {
+    setCurrentPage(pageNumber);
+  };
+
   return (
     <Row className={style.articleLayer}>
       {/* first step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage.svg"
-            alt="article"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students
-            </h5>
+      {currentLearners.map((item: any) => (
+        <Col xs={12} md={4} key={item.id}>
+          <Card style={{ border: "none" }}>
+            <img
+              src={item?.jetpack_featured_media_url}
+              alt="article"
+              loading="lazy"
+              sizes="100vw"
+              style={{
+                width: "100%",
+                height: "auto",
+                borderRadius: "35px",
+              }}
+            />
+            <div className="d-inline-flex flex-column align-items-start gap-2">
+              <h5>{item?.title?.rendered}</h5>
 
-            <div className={gbStyle.p1}>
-              {" "}
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
+              <div
+                className={gbStyle.p1}
+                dangerouslySetInnerHTML={{
+                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                  }`,
+                }}
+              ></div>
+
+              <Row className={style.readCont} style={{ alignSelf: "normal" }}>
+                <Col xs={12} md={4}>
+                  <Link
+                    href={`/blog?id=${item?.id}`}
+                    className={gbStyle.readMore}
+                  >
+                    Read More
+                  </Link>
+                </Col>
+                <Col xs={12} md={4} className={style.readDate}>
+                  {new Date(item?.date).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  })}
+                </Col>
+              </Row>
             </div>
+          </Card>
+        </Col>
+      ))}
 
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 30, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* second step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage2.svg"
-            alt="article2"
-            sizes="100vw"
-            loading="lazy"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 31, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* last step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }}>
-          <img
-            src="/assets/images/common/articleImage3.svg"
-            alt="article3"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          />
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              <Col className={style.readDate}>May 31, 2023</Col>
-            </Row>
-          </div>
-        </Card>
-      </Col>
+      <Pagination className={style.pagination}>
+        <Pagination.First
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === 1}
+        >
+          <img src="/assets/images/pensioners/arrow-left.png" alt="" /> Previous
+        </Pagination.First>
+        {[...Array(totalPages)].map((_, index) => (
+          <Pagination.Item
+            key={index + 1}
+            active={index + 1 === currentPage}
+            onClick={() => handlePageChange(index + 1)}
+          >
+            {index + 1}
+          </Pagination.Item>
+        ))}
+        <Pagination.Last
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === totalPages}
+        >
+          Next{" "}
+          <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
+        </Pagination.Last>
+      </Pagination>
     </Row>
   );
 };
 
+// Articles Component
 const Articles = () => {
+  const [selectedCategory, setSelectedCategory] = useState(null as any);
+  const [articlesData, setArticlesData] = useState([]);
+  const [currentPage, setCurrentPage] = useState(1);
+  const [itemsPerPage] = useState(10);
+
+  const fetchCategory = async () => {
+    const res = await blogService.listCategories("16");
+    console.log(res, "response");
+
+    if (res.length > 0) {
+      setSelectedCategory(res[0]);
+    }
+  };
+
+  const getPost = async (categoryId: string) => {
+    const res = await blogService.listBlogs({
+      page: "1",
+      per_page: "10",
+      categories: categoryId,
+    });
+    console.log(res, "resp");
+    setArticlesData(res);
+  };
+
+  useEffect(() => {
+    fetchCategory();
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory) {
+      getPost(selectedCategory.id);
+      console.log(selectedCategory.id, "selected");
+    }
+  }, [selectedCategory]);
+
+  const indexOfLastPost = currentPage * itemsPerPage;
+  const indexOfFirstPost = indexOfLastPost - itemsPerPage;
+  const currentLearners = articlesData.slice(indexOfFirstPost, indexOfLastPost);
+  const totalPages = Math.ceil(articlesData.length / itemsPerPage);
+
+  const handlePageChange = (pageNumber: number) => {
+    setCurrentPage(pageNumber);
+  };
+
   return (
     <Row>
       {/* first step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }} className={style.articleLayerSub}>
-          {/* <img
-            src="/assets/images/common/articleImage.svg"
-            alt="article"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          /> */}
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students
-            </h5>
+      {currentLearners.map((item: any) => (
+        <Col xs={12} md={4} key={item?.id}>
+          <Card style={{ border: "none" }} className={style.articleLayerSub}>
+            <div className="d-inline-flex flex-column align-items-start gap-2">
+              <h5>{item?.title?.rendered}</h5>
 
-            <div className={gbStyle.p1}>
-              {" "}
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
+              <div
+                className={gbStyle.p1}
+                dangerouslySetInnerHTML={{
+                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                  }`,
+                }}
+              ></div>
+
+              <Row
+                className="d-flex justify-content-between gap-5 "
+                style={{ alignSelf: "normal" }}
+              >
+                <Col>
+                  <Link
+                    href={`/blog?id=${item?.id}`}
+                    className={gbStyle.readMore}
+                  >
+                    Read More
+                  </Link>
+                </Col>
+              </Row>
             </div>
+          </Card>
+        </Col>
+      ))}
 
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              {/* <Col className={style.readDate}>May 30, 2023</Col> */}
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* second step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }} className={style.articleLayerSub}>
-          {/* <img
-            src="/assets/images/common/articleImage2.svg"
-            alt="article2"
-            sizes="100vw"
-            loading="lazy"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          /> */}
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              {/* <Col className={style.readDate}>May 31, 2023</Col> */}
-            </Row>
-          </div>
-        </Card>
-      </Col>
-
-      {/* last step */}
-      <Col xs={12} md={3} className="flex-grow-1">
-        <Card style={{ border: "none" }} className={style.articleLayerSub}>
-          {/* <img
-            src="/assets/images/common/articleImage3.svg"
-            alt="article3"
-            loading="lazy"
-            sizes="100vw"
-            style={{
-              width: "100%",
-              height: "auto",
-            }}
-          /> */}
-
-          <div className="d-inline-flex flex-column align-items-start gap-2">
-            <h5>
-              Penaid launched SLA in Q3 2023 to provide affordable loan to
-              Students{" "}
-            </h5>
-
-            <div className={gbStyle.p1}>
-              Worried you might not get the right loan for your dream school?
-              Penaid is here for you. We aim to provide the{" "}
-            </div>
-
-            <Row
-              className="d-flex justify-content-between gap-5 "
-              style={{ alignSelf: "normal" }}
-            >
-              <Col className={gbStyle.readMore}>Read More</Col>
-              {/* <Col className={style.readDate}>May 31, 2023</Col> */}
-            </Row>
-          </div>
-        </Card>
-      </Col>
+      <Pagination className={style.pagination}>
+        <Pagination.First
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === 1}
+        >
+          <img src="/assets/images/pensioners/arrow-left.png" alt="" /> Previous
+        </Pagination.First>
+        {[...Array(totalPages)].map((_, index) => (
+          <Pagination.Item
+            key={index + 1}
+            active={index + 1 === currentPage}
+            onClick={() => handlePageChange(index + 1)}
+          >
+            {index + 1}
+          </Pagination.Item>
+        ))}
+        <Pagination.Last
+          onClick={() => handlePageChange(1)}
+          disabled={currentPage === totalPages}
+        >
+          Next{" "}
+          <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
+        </Pagination.Last>
+      </Pagination>
     </Row>
   );
 };

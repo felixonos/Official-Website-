@@ -6,38 +6,51 @@ import { Card, Col, Pagination, Row, Tab, Tabs } from "react-bootstrap";
 import "./blog.css";
 import blogService from "@/services/blog/blogServices";
 import Link from "next/link";
+import SearchResult from "../SearchResult/SearchResult";
 
 const Blog = () => {
-  const [selectedCategory, setSelectedCategory] = useState(null as any);
+  const [selectedCategory, setSelectedCategory] = useState("");
+  const [searchTerm, setSearchTerm] = useState("");
+  const [searchResults, setSearchResults] = useState<any>(null);
 
-  const fetchCategory = async () => {
-    const res = await blogService.listCategories("16");
-    console.log(res, "response");
-
-    if (res.length > 0) {
-      setSelectedCategory(res[1]);
-    }
-  };
-
-  const getPost = async (categoryId: string) => {
+  const getPost = async () => {
     const res = await blogService.listBlogs({
       page: "1",
       per_page: "10",
-      categories: categoryId,
+      search: searchTerm,
     });
+    setSearchResults(res);
     console.log(res, "resp");
   };
 
-  useEffect(() => {
-    fetchCategory();
-  }, []);
+  const useDebounce = (value: any, delay: number) => {
+    const [debouncedValue, setDebouncedValue] = useState(value);
+
+    useEffect(() => {
+      const handler = setTimeout(() => {
+        setDebouncedValue(value);
+      }, delay);
+
+      return () => {
+        clearTimeout(handler);
+      };
+    }, [value, delay]);
+
+    return debouncedValue;
+  };
+
+  const debouncedSearchTerm = useDebounce(searchTerm, 500);
 
   useEffect(() => {
-    if (selectedCategory) {
-      getPost(selectedCategory.id);
-      console.log(selectedCategory.id, "selected");
+    if (debouncedSearchTerm !== null) {
+      getPost();
     }
-  }, [selectedCategory]);
+  }, [debouncedSearchTerm]);
+
+  const onSearchChange = (e: any) => {
+    setSearchTerm(e.target.value);
+  };
+  console.log(searchTerm, "searchV");
 
   return (
     <section className="container2">
@@ -49,7 +62,7 @@ const Blog = () => {
 
         {/* search filter */}
         <Col xs={11} md={6} className="text-md-left mb-md-0">
-          <form action="">
+          <form>
             <span className={style.iconContainer}>
               <img
                 src="/assets/images/students/search-normal2.png"
@@ -60,9 +73,10 @@ const Blog = () => {
 
             <div className={`${style.inputContainer}`}>
               <input
+                onChange={onSearchChange}
                 type="text"
                 placeholder="search for articles or videos"
-                className={`${style.formInput} form-control mb-5`}
+                className={`${style.formInput} form-control mb-2`}
               />
             </div>
           </form>
@@ -70,7 +84,11 @@ const Blog = () => {
       </Row>
 
       {/* Top story page */}
-      <TopStories />
+      {searchTerm ? (
+        <SearchResult searchResults={searchResults} searchTerm={searchTerm} />
+      ) : (
+        <TopStories />
+      )}
     </section>
   );
 };
@@ -98,8 +116,6 @@ const TopStories = () => {
     });
     console.log(res, "resp");
     setTopStories(res);
-    // .then((res) => {
-    // });
   };
 
   useEffect(() => {
@@ -210,6 +226,7 @@ const TopStories = () => {
   );
 };
 
+// pensioners component
 const Pensioners = () => {
   const [selectedCategory, setSelectedCategory] = useState(null as any);
   const [pensionersData, setPensionersData] = useState([]);
@@ -233,8 +250,6 @@ const Pensioners = () => {
     });
     console.log(res, "resp");
     setPensionersData(res);
-    // .then((res) => {
-    // });
   };
 
   useEffect(() => {
@@ -378,15 +393,6 @@ const Learners = () => {
     }
   }, [selectedCategory]);
 
-  // const active = 1;
-  // const total = [];
-  // for (let index = 0; index < 10; index++) {
-  //   // const element = array[index];
-  //   total.push(<Pagination.Item key={index} active={index===active}>
-  //     {index}
-  //   </Pagination.Item>)
-
-  // }
   const indexOfLastPost = currentPage * itemsPerPage;
   const indexOfFirstPost = indexOfLastPost - itemsPerPage;
   const currentLearners = learnersData.slice(indexOfFirstPost, indexOfLastPost);
@@ -512,6 +518,7 @@ const Articles = () => {
     }
   }, [selectedCategory]);
 
+  // Pagination
   const indexOfLastPost = currentPage * itemsPerPage;
   const indexOfFirstPost = indexOfLastPost - itemsPerPage;
   const currentLearners = articlesData.slice(indexOfFirstPost, indexOfLastPost);

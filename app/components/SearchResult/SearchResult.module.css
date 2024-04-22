@@ -1,0 +1,56 @@
+.borderLayout {
+  border-bottom: 1px solid rgb(66 62 62 / 34%);
+  padding-bottom: 10px;
+}
+.artLayer {
+  border-radius: 12px;
+  border: 1px solid var(--Penaid-Grey-G40, #e4e4e4);
+  background: var(--Penaid-Grey-G10);
+  padding: 10px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+
+.mobileLayout {
+  display: block;
+}
+
+.desktopLay {
+  display: none;
+}
+
+/* .htxt {
+  color: var(--Penaid-Grey-G700, #494846);
+  font-size: 20px;
+  font-weight: 700;
+} */
+
+@media screen and (min-width: 768px) {
+}
+
+@media screen and (min-width: 1028px) {
+  .mobileLayout {
+    display: none;
+  }
+  .desktopLay {
+    display: block;
+    border-right: 1px solid rgb(66 62 62 / 34%);
+  }
+  /* .htxt {
+    font-size: 32px;
+    line-height: 47px;
+    letter-spacing: -0.96px;
+  } */
+}
+
+@media screen and (min-width: 1280px) {
+  .mobileLayout {
+    display: none;
+  }
+  .desktopLay {
+    display: block;
+    border-right: 1px solid rgb(66 62 62 / 34%);
+  }
+}

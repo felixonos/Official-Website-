@@ -93,3 +93,11 @@
   background-color: #fff;
   border-color: var(--Penaid-Grey-G70, #b5b5b4);
 }
+
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: var(--Penaid-Grey-G70, #b5b5b4);
+  outline: 0;
+  box-shadow: var(--Penaid-Grey-G70, #b5b5b4);
+}

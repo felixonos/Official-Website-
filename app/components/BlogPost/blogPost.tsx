@@ -4,7 +4,6 @@ import style from "./blogPost.module.css";
 import { Row } from "react-bootstrap";
 import blogService from "@/services/blog/blogServices";
 import { useSearchParams } from "next/navigation";
-// import { useParams } from "react-router-dom";
 export interface IblogResponse {
   title: {
     rendered: string;
@@ -18,15 +17,11 @@ const BlogPost = () => {
   const [blogData, setBlogData] = useState<IblogResponse | null>(null);
   const searchParams = useSearchParams();
   const id = searchParams.get("id");
-  console.log(id, "searchp");
 
   const getPost = async (id: string) => {
     const res = await blogService.getSinglePost(id);
     const data: IblogResponse = await res;
-    console.log(res, "resp");
     setBlogData(data);
-    // .then((res) => {
-    // });
   };
 
   useEffect(() => {

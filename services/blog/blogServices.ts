@@ -4,6 +4,7 @@ type ListBlogsParams = {
   page?: string;
   per_page?: string;
   categories?: string;
+  search?: string;
 };
 export const blogService = {
   listBlogs: async (params: ListBlogsParams) => {

@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import style from "./blog.module.css";
 import gbStyle from "../common.module.css";
+import style from "./blog.module.css";
 import { Card, Col, Pagination, Row, Tab, Tabs } from "react-bootstrap";
 import "./blog.css";
 import blogService from "@/services/blog/blogServices";

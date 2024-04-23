@@ -5,6 +5,7 @@ import gbStyle from "../common.module.css";
 import style from "./SearchResult.module.css";
 import Link from "next/link";
 import blogService from "@/services/blog/blogServices";
+import "./SearchResult.css";
 
 const SearchResult = ({
   searchResults,

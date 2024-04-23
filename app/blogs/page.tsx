@@ -4,7 +4,6 @@ import Blogs from "../components/Blogs/blog";
 const page = () => {
   return (
     <>
-      <div></div>
       <Blogs />
     </>
   );

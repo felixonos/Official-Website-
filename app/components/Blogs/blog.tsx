@@ -1,13 +1,13 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import gbStyle from "../common.module.css";
-import style from "./blog.module.css";
 import { Card, Col, Pagination, Row, Tab, Tabs } from "react-bootstrap";
-import "./blog.css";
 import blogService from "@/services/blog/blogServices";
 import Link from "next/link";
 import SearchResult from "../SearchResult/SearchResult";
 import RoundLoader from "../Common/Loader/RoundLoader";
+import gbStyle from "../common.module.css";
+import style from "./blog.module.css";
+import "./blog.css";
 
 const Blog = () => {
   const [searchTerm, setSearchTerm] = useState("");
@@ -280,56 +280,58 @@ const Pensioners = () => {
   };
 
   return (
-    <Row className={style.articleLayer}>
-      {/* first step */}
-      {currentLearners.map((item: any) => (
-        <Col xs={12} md={4} key={item?.id}>
-          <Card style={{ border: "none" }}>
-            <img
-              src={item?.jetpack_featured_media_url}
-              alt="article"
-              loading="lazy"
-              sizes="100vw"
-              style={{
-                width: "100%",
-                height: "auto",
-                borderRadius: "35px",
-              }}
-            />
-            <div className="d-inline-flex flex-column align-items-start gap-2">
-              <h5>{item?.title?.rendered}</h5>
-
-              <div
-                className={gbStyle.p1}
-                dangerouslySetInnerHTML={{
-                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
-                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
-                  }`,
+    <div>
+      <div className={style.articleLayer}>
+        {/* first step */}
+        {currentLearners.map((item: any) => (
+          <div className={style.currentLearners} key={item?.id}>
+            {/* xs={12} md={4} */}
+            <Card style={{ border: "none" }}>
+              <img
+                src={item?.jetpack_featured_media_url}
+                alt="article"
+                loading="lazy"
+                sizes="100vw"
+                style={{
+                  width: "100%",
+                  height: "auto",
+                  borderRadius: "35px",
                 }}
-              ></div>
+              />
+              <div className="d-inline-flex flex-column align-items-start gap-2">
+                <h5>{item?.title?.rendered}</h5>
 
-              <Row className={style.readCont} style={{ alignSelf: "normal" }}>
-                <Col xs={12} md={4}>
-                  <Link
-                    href={`/blog?id=${item?.id}`}
-                    className={gbStyle.readMore}
-                  >
-                    Read More
-                  </Link>
-                </Col>
-                <Col xs={12} md={4} className={style.readDate}>
-                  {new Date(item?.date).toLocaleDateString("en-US", {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  })}
-                </Col>
-              </Row>
-            </div>
-          </Card>
-        </Col>
-      ))}
+                <div
+                  className={gbStyle.p1}
+                  dangerouslySetInnerHTML={{
+                    __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                      item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                    }`,
+                  }}
+                ></div>
 
+                <Row className={style.readCont} style={{ alignSelf: "normal" }}>
+                  <Col xs={12} md={4}>
+                    <Link
+                      href={`/blog?id=${item?.id}`}
+                      className={gbStyle.readMore}
+                    >
+                      Read More
+                    </Link>
+                  </Col>
+                  <Col xs={12} md={4} className={style.readDate}>
+                    {new Date(item?.date).toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric",
+                    })}
+                  </Col>
+                </Row>
+              </div>
+            </Card>
+          </div>
+        ))}
+      </div>
       <Pagination className={style.pagination}>
         <Pagination.First
           onClick={() => handlePageChange(1)}
@@ -354,7 +356,7 @@ const Pensioners = () => {
           <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
         </Pagination.Last>
       </Pagination>
-    </Row>
+    </div>
   );
 };
 
@@ -407,56 +409,57 @@ const Learners = () => {
   };
 
   return (
-    <Row className={style.articleLayer}>
-      {/* first step */}
-      {currentLearners.map((item: any) => (
-        <Col xs={12} md={4} key={item.id}>
-          <Card style={{ border: "none" }}>
-            <img
-              src={item?.jetpack_featured_media_url}
-              alt="article"
-              loading="lazy"
-              sizes="100vw"
-              style={{
-                width: "100%",
-                height: "auto",
-                borderRadius: "35px",
-              }}
-            />
-            <div className="d-inline-flex flex-column align-items-start gap-2">
-              <h5>{item?.title?.rendered}</h5>
-
-              <div
-                className={gbStyle.p1}
-                dangerouslySetInnerHTML={{
-                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
-                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
-                  }`,
+    <div>
+      <div className={style.articleLayer}>
+        {/* first step */}
+        {currentLearners.map((item: any) => (
+          <div className={style.currentLearners} key={item.id}>
+            <Card style={{ border: "none" }}>
+              <img
+                src={item?.jetpack_featured_media_url}
+                alt="article"
+                loading="lazy"
+                sizes="100vw"
+                style={{
+                  width: "100%",
+                  height: "auto",
+                  borderRadius: "35px",
                 }}
-              ></div>
+              />
+              <div className="d-inline-flex flex-column align-items-start gap-2">
+                <h5>{item?.title?.rendered}</h5>
 
-              <Row className={style.readCont} style={{ alignSelf: "normal" }}>
-                <Col xs={12} md={4}>
-                  <Link
-                    href={`/blog?id=${item?.id}`}
-                    className={gbStyle.readMore}
-                  >
-                    Read More
-                  </Link>
-                </Col>
-                <Col xs={12} md={4} className={style.readDate}>
-                  {new Date(item?.date).toLocaleDateString("en-US", {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  })}
-                </Col>
-              </Row>
-            </div>
-          </Card>
-        </Col>
-      ))}
+                <div
+                  className={gbStyle.p1}
+                  dangerouslySetInnerHTML={{
+                    __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                      item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                    }`,
+                  }}
+                ></div>
 
+                <Row className={style.readCont} style={{ alignSelf: "normal" }}>
+                  <Col xs={12} md={4}>
+                    <Link
+                      href={`/blog?id=${item?.id}`}
+                      className={gbStyle.readMore}
+                    >
+                      Read More
+                    </Link>
+                  </Col>
+                  <Col xs={12} md={4} className={style.readDate}>
+                    {new Date(item?.date).toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric",
+                    })}
+                  </Col>
+                </Row>
+              </div>
+            </Card>
+          </div>
+        ))}
+      </div>
       <Pagination className={style.pagination}>
         <Pagination.First
           onClick={() => handlePageChange(1)}
@@ -481,7 +484,7 @@ const Learners = () => {
           <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
         </Pagination.Last>
       </Pagination>
-    </Row>
+    </div>
   );
 };
 
@@ -533,40 +536,42 @@ const Articles = () => {
   };
 
   return (
-    <Row>
-      {/* first step */}
-      {currentLearners.map((item: any) => (
-        <Col xs={12} md={4} key={item?.id}>
-          <Card style={{ border: "none" }} className={style.articleLayerSub}>
-            <div className="d-inline-flex flex-column align-items-start gap-2">
-              <h5>{item?.title?.rendered}</h5>
+    <div>
+      <div className={style.articleLayer}>
+        {/* first step */}
+        {currentLearners.map((item: any) => (
+          <div className={style.currentLearners} key={item?.id}>
+            <Card style={{ border: "none" }} className={style.articleLayerSub}>
+              <div className="d-inline-flex flex-column align-items-start gap-2">
+                <h5>{item?.title?.rendered}</h5>
 
-              <div
-                className={gbStyle.p1}
-                dangerouslySetInnerHTML={{
-                  __html: `${item?.excerpt?.rendered.slice(0, 130)}${
-                    item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
-                  }`,
-                }}
-              ></div>
+                <div
+                  className={gbStyle.p1}
+                  dangerouslySetInnerHTML={{
+                    __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                      item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                    }`,
+                  }}
+                ></div>
 
-              <Row
-                className="d-flex justify-content-between gap-5 "
-                style={{ alignSelf: "normal" }}
-              >
-                <Col>
-                  <Link
-                    href={`/blog?id=${item?.id}`}
-                    className={gbStyle.readMore}
-                  >
-                    Read More
-                  </Link>
-                </Col>
-              </Row>
-            </div>
-          </Card>
-        </Col>
-      ))}
+                <Row
+                  className="d-flex justify-content-between gap-5 "
+                  style={{ alignSelf: "normal" }}
+                >
+                  <Col>
+                    <Link
+                      href={`/blog?id=${item?.id}`}
+                      className={gbStyle.readMore}
+                    >
+                      Read More
+                    </Link>
+                  </Col>
+                </Row>
+              </div>
+            </Card>
+          </div>
+        ))}
+      </div>
 
       <Pagination className={style.pagination}>
         <Pagination.First
@@ -592,6 +597,6 @@ const Articles = () => {
           <img src="/assets/images/pensioners/arrow-right.png" alt="arrow" />
         </Pagination.Last>
       </Pagination>
-    </Row>
+    </div>
   );
 };

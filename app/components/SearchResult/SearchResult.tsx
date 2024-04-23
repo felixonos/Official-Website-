@@ -1,10 +1,10 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import { Card, Col, Row } from "react-bootstrap";
-import gbStyle from "../common.module.css";
-import style from "./SearchResult.module.css";
 import Link from "next/link";
 import blogService from "@/services/blog/blogServices";
+import gbStyle from "../common.module.css";
+import style from "./SearchResult.module.css";
 import "./SearchResult.css";
 
 const SearchResult = ({
@@ -49,10 +49,13 @@ const SearchResult = ({
 
   return (
     <section className="container2">
-      <Row className={style.contentLayer}>
+      <div className={style.contentLayer}>
         {articlesData.map((item: any) => (
-          <Col className={style.desktopLay} xs={12} md={3} key={item?.id}>
-            {/*  */}
+          <div
+            className={`${style.desktopLay} ${style.popularArticles}`}
+            key={item?.id}
+          >
+            {/* xs={12} md={3} */}
             <p>Popular Articles</p>
             <Card style={{ border: "none" }} className={style.articleLayerSub}>
               <div className={style.artLayer}>
@@ -82,20 +85,22 @@ const SearchResult = ({
                 </Row>
               </div>
             </Card>
-          </Col>
+          </div>
         ))}
 
         {/* search results list*/}
-        <Col xs={12} md={9}>
+        <div className={style.searchResultsContainer}>
+          {/* xs={12} md={9} */}
           <Row>
             <p className={style.borderLayout}>
               showing search results for: {searchTerm}
             </p>
           </Row>
 
-          <Row>
+          <div className={style.searchResults}>
             {searchResults.map((item) => (
-              <Col xs={12} md={6} key={item?.id}>
+              <div className={style.searchResult} key={item?.id}>
+                {/* xs={12} md={6} */}
                 <Link href={`/blog?id=${item?.id}`}>
                   <Card style={{ border: "none" }}>
                     <img
@@ -125,10 +130,10 @@ const SearchResult = ({
                     </div>
                   </Card>
                 </Link>
-              </Col>
+              </div>
             ))}
-          </Row>
-        </Col>
+          </div>
+        </div>
 
         {/* Mobile view */}
         <div className={style.mobileLayout}>
@@ -174,7 +179,7 @@ const SearchResult = ({
             </Col>
           ))}
         </div>
-      </Row>
+      </div>
     </section>
   );
 };

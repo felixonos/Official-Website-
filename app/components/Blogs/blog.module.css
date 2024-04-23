@@ -13,15 +13,6 @@
   flex: 1 0 0;
 }
 
-.articleLayer {
-  display: flex;
-  flex-direction: row;
-  position: relative;
-  /* justify-content: center; */
-  /* gap: 11px; */
-  margin-top: 56px;
-}
-
 .readlayer {
   justify-content: space-between;
   display: flex;
@@ -188,6 +179,17 @@
   justify-content: center;
 }
 
+.articleLayer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 56px;
+}
+
+.currentLearners {
+  margin-bottom: 20px;
+}
+
 @media screen and (min-width: 768px) {
   .typeColor {
     font-size: 35px;
@@ -195,6 +197,18 @@
 }
 
 @media screen and (min-width: 1024px) {
+  .currentLearners {
+    width: calc(30% - 20px);
+  }
+
+  .articleLayer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-top: 56px;
+  }
+
   .typeColor {
     font-size: 50px;
   }
@@ -221,6 +235,18 @@
 }
 
 @media screen and (min-width: 1280px) {
+  .currentLearners {
+    width: calc(30% - 20px);
+  }
+
+  .articleLayer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-top: 56px;
+  }
+
   .typeColor {
     font-size: 64px;
   }

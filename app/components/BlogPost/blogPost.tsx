@@ -1,9 +1,9 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import style from "./blogPost.module.css";
 import { Row } from "react-bootstrap";
 import blogService from "@/services/blog/blogServices";
 import { useSearchParams } from "next/navigation";
+import style from "./blogPost.module.css";
 export interface IblogResponse {
   title: {
     rendered: string;

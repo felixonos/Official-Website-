@@ -40,31 +40,37 @@ const BlogPost = () => {
           {blogData ? blogData?.title?.rendered : "loading..."}
         </h3>
 
-        <p
-          className={style.ptxt}
-          dangerouslySetInnerHTML={{
-            __html: `${blogData?.excerpt?.rendered}
+        {blogData?.excerpt?.rendered && (
+          <p
+            className={style.ptxt}
+            dangerouslySetInnerHTML={{
+              __html: `${blogData?.excerpt?.rendered}
             `,
-          }}
-        ></p>
+            }}
+          ></p>
+        )}
 
-        <img
-          src={blogData ? blogData?.jetpack_featured_media_url : " "}
-          alt="image"
-          loading="lazy"
-          style={{
-            width: "100%",
-            height: "auto",
-          }}
-          className={style.img}
-        />
+        {blogData?.jetpack_featured_media_url && (
+          <img
+            src={blogData ? blogData?.jetpack_featured_media_url : " "}
+            alt="image"
+            loading="lazy"
+            style={{
+              width: "100%",
+              height: "auto",
+            }}
+            className={style.img}
+          />
+        )}
 
-        <p
-          className={style.ptxt}
-          dangerouslySetInnerHTML={{
-            __html: blogData?.content?.rendered || "",
-          }}
-        ></p>
+        {blogData?.content?.rendered && (
+          <p
+            className={style.ptxt}
+            dangerouslySetInnerHTML={{
+              __html: blogData?.content?.rendered || "",
+            }}
+          ></p>
+        )}
       </Row>
     </section>
   );

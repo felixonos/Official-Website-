@@ -11,6 +11,9 @@ export interface IblogResponse {
   excerpt: {
     rendered: string;
   };
+  content: {
+    rendered: string;
+  };
   jetpack_featured_media_url: string;
 }
 const BlogPost = () => {
@@ -40,9 +43,8 @@ const BlogPost = () => {
         <p
           className={style.ptxt}
           dangerouslySetInnerHTML={{
-            __html: `${blogData?.excerpt?.rendered.slice(0, 130)}${
-              (blogData?.excerpt?.rendered.length ?? 0) > 120 ? "" : ""
-            }`,
+            __html: `${blogData?.excerpt?.rendered}
+            `,
           }}
         ></p>
 
@@ -60,7 +62,7 @@ const BlogPost = () => {
         <p
           className={style.ptxt}
           dangerouslySetInnerHTML={{
-            __html: blogData?.excerpt?.rendered || "",
+            __html: blogData?.content?.rendered || "",
           }}
         ></p>
       </Row>

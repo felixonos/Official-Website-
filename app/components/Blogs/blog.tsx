@@ -7,9 +7,9 @@ import "./blog.css";
 import blogService from "@/services/blog/blogServices";
 import Link from "next/link";
 import SearchResult from "../SearchResult/SearchResult";
+import RoundLoader from "../Common/Loader/RoundLoader";
 
 const Blog = () => {
-  const [selectedCategory, setSelectedCategory] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
   const [searchResults, setSearchResults] = useState<any>(null);
 
@@ -20,7 +20,6 @@ const Blog = () => {
       search: searchTerm,
     });
     setSearchResults(res);
-    console.log(res, "resp");
   };
 
   const useDebounce = (value: any, delay: number) => {
@@ -50,7 +49,6 @@ const Blog = () => {
   const onSearchChange = (e: any) => {
     setSearchTerm(e.target.value);
   };
-  console.log(searchTerm, "searchV");
 
   return (
     <section className="container2">
@@ -98,10 +96,10 @@ const TopStories = () => {
   const [activateTab, setActivateTab] = useState("pensioners");
   const [selectedCategory, setSelectedCategory] = useState(null as any);
   const [topStories, setTopStories] = useState([]);
+  const [isLoading, setIsLoading] = useState(false);
 
   const fetchCategory = async () => {
     const res = await blogService.listCategories("0");
-    console.log(res, "response");
 
     setSelectedCategory(res[1]);
     if (res.length > 0) {
@@ -114,8 +112,8 @@ const TopStories = () => {
       per_page: "10",
       categories: categoryId,
     });
-    console.log(res, "resp");
     setTopStories(res);
+    setIsLoading(false);
   };
 
   useEffect(() => {
@@ -123,9 +121,9 @@ const TopStories = () => {
   }, []);
 
   useEffect(() => {
+    setIsLoading(true);
     if (selectedCategory) {
       getPost(selectedCategory.id);
-      console.log(selectedCategory.id, "selected");
     }
   }, [selectedCategory]);
 
@@ -144,64 +142,70 @@ const TopStories = () => {
             </span>
           </div>
         </Col>
-        {topStories.map((item: any) => (
-          <Card
-            style={{ border: "none" }}
-            className={style.wrapperCont}
-            key={item?.id}
-          >
-            <img
-              src={item?.jetpack_featured_media_url}
-              alt="article"
-              loading="lazy"
-              sizes="100vw"
-              style={{
-                width: "100%",
-                height: "auto",
-              }}
-            />
+        {isLoading ? (
+          <RoundLoader />
+        ) : (
+          topStories.map((item: any) => (
+            <Card
+              style={{ border: "none" }}
+              className={style.wrapperCont}
+              key={item?.id}
+            >
+              <img
+                src={item?.jetpack_featured_media_url}
+                alt="article"
+                loading="lazy"
+                sizes="100vw"
+                style={{
+                  width: "100%",
+                  height: "auto",
+                }}
+              />
 
-            <div className="d-inline-flex flex-column align-items-start gap-3 justify-content-center">
-              <Col xs={12} md={12}>
-                <div className={style.headCont}>
-                  <h2 className={style.headtxt}>Penaid Day</h2>
-                  <span>
-                    <p className={style.date}>
-                      {new Date(item?.date).toLocaleDateString("en-US", {
-                        month: "short",
-                        day: "numeric",
-                        year: "numeric",
-                      })}
-                    </p>
-                  </span>
-                </div>
-              </Col>
+              <div className="d-inline-flex flex-column align-items-start gap-3 justify-content-center">
+                <Col xs={12} md={12}>
+                  <div className={style.headCont}>
+                    <h2 className={style.headtxt}>Penaid Day</h2>
+                    <span>
+                      <p className={style.date}>
+                        {new Date(item?.date).toLocaleDateString("en-US", {
+                          month: "short",
+                          day: "numeric",
+                          year: "numeric",
+                        })}
+                      </p>
+                    </span>
+                  </div>
+                </Col>
 
-              <Col xs={12} md={10}>
-                <h5 className={style.htxt}>{item?.title?.rendered}</h5>
-              </Col>
+                <Col xs={12} md={10}>
+                  <h5 className={style.htxt}>{item?.title?.rendered}</h5>
+                </Col>
 
-              <Col xs={12} md={10}>
-                <div
-                  className={style.p1}
-                  dangerouslySetInnerHTML={{ __html: item?.excerpt?.rendered }}
-                ></div>
-              </Col>
+                <Col xs={12} md={10}>
+                  <div
+                    className={style.p1}
+                    dangerouslySetInnerHTML={{
+                      __html: item?.excerpt?.rendered,
+                    }}
+                  ></div>
+                </Col>
 
-              <Col xs={12} md={3}>
-                <Link href={`/blog?id=${item?.id}`} className={style.view}>
-                  View full story
-                  <span>
-                    <img
-                      src="/assets/images/students/arrow1123.png"
-                      alt="icon"
-                    />
-                  </span>
-                </Link>
-              </Col>
-            </div>
-          </Card>
-        ))}
+                <Col xs={12} md={3}>
+                  <Link href={`/blog?id=${item?.id}`} className={style.view}>
+                    View full story
+                    <span>
+                      <img
+                        src="/assets/images/students/arrow1123.png"
+                        alt="icon"
+                      />
+                    </span>
+                  </Link>
+                </Col>
+              </div>
+            </Card>
+          ))
+        )}
       </Row>
 
       <Tabs

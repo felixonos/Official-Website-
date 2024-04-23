@@ -18,7 +18,6 @@ export const blogService = {
       return response.data;
     } catch (error) {
       console.log(error, "error");
-      throw error;
     }
   },
 
@@ -30,7 +29,6 @@ export const blogService = {
       return response.data;
     } catch (error) {
       console.log(error, "error");
-      throw error;
     }
   },
 
@@ -40,7 +38,6 @@ export const blogService = {
       return response.data;
     } catch (error) {
       console.log(error, "error");
-      throw error;
     }
   },
 };

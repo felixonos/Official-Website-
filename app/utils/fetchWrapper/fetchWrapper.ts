@@ -106,7 +106,7 @@ const requiredDocumentInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/`
 );
 const blogInstance = createBlogAxiosInstance(
-  `${process.env.NEXT_PUBLIC_BLOGS_BASEURL}`
+  "https://blog.penaid.ng/wp-json/wp/v2/"
 );
 
 const iwdAxiosInstance = createAxiosInstance(

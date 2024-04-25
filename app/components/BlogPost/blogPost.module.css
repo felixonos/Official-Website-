@@ -37,6 +37,46 @@
   }
 }
 
+.errorTxt {
+  color: #7e8f9a;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 3.84px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.errorCont {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.errorButton {
+  padding: 10px;
+  color: white;
+  width: fit-content;
+  border-radius: 100px;
+  border: 1px solid var(--Penaid-Orange-O400, #b37300);
+  background: linear-gradient(
+    180deg,
+    #ffa500 -8.93%,
+    rgba(83, 194, 115, 0.94) 218.75%
+  );
+  box-shadow: 0px -1px 10px 0px #ffa500 inset;
+}
+
+.layer {
+  display: flex;
+  justify-content: center;
+}
+
+.imgLayer {
+  width: fit-content;
+  display: flex;
+  align-self: center;
+}
+
 @media screen and (min-width: 1280px) {
   .headTxt {
     font-size: 38px;

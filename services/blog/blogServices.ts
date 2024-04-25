@@ -36,8 +36,9 @@ export const blogService = {
     try {
       const response = await fetchBlogWrapper.get(`posts/${id}`);
       return response.data;
-    } catch (error) {
-      console.log(error, "error");
+    } catch (error: any) {
+      const ErrorMessage = error.response.status;
+      throw ErrorMessage;
     }
   },
 };

@@ -62,7 +62,7 @@ function PartnerSection() {
           </Col>
         </Row>
 
-        <Row
+        {/* <Row
           className={`${styles.listUniSection} text-center justify-content-center`}
         >
           <Col xs={11} md={9} className="text-md-left mb-md-0">
@@ -83,7 +83,7 @@ function PartnerSection() {
               </div>
             </form>
           </Col>
-        </Row>
+        </Row> */}
         {universities && <Universities item={universities} />}
         {isLoading && <RoundLoader />}
       </Container>

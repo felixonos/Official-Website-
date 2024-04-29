@@ -127,6 +127,11 @@ const TopStories = () => {
     }
   }, [selectedCategory]);
 
+  const removeSquareBrackets = (excerpt: string) => {
+    let cleanExcerpt = excerpt.replace(/[^\.\.]*$/gm, " . . ");
+    return cleanExcerpt;
+  };
+
   return (
     <>
       <Row>
@@ -186,7 +191,9 @@ const TopStories = () => {
                   <div
                     className={style.p1}
                     dangerouslySetInnerHTML={{
-                      __html: item?.excerpt?.rendered,
+                      __html: removeSquareBrackets(
+                        item?.excerpt?.rendered || ""
+                      ),
                     }}
                   ></div>
                 </Col>

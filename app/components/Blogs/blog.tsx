@@ -246,7 +246,6 @@ const Pensioners = () => {
 
   const fetchCategory = async () => {
     const res = await blogService.listCategories("16");
-    console.log(res, "response");
 
     if (res.length > 0) {
       setSelectedCategory(res[2]);
@@ -259,7 +258,6 @@ const Pensioners = () => {
       per_page: "10",
       categories: categoryId,
     });
-    console.log(res, "resp");
     setPensionersData(res);
   };
 
@@ -270,7 +268,6 @@ const Pensioners = () => {
   useEffect(() => {
     if (selectedCategory) {
       getPost(selectedCategory.id);
-      console.log(selectedCategory.id, "selected");
     }
   }, [selectedCategory]);
 
@@ -294,29 +291,30 @@ const Pensioners = () => {
           <div className={style.currentLearners} key={item?.id}>
             {/* xs={12} md={4} */}
             <Card style={{ border: "none" }}>
-              <img
-                src={item?.jetpack_featured_media_url}
-                alt="article"
-                loading="lazy"
-                sizes="100vw"
-                style={{
-                  width: "100%",
-                  height: "auto",
-                  borderRadius: "35px",
-                }}
-              />
-              <div className="d-inline-flex flex-column align-items-start gap-2">
-                <h5>{item?.title?.rendered}</h5>
-
-                <div
-                  className={gbStyle.p1}
-                  dangerouslySetInnerHTML={{
-                    __html: `${item?.excerpt?.rendered.slice(0, 130)}${
-                      item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
-                    }`,
+              <Link href={`/blog?id=${item?.id}`}>
+                <img
+                  src={item?.jetpack_featured_media_url}
+                  alt="article"
+                  loading="lazy"
+                  sizes="100vw"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    borderRadius: "35px",
                   }}
-                ></div>
+                />
+                <div className="d-inline-flex flex-column align-items-start gap-2">
+                  <h5>{item?.title?.rendered}</h5>
 
+                  <div
+                    className={gbStyle.p1}
+                    dangerouslySetInnerHTML={{
+                      __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                        item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                      }`,
+                    }}
+                  ></div>
+                  {/*
                 <Row className={style.readCont} style={{ alignSelf: "normal" }}>
                   <Col xs={12} md={4}>
                     <Link
@@ -333,8 +331,9 @@ const Pensioners = () => {
                       year: "numeric",
                     })}
                   </Col>
-                </Row>
-              </div>
+                </Row> */}
+                </div>
+              </Link>
             </Card>
           </div>
         ))}
@@ -422,29 +421,30 @@ const Learners = () => {
         {currentLearners.map((item: any) => (
           <div className={style.currentLearners} key={item.id}>
             <Card style={{ border: "none" }}>
-              <img
-                src={item?.jetpack_featured_media_url}
-                alt="article"
-                loading="lazy"
-                sizes="100vw"
-                style={{
-                  width: "100%",
-                  height: "auto",
-                  borderRadius: "35px",
-                }}
-              />
-              <div className="d-inline-flex flex-column align-items-start gap-2">
-                <h5>{item?.title?.rendered}</h5>
-
-                <div
-                  className={gbStyle.p1}
-                  dangerouslySetInnerHTML={{
-                    __html: `${item?.excerpt?.rendered.slice(0, 130)}${
-                      item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
-                    }`,
+              <Link href={`/blog?id=${item?.id}`}>
+                <img
+                  src={item?.jetpack_featured_media_url}
+                  alt="article"
+                  loading="lazy"
+                  sizes="100vw"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    borderRadius: "35px",
                   }}
-                ></div>
+                />
+                <div className="d-inline-flex flex-column align-items-start gap-2">
+                  <h5>{item?.title?.rendered}</h5>
 
+                  <div
+                    className={gbStyle.p1}
+                    dangerouslySetInnerHTML={{
+                      __html: `${item?.excerpt?.rendered.slice(0, 130)}${
+                        item?.excerpt?.rendered.length > 120 ? ". . . . ." : ""
+                      }`,
+                    }}
+                  ></div>
+                  {/*
                 <Row className={style.readCont} style={{ alignSelf: "normal" }}>
                   <Col xs={12} md={4}>
                     <Link
@@ -461,8 +461,9 @@ const Learners = () => {
                       year: "numeric",
                     })}
                   </Col>
-                </Row>
-              </div>
+                </Row> */}
+                </div>
+              </Link>
             </Card>
           </div>
         ))}

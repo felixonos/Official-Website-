@@ -180,10 +180,9 @@
 }
 
 .articleLayer {
-  display: flex;
-  flex-direction: column;
   gap: 1.25rem;
   margin-top: 56px;
+  display: grid;
 }
 
 .currentLearners {
@@ -197,13 +196,13 @@
 }
 
 @media screen and (min-width: 1024px) {
-  .currentLearners {
+  /* .currentLearners {
     width: calc(30% - 20px);
-  }
+  } */
 
   .articleLayer {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     flex-wrap: wrap;
     gap: 1.25rem;
     margin-top: 56px;
@@ -235,13 +234,14 @@
 }
 
 @media screen and (min-width: 1280px) {
-  .currentLearners {
+  /* .currentLearners {
     width: calc(30% - 20px);
-  }
+  } */
 
   .articleLayer {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    /* flex-direction: row; */
+    grid-template-columns: repeat(3, 1fr);
     flex-wrap: wrap;
     gap: 1.25rem;
     margin-top: 56px;

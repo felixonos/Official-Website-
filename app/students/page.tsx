@@ -88,7 +88,7 @@ const Students = () => {
     {
       image: "/assets/images/students/certIco1.png",
       title: "No Collateral Needed",
-      text: "Secure your pension loan with Penaid without the need for any collateral.",
+      text: "Secure your tuition loan with Penaid without the need for any collateral.",
     },
     {
       image: "/assets/images/students/certIco2.png",
@@ -103,7 +103,7 @@ const Students = () => {
     {
       image: "/assets/images/students/certIco4.png",
       title: "Quick Application Process",
-      text: "Sign up for your pension loan and receive credit approval in a timely manner, ensuring you get the support you need without delay.",
+      text: "Sign up for your tuition loan and receive credit approval in a timely manner, ensuring you get the support you need without delay.",
     },
     {
       image: "/assets/images/students/certIco5.png",

@@ -24,20 +24,20 @@
 }
 
 .wrapper {
-  background: url("/assets/images/aboutus/homeImage.png");
+  background: url("/assets/images/aboutus/africaMap.png");
   background-repeat: no-repeat;
   background-size: 100%;
   background-position: center top;
-  min-height: 10.125rem;
+  min-height: 19.125rem;
   margin-top: 2rem;
   padding-block: 1.5rem;
   display: flex;
   align-items: center;
 }
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
   .wrapper {
-    min-height: 480px;
+    min-height: 46.25rem;
     padding-block: 2rem;
   }
   .smallScreenFont {
@@ -47,10 +47,11 @@
     line-height: 32px;
   }
 }
-@media (min-width: 1024px) {
+@media screen and (min-width: 1024px) {
   .wrapper {
-    min-height: 480px;
+    min-height: 45.9375rem;
     padding-block: 2rem;
+    background-size: 75%;
   }
   .smallScreenFont {
     font-size: 24px;
@@ -60,11 +61,11 @@
   }
 }
 
-@media (min-width: 1280px) {
+@media screen and (min-width: 1280px) {
   .wrapper {
     min-height: 765px;
     padding-block: 3rem;
-    background-size: 100%;
+    background-size: 55%;
   }
   .smallScreenFont {
     font-size: 24px;

@@ -3,6 +3,7 @@ import styles from "./OurMission.module.css";
 import { Col, Container, Row } from "react-bootstrap";
 import gbStyle from "../../common.module.css";
 
+
 function OurMission() {
   return (
     <>
@@ -57,5 +58,6 @@ function OurMission() {
     </>
   );
 }
+
 
 export default OurMission;

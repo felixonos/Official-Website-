@@ -19,7 +19,7 @@ const PensionerHero = () => {
     route.push("/contact");
   };
   const goToPadi = () => {
-    window.open("https://padi.penaid.co/registration/get-started");
+    window.open(`${process.env.NEXT_PUBLIC_PADI_B2C_WEBSITE}registration/get-started`);
   };
 
   return (

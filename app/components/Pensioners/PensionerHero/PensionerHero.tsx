@@ -18,6 +18,9 @@ const PensionerHero = () => {
   const goToContact = () => {
     route.push("/contact");
   };
+  const goToPadi = () => {
+    window.open(`${process.env.NEXT_PUBLIC_PADI_B2C_WEBSITE}registration/get-started`);
+  };
 
   return (
     <section className={styles.heroWrapper}>
@@ -39,7 +42,7 @@ const PensionerHero = () => {
             </p>
 
             <div>
-              <button className={`${styles.widthBtn}`} onClick={goToContact}>
+              <button className={`${styles.widthBtn}`} onClick={goToPadi}>
                 Get Started
               </button>
             </div>

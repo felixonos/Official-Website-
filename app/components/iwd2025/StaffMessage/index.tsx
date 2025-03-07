@@ -6,11 +6,13 @@ const staffs = [
     name: "Edidiong James",
     post: "Admin Manager",
     image: "eaee36f57dde60da0d5332ef66eab52f.jpg",
+    email: "xarmzon@gmail.com",
   },
   {
     name: "Ajibola Adenike",
     post: "Product Manager",
     image: "1741347572641.jpg",
+    email: "xarmzon@gmail.com",
   },
 ];
 

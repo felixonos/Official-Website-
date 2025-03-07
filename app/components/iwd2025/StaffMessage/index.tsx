@@ -63,15 +63,53 @@ const endpoint = `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/s
 const StaffMessage = () => {
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [submitting, setSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
+  const [error, setError] = useState(false);
   const selectedStaff = staffs[selectedIndex];
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
     const formData = new FormData(form);
-    const name = formData.get("name") as string;
+    const senderName = formData.get("name") as string;
     const message = formData.get("message") as string;
-    console.log(name, message, form, selectedStaff);
+    const staffEmail = selectedStaff.email;
+    const fullName = selectedStaff.name;
+
+    setSubmitting(true);
+    setError(false);
+    setSubmitMessage("");
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          fullName,
+          staffEmail,
+          message,
+          senderName,
+        }),
+      });
+      if (!response.ok) {
+        throw new Error(
+          "An error occurred, please try again or contact support."
+        );
+      }
+      const data = await response.json();
+      console.log(data);
+      //   setSubmitMessage(data.message);
+      //   (form[0] as HTMLInputElement).value = "";
+      //   (form[1] as HTMLTextAreaElement).value = "";
+    } catch (error) {
+      setError(true);
+      setSubmitMessage(
+        "An error occurred, please try again or contact support."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const changeSelectedIndex = (index: number) => () => {
@@ -102,6 +140,16 @@ const StaffMessage = () => {
       </div>
 
       <form onSubmit={handleSubmit} className={styles.form}>
+        {submitMessage && (
+          <p
+            className={`${styles.submitMessage} ${
+              error ? styles.submitMessageError : ""
+            }`}
+          >
+            {submitMessage}
+          </p>
+        )}
+
         <div className={styles.formGroup}>
           <label htmlFor="name">What&apos;s your name?</label>
           <input

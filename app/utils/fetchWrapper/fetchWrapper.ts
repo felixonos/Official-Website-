@@ -1,28 +1,39 @@
-import axios, { AxiosRequestConfig, AxiosError, AxiosInstance, CancelTokenSource } from 'axios';
+import axios, {
+  AxiosRequestConfig,
+  AxiosError,
+  AxiosInstance,
+  CancelTokenSource,
+} from "axios";
 
 export const cancelTokenSources: CancelTokenSource[] = [];
 
 // Function to create an Axios instance
-const createAxiosInstance = (baseUrl: string, tokenKey: string = 'sctk'): AxiosInstance => {
+const createAxiosInstance = (
+  baseUrl: string,
+  tokenKey: string = "sctk"
+): AxiosInstance => {
   const instance = axios.create({
     baseURL: baseUrl,
     headers: {
-      'Content-Type': 'application/json',
+      "Content-Type": "application/json",
     },
   });
 
   // Common interceptor setup
-  instance.interceptors.request.use((config: any) => {
-    const token = sessionStorage.getItem(tokenKey) || 'null';
-    config.headers['Authorization'] = `Bearer ${token}`;
-    config.headers['TenantId'] = process.env.NEXT_PUBLIC_TENANT_ID;
+  instance.interceptors.request.use(
+    (config: any) => {
+      const token = sessionStorage.getItem(tokenKey) || "null";
+      config.headers["Authorization"] = `Bearer ${token}`;
+      config.headers["TenantId"] = process.env.NEXT_PUBLIC_TENANT_ID;
 
-    const source = axios.CancelToken.source();
-    config.cancelToken = source.token;
-    cancelTokenSources.push(source);
+      const source = axios.CancelToken.source();
+      config.cancelToken = source.token;
+      cancelTokenSources.push(source);
 
-    return config;
-  }, (error: AxiosError) => Promise.reject(error));
+      return config;
+    },
+    (error: AxiosError) => Promise.reject(error)
+  );
 
   return instance;
 };
@@ -30,17 +41,29 @@ const createAxiosInstance = (baseUrl: string, tokenKey: string = 'sctk'): AxiosI
 // Wrapper function to create CRUD operations
 const createFetchWrapper = (instance: AxiosInstance) => ({
   get: (url: string, config?: AxiosRequestConfig) => instance.get(url, config),
-  post: (url: string, data?: any, config?: AxiosRequestConfig) => instance.post(url, data, config),
-  patch: (url: string, data?: any, config?: AxiosRequestConfig) => instance.patch(url, data, config),
-  put: (url: string, data?: any, config?: AxiosRequestConfig) => instance.put(url, data, config),
-  delete: (url: string, config?: AxiosRequestConfig) => instance.delete(url, config),
+  post: (url: string, data?: any, config?: AxiosRequestConfig) =>
+    instance.post(url, data, config),
+  patch: (url: string, data?: any, config?: AxiosRequestConfig) =>
+    instance.patch(url, data, config),
+  put: (url: string, data?: any, config?: AxiosRequestConfig) =>
+    instance.put(url, data, config),
+  delete: (url: string, config?: AxiosRequestConfig) =>
+    instance.delete(url, config),
 });
 
 // Creating Axios instances
-const authAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/client/auth`);
-const authUserAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/user/auth`);
-const userProfileAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/client/auth`);
-const userAxiosInstance = createAxiosInstance(`${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/user/client/customer/`);
+const authAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/client/auth`
+);
+const authUserAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/user/auth`
+);
+const userProfileAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/client/auth`
+);
+const userAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/user/client/customer/`
+);
 const faqAxiosInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_USER_SERVICE_URL}sla/faq/`
 );
@@ -72,6 +95,10 @@ const requiredDocumentInstance = createAxiosInstance(
   `${process.env.NEXT_PUBLIC_AUTH_SERVICE_URL}sla/`
 );
 
+const iwdAxiosInstance = createAxiosInstance(
+  `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/send-personal-mail`
+);
+
 // Creating fetch wrappers
 const fetchAuthWrapper = createFetchWrapper(authAxiosInstance);
 const fectAuthUserWrapper = createFetchWrapper(authUserAxiosInstance);
@@ -92,6 +119,7 @@ const fetchRequiredDocumentWrapper = createFetchWrapper(
 );
 const fetchFAQWrapper = createFetchWrapper(faqAxiosInstance);
 const fetchPlaFAQWrapper = createFetchWrapper(faqPlaAxiosInstance);
+const fetchIwdWrapper = createFetchWrapper(iwdAxiosInstance);
 
 export {
   fetchAuthWrapper,
@@ -109,4 +137,5 @@ export {
   fetchRequiredDocumentWrapper,
   fetchFAQWrapper,
   fetchPlaFAQWrapper,
+  fetchIwdWrapper,
 };

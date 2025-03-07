@@ -14,6 +14,48 @@ const staffs = [
     image: "1741347572641.jpg",
     email: "xarmzon@gmail.com",
   },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "4fd6ea1d16118d361c91c116437819eb.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "5ac96bcd7fb1ce4e5b4a0591e8e17fc2.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "7b7136dba0905b8fe022d189f2169668.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "37fbb45d322f6e2b5ecc35710b1dd745.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "43bcc5e8746be9366fc4bec3184a64b4.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "dc9971c080b8f062861ace5a4a04b91e.jpg",
+    email: "xarmzon@gmail.com",
+  },
+  {
+    name: "Unknown Name",
+    post: "Unknown Post",
+    image: "e36369d145c409d034fd4aa5b2a30b8e.jpg",
+    email: "xarmzon@gmail.com",
+  },
 ];
 
 const endpoint = `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/send-personal-mail`;
@@ -103,6 +145,7 @@ const StaffMessage = () => {
         <div className={styles.staffListItems}>
           {staffs.map((staff, index) => (
             <button
+              title={staff.name}
               key={index}
               onClick={changeSelectedIndex(index)}
               className={`${styles.staffListItem} ${

@@ -1,4 +1,3 @@
-"use client";
 import { Metadata } from "next";
 import Hero from "../components/iwd2025/Hero";
 import Message from "../components/iwd2025/Message";

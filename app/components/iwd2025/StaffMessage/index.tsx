@@ -103,7 +103,7 @@ const staffs = [
   {
     name: "Fatima Umar",
     post: "Agent",
-    image: "untitled-000002.jpg",
+    image: "untitled-85.jpg",
     email: "fimar@penaid.ng",
   },
 ];

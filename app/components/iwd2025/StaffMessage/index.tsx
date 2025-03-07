@@ -1,60 +1,104 @@
 /* eslint-disable @next/next/no-img-element */
 import { useState } from "react";
 import styles from "./style.module.css";
+import Link from "next/link";
+
 const staffs = [
   {
     name: "Edidiong James",
     post: "Admin Manager",
     image: "eaee36f57dde60da0d5332ef66eab52f.jpg",
-    email: "xarmzon@gmail.com",
+    email: "ejames@penaid.co",
   },
   {
-    name: "Ajibola Adenike",
-    post: "Product Manager",
+    name: "Adenike Ajibola",
+    post: "Project Manager",
     image: "1741347572641.jpg",
-    email: "xarmzon@gmail.com",
+    email: "aajibola@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
-    image: "4fd6ea1d16118d361c91c116437819eb.jpg",
-    email: "xarmzon@gmail.com",
+    name: "Azeezat Akintobi",
+    post: "Collections & Reconciliation Officer",
+    image: "untitled-227.jpg",
+    email: "aakintobi@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Alice Irem",
+    post: "Recovery & Remediation Officer",
     image: "5ac96bcd7fb1ce4e5b4a0591e8e17fc2.jpg",
-    email: "xarmzon@gmail.com",
+    email: " airem@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Awawu Abdulramon",
+    post: "Recovery Intern",
     image: "7b7136dba0905b8fe022d189f2169668.jpg",
-    email: "xarmzon@gmail.com",
+    email: "aramon@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Uforo Emmanuel",
+    post: "Branch Sales Officer",
     image: "37fbb45d322f6e2b5ecc35710b1dd745.jpg",
-    email: "xarmzon@gmail.com",
+    email: "uemmanuel@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Jennifer Ordu",
+    post: "Client Service Officer",
     image: "43bcc5e8746be9366fc4bec3184a64b4.jpg",
-    email: "xarmzon@gmail.com",
+    email: "jordu@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Atinuke Akinola",
+    post: "Business Analyst",
     image: "dc9971c080b8f062861ace5a4a04b91e.jpg",
-    email: "xarmzon@gmail.com",
+    email: "takintola@penaid.co",
   },
   {
-    name: "Unknown Name",
-    post: "Unknown Post",
+    name: "Yetunde Ehuwa",
+    post: "Client Service Officer",
     image: "e36369d145c409d034fd4aa5b2a30b8e.jpg",
-    email: "xarmzon@gmail.com",
+    email: "yehuwa@penaid.co",
+  },
+  {
+    name: "Boluwatife Kuponiyi",
+    post: "Lead, Verification & Evaluation",
+    image: "untitled-68.jpg",
+    email: "bkuponiyi@penaid.co",
+  },
+  {
+    name: "Olufunmilayo Hassan",
+    post: "Lead, Collections & Reconciliation",
+    image: "untitled-121.jpg",
+    email: "fhassan@penaid.co",
+  },
+  {
+    name: "Vivian Edemekong",
+    post: "Branch Sales Officer",
+    image: "untitled-94.jpg",
+    email: "vedemekong@penaid.co",
+  },
+  {
+    name: "Ganiyat Adebesin",
+    post: "Recovery & Remediation Officer",
+    image: "untitled-390.jpg",
+    email: "aadebesin@penaid.co",
+  },
+  {
+    name: "Esther Obi",
+    post: "Client Service officer",
+    image: "untitled-107.jpg",
+    email: "eobi@penaid.co",
+  },
+  {
+    name: "Nike Tejumola",
+    post: "Admin Officer",
+    image: "untitled-0000001.jpg",
+    email: "tejumolafolake064@gmail.com",
+  },
+  {
+    name: "Chikasienu Nwanma",
+    post: "Verification & Evaluation Officer",
+    image: "untitled-000002.jpg",
+    email: "knwanma@penaid.co",
   },
 ];
 
@@ -83,7 +127,8 @@ const StaffMessage = () => {
       const response = await fetch(endpoint, {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
+          tenantId: "penaid",
+          "content-type": "application/json",
         },
         body: JSON.stringify({
           fullName,
@@ -99,10 +144,11 @@ const StaffMessage = () => {
       }
       const data = await response.json();
       console.log(data);
-      //   setSubmitMessage(data.message);
-      //   (form[0] as HTMLInputElement).value = "";
-      //   (form[1] as HTMLTextAreaElement).value = "";
+      setSubmitMessage(data.data || "Message sent successfully.");
+      (form[0] as HTMLInputElement).value = "";
+      (form[1] as HTMLTextAreaElement).value = "";
     } catch (error) {
+      console.log("Error-->", error);
       setError(true);
       setSubmitMessage(
         "An error occurred, please try again or contact support."
@@ -114,10 +160,11 @@ const StaffMessage = () => {
 
   const changeSelectedIndex = (index: number) => () => {
     setSelectedIndex(index);
+    submitMessage && setSubmitMessage("");
   };
 
   return (
-    <section className={styles.container}>
+    <section id="view" className={styles.container}>
       <header className={styles.header}>
         <img src="/assets/images/iwd2025/flower.svg" alt="Icon" />
         <h2>
@@ -192,7 +239,8 @@ const StaffMessage = () => {
         </header>
         <div className={styles.staffListItems}>
           {staffs.map((staff, index) => (
-            <button
+            <Link
+              href="#view"
               title={staff.name}
               key={index}
               onClick={changeSelectedIndex(index)}
@@ -204,7 +252,7 @@ const StaffMessage = () => {
                 src={`/assets/images/iwd2025/staff/${staff.image}`}
                 alt={staff.name}
               />
-            </button>
+            </Link>
           ))}
         </div>
       </div>

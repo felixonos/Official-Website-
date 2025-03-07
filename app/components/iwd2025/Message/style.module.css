@@ -1,0 +1,12 @@
+.container {
+    width: 100%;
+    /* min-height: 24rem;
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-size: contain; */
+}
+
+
+.container img {
+    width: 100%;
+}

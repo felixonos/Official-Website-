@@ -106,6 +106,12 @@ const staffs = [
     image: "untitled-85.jpg",
     email: "fimar@penaid.ng",
   },
+  {
+    name: "Okoloeze Chidimma Celestina",
+    post: "Verification and Evaluation intern",
+    image: "untitled-0003.jpg",
+    email: "cokoloeze@penaid.co",
+  },
 ];
 
 const endpoint = `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/send-personal-mail`;

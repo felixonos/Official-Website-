@@ -100,6 +100,12 @@ const staffs = [
     image: "untitled-000002.jpg",
     email: "knwanma@penaid.co",
   },
+  {
+    name: "Fatima Umar",
+    post: "Agent",
+    image: "untitled-000002.jpg",
+    email: "fimar@penaid.ng",
+  },
 ];
 
 const endpoint = `${process.env.NEXT_PUBLIC_PLA_USER_SERVICE_URL}contactdetail/send-personal-mail`;

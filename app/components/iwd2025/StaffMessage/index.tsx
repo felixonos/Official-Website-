@@ -1,11 +1,9 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "./style.module.css";
 
 import { polyfill } from "seamless-scroll-polyfill";
-
-polyfill();
 
 const staffs = [
   {
@@ -128,6 +126,10 @@ const StaffMessage = () => {
   const selectedStaff = staffs[selectedIndex];
 
   const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    polyfill();
+  }, []);
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();

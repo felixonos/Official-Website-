@@ -25,7 +25,7 @@ const staffs = [
   },
   {
     name: "Alice Irem",
-    post: "Recovery & Remediation Officer",
+    post: "Lead, Recovery & Remediation Officer",
     image: "5ac96bcd7fb1ce4e5b4a0591e8e17fc2.jpg",
     email: " airem@penaid.co",
   },
@@ -109,9 +109,15 @@ const staffs = [
   },
   {
     name: "Okoloeze Chidimma Celestina",
-    post: "Verification and Evaluation intern",
+    post: "Verification and Evaluation Intern",
     image: "untitled-0003.jpg",
     email: "cokoloeze@penaid.co",
+  },
+  {
+    name: "Ayomide Metilelu",
+    post: "Brand Manager, Intern",
+    image: "untitled-0004.jpg",
+    email: "ametilelu@penaid.co",
   },
 ];
 

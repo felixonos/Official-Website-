@@ -2,7 +2,10 @@
 /* eslint-disable @next/next/no-img-element */
 import { useRef, useState } from "react";
 import styles from "./style.module.css";
-import Link from "next/link";
+
+import { polyfill } from "seamless-scroll-polyfill";
+
+polyfill();
 
 const staffs = [
   {

@@ -27,7 +27,7 @@ const staffs = [
     name: "Alice Irem",
     post: "Lead, Recovery & Remediation Officer",
     image: "5ac96bcd7fb1ce4e5b4a0591e8e17fc2.jpg",
-    email: " airem@penaid.co",
+    email: "airem@penaid.co",
   },
   {
     name: "Awawu Abdulramon",
@@ -138,7 +138,7 @@ const StaffMessage = () => {
     const formData = new FormData(form);
     const senderName = formData.get("name") as string;
     const message = formData.get("message") as string;
-    const staffEmail = selectedStaff.email;
+    const staffEmail = selectedStaff.email?.trim();
     const fullName = selectedStaff.name;
 
     setSubmitting(true);

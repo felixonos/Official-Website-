@@ -1,9 +1,8 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import styles from "./style.module.css";
-
-import { polyfill } from "seamless-scroll-polyfill";
+import Link from "next/link";
 
 const staffs = [
   {
@@ -127,10 +126,6 @@ const StaffMessage = () => {
 
   const containerRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    polyfill();
-  }, []);
-
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
@@ -235,7 +230,7 @@ const StaffMessage = () => {
           <textarea
             id="message"
             name="message"
-            placeholder="Say something about them"
+            placeholder={`Say something about ${selectedStaff.name}`}
             required
             minLength={10}
             disabled={submitting}
@@ -260,7 +255,8 @@ const StaffMessage = () => {
         </header>
         <div className={styles.staffListItems}>
           {staffs.map((staff, index) => (
-            <button
+            <Link
+              href="/iwd2025/#view"
               title={staff.name}
               key={index}
               onClick={changeSelectedIndex(index)}
@@ -272,7 +268,7 @@ const StaffMessage = () => {
                 src={`/assets/images/iwd2025/staff/${staff.image}`}
                 alt={staff.name}
               />
-            </button>
+            </Link>
           ))}
         </div>
       </div>

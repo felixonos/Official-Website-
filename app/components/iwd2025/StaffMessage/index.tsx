@@ -1,6 +1,6 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useState } from "react";
+import { useRef, useState } from "react";
 import styles from "./style.module.css";
 import Link from "next/link";
 
@@ -124,6 +124,8 @@ const StaffMessage = () => {
   const [error, setError] = useState(false);
   const selectedStaff = staffs[selectedIndex];
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
@@ -174,10 +176,11 @@ const StaffMessage = () => {
   const changeSelectedIndex = (index: number) => () => {
     setSelectedIndex(index);
     submitMessage && setSubmitMessage("");
+    containerRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
-    <section id="view" className={styles.container}>
+    <section ref={containerRef} id="view" className={styles.container}>
       <header className={styles.header}>
         <img src="/assets/images/iwd2025/flower.svg" alt="Icon" />
         <h2>
@@ -227,7 +230,7 @@ const StaffMessage = () => {
           <textarea
             id="message"
             name="message"
-            placeholder="Say something about them"
+            placeholder={`Say something about ${selectedStaff.name}`}
             required
             minLength={10}
             disabled={submitting}
@@ -253,7 +256,7 @@ const StaffMessage = () => {
         <div className={styles.staffListItems}>
           {staffs.map((staff, index) => (
             <Link
-              href="#view"
+              href="/iwd2025/#view"
               title={staff.name}
               key={index}
               onClick={changeSelectedIndex(index)}

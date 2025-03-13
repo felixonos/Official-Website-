@@ -67,6 +67,11 @@
 .social2 {
   padding-left: 40px;
 }
+
+.addressLayer {
+  display: grid;
+  grid-template-columns: repeat(3, 3fr);
+}
 /* media  queries */
 @media screen and (max-width: 700px) {
   /* Your CSS rules for mobile screens go here */

@@ -20,6 +20,7 @@ const {
   sectionCt,
   social2,
   footerBody3,
+  addressLayer,
 } = styles;
 const ContactFooter = () => {
   return (
@@ -69,30 +70,64 @@ const ContactFooter = () => {
             </div>
           </div>
         </div>
-        <div className={`col-sm-2 ${social}`}>
-          <h2 className={`${footerHeader}`}>Lagos Office</h2>
-          <p className={footerBody}>
-            10, Bode Thomas Street, Surulere, Lagos Nigeria
-          </p>
 
-          <p className={`${footerBody} mt-2`}>08137671037</p>
-        </div>
-        <div className={`col-sm-4 ${social} ${social2}`}>
-          <h2 className={`${footerHeader}`}>Oyo Office</h2>
-          <p className={footerBody2}>
-            3B, Aare Avenue, Opp Mosh Pharmacy New Bodija, Ibadan, Oyo, Nigeria.
-          </p>
+        <div className={`col-sm-9 ${addressLayer}`}>
+          <div className={` ${social}`}>
+            <h2 className={`${footerHeader}`}>Lagos Office</h2>
+            <p className={footerBody}>
+              10, Bode Thomas Street, Surulere, Lagos Nigeria
+            </p>
 
-          <p className={`${footerBody} mt-2`}>07034072244</p>
-        </div>
-        <div className={`col-sm-3 ${social}`}>
-          <h2 className={`${footerHeader}`}>Port Harcourt Office</h2>
-          <p className={footerBody3}>
-            13 G.U Ake Eliozu road beside Benita Oil and Gas Filling Station,
-            Eliozu Port Harcourt, Rivers State, Nigeria.{" "}
-          </p>
+            <p className={`${footerBody} mt-2`}>08137671037</p>
+          </div>
+          <div className={` ${social} ${social2}`}>
+            <h2 className={`${footerHeader}`}>Oyo Office</h2>
+            <p className={footerBody2}>
+              3B, Aare Avenue, Opp Mosh Pharmacy New Bodija, Ibadan, Oyo,
+              Nigeria.
+            </p>
 
-          <p className={`${footerBody} mt-2`}>02014544827</p>
+            <p className={`${footerBody} mt-2`}>07034072244</p>
+          </div>
+
+          <div className={`${social}`}>
+            <h2 className={`${footerHeader}`}>Port Harcourt Office</h2>
+            <p className={footerBody3}>
+              13 G.U Ake Eliozu road beside Benita Oil and Gas Filling Station,
+              Eliozu Port Harcourt, Rivers State, Nigeria.{" "}
+            </p>
+
+            <p className={`${footerBody} mt-2`}>02014544827</p>
+          </div>
+
+          {/*copied  */}
+          <div className={` ${social}`}>
+            <h2 className={`${footerHeader}`}>Niger Office</h2>
+            <p className={footerBody}>
+              Room 23, Nulge Complex, Opposite Access Bank Tunga, Minna Niger,
+              Nigeria.
+            </p>
+
+            {/* <p className={`${footerBody} mt-2`}>08137671037</p> */}
+          </div>
+          <div className={` ${social} ${social2}`}>
+            <h2 className={`${footerHeader}`}>Ogun Office</h2>
+            <p className={footerBody2}>
+              3 Lalubu road, Okeilowo Ibara, beside MTN office, Abeokuta Ogun,
+              Nigeria.
+            </p>
+
+            {/* <p className={`${footerBody} mt-2`}>07034072244</p> */}
+          </div>
+
+          <div className={`${social}`}>
+            <h2 className={`${footerHeader}`}>Kogi Office</h2>
+            <p className={footerBody3}>
+              Baptist Church plaza Crowther Lokoja, Kogi, Nigeria.
+            </p>
+
+            {/* <p className={`${footerBody} mt-2`}>02014544827</p> */}
+          </div>
         </div>
       </div>
     </Container>

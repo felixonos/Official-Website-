@@ -16,6 +16,7 @@ const {
   socialIcon,
   footerBody,
   footerBody2,
+  footerTxt,
   social,
   sectionCt,
   social2,
@@ -78,7 +79,9 @@ const ContactFooter = () => {
               10, Bode Thomas Street, Surulere, Lagos Nigeria
             </p>
 
-            <p className={`${footerBody} mt-2`}>08137671037</p>
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
           <div className={` ${social} ${social2}`}>
             <h2 className={`${footerHeader}`}>Oyo Office</h2>
@@ -87,7 +90,9 @@ const ContactFooter = () => {
               Nigeria.
             </p>
 
-            <p className={`${footerBody} mt-2`}>07034072244</p>
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
 
           <div className={`${social}`}>
@@ -97,10 +102,11 @@ const ContactFooter = () => {
               Eliozu Port Harcourt, Rivers State, Nigeria.{" "}
             </p>
 
-            <p className={`${footerBody} mt-2`}>02014544827</p>
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
 
-          {/*copied  */}
           <div className={` ${social}`}>
             <h2 className={`${footerHeader}`}>Niger Office</h2>
             <p className={footerBody}>
@@ -108,7 +114,9 @@ const ContactFooter = () => {
               Nigeria.
             </p>
 
-            {/* <p className={`${footerBody} mt-2`}>08137671037</p> */}
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
           <div className={` ${social} ${social2}`}>
             <h2 className={`${footerHeader}`}>Ogun Office</h2>
@@ -117,7 +125,9 @@ const ContactFooter = () => {
               Nigeria.
             </p>
 
-            {/* <p className={`${footerBody} mt-2`}>07034072244</p> */}
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
 
           <div className={`${social}`}>
@@ -126,7 +136,9 @@ const ContactFooter = () => {
               Baptist Church plaza Crowther Lokoja, Kogi, Nigeria.
             </p>
 
-            {/* <p className={`${footerBody} mt-2`}>02014544827</p> */}
+            <p className={`${footerTxt} mt-2`}>
+              07000611003, 08137671037<em>- WhatsApp Only</em>
+            </p>
           </div>
         </div>
       </div>

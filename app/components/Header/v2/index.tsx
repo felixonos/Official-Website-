@@ -5,6 +5,8 @@ import styles from "./styles.module.css";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import "./_styles.css";
+import LinkButtons from "./login/LinkButtons";
+import DropdownButton from "./login/DropdownButton";
 
 const Header2 = () => {
   const pathname = usePathname();
@@ -20,10 +22,6 @@ const Header2 = () => {
 
   const closeMenu = () => {
     setMenuOpen(false);
-  };
-
-  const redirect = () => {
-    window.open(`${process.env.NEXT_PUBLIC_SLA_B2C_WEBSITE}auth/login`);
   };
 
   return (
@@ -112,21 +110,16 @@ const Header2 = () => {
             </Link>
           </li>
 
-          <li onClick={closeMenu} className={styles.navItem}>
-            <button
-              className={`${styles.loginBtn} ${styles.mobileOnly}`}
-              onClick={redirect}
-            >
-              <span className={styles.loginBtnSpan}>Login</span>
-            </button>
+          <li
+            onClick={closeMenu}
+            className={`${styles.navItem} ${styles.mobileOnly}`}
+          >
+            <LinkButtons />
           </li>
         </ul>
-        <button
-          className={`${styles.loginBtn} ${styles.desktopOnly}`}
-          onClick={redirect}
-        >
-          <span className={styles.loginBtnSpan}>Login</span>
-        </button>
+        <div className={styles.desktopOnly}>
+          <DropdownButton />
+        </div>
         <button
           className={`${styles.mobileToggle} ${styles.mobileOnly}`}
           onClick={toggleMenu}

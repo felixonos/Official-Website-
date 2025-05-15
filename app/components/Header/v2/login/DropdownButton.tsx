@@ -5,7 +5,7 @@ import styles from "./styles.module.css";
 import { CERTIFI_PORTAL_LOGIN, PADI_PORTAL_LOGIN } from "@/app/utils/constants";
 
 const DropdownButton = () => {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 

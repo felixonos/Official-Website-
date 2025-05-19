@@ -1,0 +1,85 @@
+.linkButtons {
+    padding-block: 1.5rem;
+    border-top: 1px solid #EFEFEE;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem
+}
+
+.mobileBtn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .625rem 1rem;
+}
+
+.mobileBtn div {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.mobileBtn>img {
+    position: relative;
+    z-index: 2;
+
+}
+
+
+
+.dropdownBtnContainer {
+    position: relative;
+}
+
+.dropDownToggleBtn {
+    padding: .625rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.dropDownToggleBtn>* {
+    position: relative;
+    z-index: 2;
+}
+
+.dropDownToggleBtn img {
+    transform: scaleY(-1);
+}
+
+.dropDownToggleBtn img[data-open="true"] {
+    transition: transform .3s ease-in-out;
+    transform: scaleY(1);
+}
+
+
+.dropdownMenu {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: .75rem;
+    top: 160%;
+    right: 0;
+    width: 100%;
+    min-width: 10rem;
+    box-shadow: 0px 6px 20px 0px rgba(28, 28, 27, 0.1);
+}
+
+.dropdownItem {
+    padding: .875rem .75rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: space-between;
+
+}
+
+
+.dropdownItem:not(:last-of-type) {
+    border-bottom: 1px solid #EFEFEE;
+}

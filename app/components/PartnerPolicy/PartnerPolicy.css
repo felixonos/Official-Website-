@@ -1,0 +1,23 @@
+.style {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+
+.width-btn {
+  padding: 16px 48px;
+  border: none;
+  color: white;
+  border-radius: 40px;
+  background: var(--Penaid-Green-G300, #54c174);
+}
+
+
+.form-check-input:checked {
+  background-color: var(--Penaid-Green-G300, #54c174);
+  border-color: var(--Penaid-Green-G300, #54c174);
+}
+
+.form-check-input {
+  border-radius: 7px;
+}

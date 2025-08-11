@@ -1,0 +1,108 @@
+/* .row > * {
+  padding-right: 1.5rem !important;
+  padding-left: 1.5rem !important;
+} */
+
+.txt {
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  color: var(--Penaid-Grey-G900, #32312f);
+}
+
+.infoTabContainer.nav-tabs .nav-link {
+  /* border-radius: 0px;
+  width: ; */
+  background: none;
+  gap: 0;
+  width: 100%;
+}
+
+.infoTabContainer.nav-tabs .nav-link.active {
+  background: none;
+  border-radius: 0px;
+  display: block;
+
+  text-align: center;
+}
+
+.nav-item .nav-link {
+  border: none;
+  color: var(--penaid-grey-g-70);
+  border-bottom: 4px solid var(--penaid-grey-g-30);
+  /* background: none; */
+}
+
+.nav-item .nav-link.active {
+  color: #54c174;
+  border-bottom: 4px solid var(--penaid-green-g-300);
+}
+
+.nav-tabs {
+  /* display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background: none; */
+  border: none;
+}
+
+.page-link {
+  position: relative;
+  display: block;
+  padding: var(--bs-pagination-padding-y) var(--bs-pagination-padding-x);
+  font-size: var(--bs-pagination-font-size);
+  color: var(--Penaid-Grey-G70, #b5b5b4);
+  text-decoration: none;
+  border-radius: 12px;
+  border: 1px solid var(--Penaid-Grey-G70, #b5b5b4);
+  background: #fff;
+  background-color: var(--bs-pagination-bg);
+  border: 1px solid var(--Penaid-Grey-G70, #b5b5b4);
+  /* transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out; */
+}
+
+.page-link:hover {
+  z-index: 2;
+  color: var(--Penaid-Orange-O500, #9c6500);
+  background: var(--Penaid-Orange-O75, #ffda96);
+  border: 1px solid var(--Penaid-Grey-G70, #b5b5b4);
+}
+
+.page-link:focus {
+  z-index: 3;
+  color: var(--Penaid-Orange-O500, #9c6500);
+  background: var(--Penaid-Orange-O75, #ffda96);
+  outline: 0;
+  box-shadow: none;
+}
+
+.page-item:first-child .page-link {
+  border-top-left-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+}
+
+.page-item:last-child .page-link {
+  border-top-right-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+}
+
+.page-item:not(:first-child) .page-link {
+  margin-left: 12px;
+}
+
+.active > .page-link,
+.page-link.active {
+  z-index: 3;
+  color: var(--Penaid-Grey-G70, #b5b5b4);
+  background-color: #fff;
+  border-color: var(--Penaid-Grey-G70, #b5b5b4);
+}
+
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: var(--Penaid-Grey-G70, #b5b5b4);
+  outline: 0;
+  box-shadow: var(--Penaid-Grey-G70, #b5b5b4);
+}

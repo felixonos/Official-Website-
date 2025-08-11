@@ -61,6 +61,7 @@ function PartnerSection() {
             </h2>
           </Col>
         </Row>
+
         {/* <Row
           className={`${styles.listUniSection} text-center justify-content-center`}
         >

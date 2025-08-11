@@ -2,17 +2,16 @@
 @import "~bootstrap/dist/css/bootstrap.min.css";
 @import "./theme.css";
 
-
 :root {
-  --penaid-green-g-400: #3B8751;
-  --penaid-orange-o-50: #FFF6E6;
-  --penaid-orange-o-300: #FFA500;
-  --penaid-grey-g-20: #F7F7F7;
-  --penaid-green-g-50: #EEF9F1;
-  --penaid-green-g-300: #54C174;
-  --penaid-grey-g-80: #A9A8A8;
+  --penaid-green-g-400: #3b8751;
+  --penaid-orange-o-50: #fff6e6;
+  --penaid-orange-o-300: #ffa500;
+  --penaid-grey-g-20: #f7f7f7;
+  --penaid-green-g-50: #eef9f1;
+  --penaid-green-g-300: #54c174;
+  --penaid-grey-g-80: #a9a8a8;
   --penaid-grey-g-300: #787776;
-  --penaid-grey-g-800: #3C3B39;
+  --penaid-grey-g-800: #3c3b39;
   --penaid-grey-g-700: #494846;
   --background-color: #fff;
   --white-background-color: #fff;
@@ -21,28 +20,24 @@
   --success-color: #28a745;
   --warning-color: #ffc107;
   --error-color: #dc3545;
-  --penaid-orange-o-400: #B37300;
-  --penaid-grey-g-0: #FFF;
+  --penaid-orange-o-400: #b37300;
+  --penaid-grey-g-0: #fff;
 
-
-  --background-light-color-1: #BFBFBF;
-  --background-light-color-2: #CCCCCB;
-  --background-light-color-3: #F7F7F7;
-
+  --background-light-color-1: #bfbfbf;
+  --background-light-color-2: #cccccb;
+  --background-light-color-3: #f7f7f7;
 
   /* naming is obtained from figma */
-  --penaid-textlink-color: #1E1E1E;
+  --penaid-textlink-color: #1e1e1e;
   --penaid-grey-g-700: #494846;
-  ---penaid-grey-g-900: #32312F;
+  ---penaid-grey-g-900: #32312f;
   --penaid-grey-g-600: #575654;
-  --dark-text-color-5: #1E1E1E;
-  --dark-text-color-6: #61605F;
-  --dark-text-color-6: #90908F;
+  --dark-text-color-5: #1e1e1e;
+  --dark-text-color-6: #61605f;
+  --dark-text-color-6: #90908f;
 
-
-  --light-text-color-1: #90908F;
-  --light-text-color-2: #EFEFEE;
-
+  --light-text-color-1: #90908f;
+  --light-text-color-2: #efefee;
 }
 
 html {
@@ -55,9 +50,6 @@ html {
     --foreground-rgb: 255, 255, 255;
   }
 }
-
-
-
 
 html,
 body,
@@ -108,7 +100,6 @@ body {
   flex-shrink: 0;
 }
 
-
 /*
 .container {
     max-width: 100%;
@@ -123,7 +114,7 @@ body {
   max-width: 100%;
 
   @media (max-width: 575px) {
-    padding: 0 20px
+    padding: 0 20px;
   }
 
   @media (min-width: 576px) {
@@ -155,21 +146,52 @@ body {
   width: 100%;
   padding: 1rem;
   margin-inline: auto;
-
-  @media (min-width: 768px) {
-    max-width: 95%;
-  }
-
-  @media (min-width: 1300px) {
-    max-width: 1260px;
-  }
-
-  @media (min-width: 1400px) {
-    max-width: 1320px;
-  }
-
 }
 
+@media (min-width: 768px) {
+  .container2 {
+    max-width: 95%;
+  }
+}
+
+@media (min-width: 1300px) {
+  .container2 {
+    max-width: 1260px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container2 {
+    max-width: 1320px;
+  }
+}
+
+.container3 {
+  width: 100%;
+  padding: 1rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .container3 {
+    max-width: 95%;
+    padding: 1rem 9rem;
+  }
+}
+
+@media (min-width: 1300px) {
+  .container3 {
+    max-width: 1260px;
+    padding: 1rem 9rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container3 {
+    max-width: 1320px;
+    padding: 1rem 9rem;
+  }
+}
 
 /* iPads, Tablets (481px - 768px) */
 @media (max-width: 768px) {
@@ -183,14 +205,12 @@ body {
 }
 
 /* Larger Mobile devices (321px - 480px) */
-@media (max-width: 480px) {}
-
-
+@media (max-width: 480px) {
+}
 
 .loader-icon[data-spin="true"] {
   animation: spin 1s infinite linear;
 }
-
 
 .spin {
   animation: spin 1s infinite linear;

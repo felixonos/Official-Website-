@@ -17,19 +17,21 @@ const Footer = () => {
       <Row className="justify-content-between">
         <Col xs={12} md={3} className="text-md-left mb-3 mb-md-0">
           <Link href="/">
-            <img
+            {/* <img
               className={gbStyle.pointer}
               src="/assets/images/logo.png"
               width={120}
               alt="Penaid logo"
-            />
+            /> */}
+            <h2 className="headerText">Atlast</h2>
           </Link>
           <p className="para-width">
-            Providing social and economic safety nets to pensioners, students
-            and other underserved communities across Africa
+            From sleek tinted glasses for your ride to professional landscaping
+            and grass clearing services, we deliver quality, convenience, and
+            care to your lifestyle.
           </p>
           <div className="social-icons">
-            <Link href="https://www.linkedin.com/company/penaid-limited/">
+            <Link href="/">
               <img
                 src="/assets/images/socials/linkedin.svg"
                 alt="LinkedIn"
@@ -37,14 +39,14 @@ const Footer = () => {
               />
             </Link>
 
-            <Link href="https://twitter.com/penaidltd">
+            <Link href="/">
               <img
                 src="/assets/images/socials/twitter.svg"
                 alt="Twitter"
                 className="mr-2"
               />
             </Link>
-            <Link href="https://www.instagram.com/penaidltd/">
+            <Link href="/">
               <img
                 src="/assets/images/socials/instagram.svg"
                 alt="Instagram"
@@ -52,7 +54,7 @@ const Footer = () => {
               />
             </Link>
 
-            <Link href="https://web.facebook.com/penaidltd">
+            <Link href="/">
               <img src="/assets/images/socials/facebook.svg" alt="Facebook" />
             </Link>
           </div>
@@ -67,15 +69,16 @@ const Footer = () => {
             <li>
               <Link
                 className={`footerLink ${
-                  pathname === "/pensioners/" ? "active" : ""
+                  pathname === "/tinted-glass/" ? "active" : ""
                 }`}
-                href="/pensioners"
+                href="/tinted-glass"
               >
-                <img
+                <span className="about">Tinted Glass Services </span>
+                {/* <img
                   src="/assets/images/common/PadiBlack.png"
                   alt="padiLogo"
                   height={15}
-                />
+                /> */}
                 {/* Padi{" "} */}
               </Link>{" "}
             </li>
@@ -83,21 +86,22 @@ const Footer = () => {
             <li>
               <Link
                 className={`footerLink ${
-                  pathname === "/students/" ? "active" : ""
+                  pathname === "/land-scraping/" ? "active" : ""
                 }`}
-                href="/students"
+                href="/land-scraping"
               >
-                <img
+                <span className="about">Landscaping Services </span>
+                {/* <img
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
                   height={15}
-                />
+                /> */}
                 {/* Certifi{" "} */}
               </Link>{" "}
             </li>
           </ul>
         </Col>
-        <Col
+        {/* <Col
           xs={12}
           md={2}
           className="mb-3 mb-md-0 order-3 order-md-2 d-none d-md-block"
@@ -126,7 +130,7 @@ const Footer = () => {
               </Link>{" "}
             </li>
           </ul>
-        </Col>
+        </Col> */}
         <Col
           xs={6}
           md={2}
@@ -156,7 +160,7 @@ const Footer = () => {
                 Contact Us{" "}
               </Link>{" "}
             </li>
-            <li>
+            {/* <li>
               <Link
                 className={`footerLink ${pathname === "/faq/" ? "active" : ""}`}
                 href="/faq"
@@ -164,7 +168,7 @@ const Footer = () => {
                 {" "}
                 FAQ{" "}
               </Link>{" "}
-            </li>
+            </li> */}
             {/* <li>Career</li> */}
           </ul>
         </Col>
@@ -178,30 +182,32 @@ const Footer = () => {
             <li>
               <Link
                 className={`footerLink ${
-                  pathname === "/pensioners/" ? "active" : ""
+                  pathname === "/tinted-glass/" ? "active" : ""
                 }`}
-                href="/pensioners"
+                href="/tinted-glass"
               >
-                <img
+                <span className="about">Tinted Glass Services </span>
+                {/* <img
                   src="/assets/images/common/PadiBlack.png"
                   alt="padiLogo"
                   height={15}
-                />
+                /> */}
               </Link>{" "}
             </li>
 
             <li>
               <Link
                 className={`footerLink ${
-                  pathname === "/students/" ? "active" : ""
+                  pathname === "/land-scraping/" ? "active" : ""
                 }`}
-                href="/students"
+                href="/land-scraping"
               >
-                <img
+                <span className="about">Landscaping Services </span>
+                {/* <img
                   src="/assets/images/common/CertifiPadi.png"
                   alt="certifiLogo"
                   height={15}
-                />
+                /> */}
               </Link>{" "}
             </li>
           </ul>
@@ -233,28 +239,28 @@ const Footer = () => {
               </Link>{" "}
             </li>
             <li>
-              <Link
+              {/* <Link
                 className={`footerLink ${pathname === "/faq/" ? "active" : ""}`}
                 href="/faq"
               >
                 {" "}
                 FAQ{" "}
-              </Link>{" "}
+              </Link>{" "} */}
             </li>
             {/* <li>Career</li> */}
           </ul>
         </Col>
-        <Col xs={6} className="order-2 max-content-xs d-block d-md-none">
+        {/* <Col xs={6} className="order-2 max-content-xs d-block d-md-none">
           <h5>Legal</h5>
           <ul className="list-unstyled">
             <li>Terms & Condition</li>
             <li>Privacy Policy</li>
           </ul>
-        </Col>
+        </Col> */}
       </Row>
       <Row className="justify-content-center copyright">
         <Col xs={12} className="text-center">
-          <small>Copyright {new Date().getFullYear()} &copy; Penaid</small>
+          <small>Copyright {new Date().getFullYear()} &copy; atLast</small>
         </Col>
       </Row>
     </Container>

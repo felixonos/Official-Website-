@@ -9,50 +9,50 @@ import { Metadata } from "next";
 import CommunityVideo from "../components/Student/CommunityVideo/CommunityVideo";
 import Subscribe from "../components/Home/v2/Subscribe";
 
-export const metadata: Metadata = {
-  title: "Certifi",
-  description: "Student Loans",
-  keywords:
-    "loans, students, student loan,School fees, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, fintech, sdg, tuition finance, specialty finance,",
-  alternates: {
-    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `students`,
-    languages: {
-      "en-US": `en-US`,
-    },
-  },
-  verification: {
-    google: "google-verification add your ID here",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    nocache: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      // noimageindex: true,
-      // 'max-video-preview': -1,
-      // 'max-image-preview': 'large',
-      // 'max-snippet': -1,
-    },
-  },
-  openGraph: {
-    type: "website",
-    url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "students",
-    title: "Penaid Limited",
-    description: "Penaid for students | making education accessible for all",
-    images: [
-      {
-        url:
-          process.env.NEXT_PUBLIC_SEO_BASE_URL! +
-          "assets/images/common/Certifi.png",
-        width: 1200,
-        height: 630,
-        alt: "Text Image",
-      },
-    ],
-  },
-};
+// export const metadata: Metadata = {
+//   title: "Certifi",
+//   description: "Student Loans",
+//   keywords:
+//     "loans, students, student loan,School fees, school fees, Best loan rates, Low interest loans, How to get a student loan,Student loan repayment options, Impact, consumer finance, edutech, fintech, sdg, tuition finance, specialty finance,",
+//   alternates: {
+//     canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `students`,
+//     languages: {
+//       "en-US": `en-US`,
+//     },
+//   },
+//   verification: {
+//     google: "google-verification add your ID here",
+//   },
+//   robots: {
+//     index: true,
+//     follow: true,
+//     nocache: true,
+//     googleBot: {
+//       index: true,
+//       follow: true,
+//       // noimageindex: true,
+//       // 'max-video-preview': -1,
+//       // 'max-image-preview': 'large',
+//       // 'max-snippet': -1,
+//     },
+//   },
+//   openGraph: {
+//     type: "website",
+//     url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "students",
+//     title: "Penaid Limited",
+//     description: "Penaid for students | making education accessible for all",
+//     images: [
+//       {
+//         url:
+//           process.env.NEXT_PUBLIC_SEO_BASE_URL! +
+//           "assets/images/common/Certifi.png",
+//         width: 1200,
+//         height: 630,
+//         alt: "Text Image",
+//       },
+//     ],
+//   },
+// };
 
 const Students = () => {
   const stepsData = [

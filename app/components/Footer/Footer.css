@@ -58,6 +58,11 @@ h5 {
   margin-top: 76px;
 }
 
+.headerText {
+  text-align: center;
+  display: flex;
+}
+
 @media (max-width: 576px) {
   .para-width {
     width: 80%;

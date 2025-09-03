@@ -32,7 +32,8 @@ const Header2 = () => {
           href="/"
           className="d-flex justify-content-center align-items-center"
         >
-          <img src="/assets/images/logo.png" width={120} alt="Penaid logo" />
+          {/* <img src="/assets/images/logo.png" width={120} alt="Penaid logo" /> */}
+          <h2>Atlast</h2>
         </Link>
 
         <ul
@@ -41,15 +42,16 @@ const Header2 = () => {
           <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
-                pathname === "/pensioners/" ? styles.navListLinkActive : ""
+                pathname === "/tinted-glass/" ? styles.navListLinkActive : ""
               }`}
-              href="/pensioners"
+              href="/tinted-glass"
             >
-              <img
+              <span className="about">Tinted Glass Services </span>
+              {/* <img
                 src="/assets/images/common/PadiBlack.png"
                 alt="padiLogo"
                 height={15}
-              />
+              /> */}
               <img
                 className={styles.mobileOnly}
                 src="/assets/icons/arrow-right.png"
@@ -61,15 +63,16 @@ const Header2 = () => {
           <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
-                pathname === "/students/" ? styles.navListLinkActive : ""
+                pathname === "/land-scraping/" ? styles.navListLinkActive : ""
               }`}
-              href="/students"
+              href="/land-scraping"
             >
-              <img
+              {/* <img
                 src="/assets/images/common/CertifiPadi.png"
                 alt="certifiLogo"
                 height={15}
-              />
+              /> */}
+              <span className="about">Landscaping Services </span>
               <img
                 className={styles.mobileOnly}
                 src="/assets/icons/arrow-right.png"
@@ -93,7 +96,7 @@ const Header2 = () => {
               />
             </Link>
           </li>
-
+          {/*
           <li onClick={closeMenu} className={styles.navItem}>
             <Link
               className={`${styles.navListLink} ${
@@ -108,7 +111,7 @@ const Header2 = () => {
                 alt="arrow right"
               />
             </Link>
-          </li>
+          </li> */}
 
           <li onClick={closeMenu} className={styles.navItem}>
             <Link
@@ -130,12 +133,10 @@ const Header2 = () => {
             onClick={closeMenu}
             className={`${styles.navItem} ${styles.mobileOnly}`}
           >
-            <LinkButtons />
+            {/* <LinkButtons /> */}
           </li>
         </ul>
-        <div className={styles.desktopOnly}>
-          <DropdownButton />
-        </div>
+        <div className={styles.desktopOnly}>{/* <DropdownButton /> */}</div>
         <button
           className={`${styles.mobileToggle} ${styles.mobileOnly}`}
           onClick={toggleMenu}

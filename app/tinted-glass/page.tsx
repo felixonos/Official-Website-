@@ -14,51 +14,51 @@ import { Metadata } from "next";
 import Testimonials from "../components/Home/v2/Testimonials";
 import Subscribe from "../components/Home/v2/Subscribe";
 
-export const metadata: Metadata = {
-  title: "Padi",
-  description: "Pensioners Loans",
-  keywords:
-    "loans,pensioners,Retirement, pensioners loan, Best loan rates, Low interest loans, loan repayment options, Impact, consumer finance, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",
-  alternates: {
-    canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `pensioners`,
-    languages: {
-      "en-US": `en-US`,
-    },
-  },
-  verification: {
-    google: "google-verification add your ID here",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    nocache: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      // noimageindex: true,
-      // 'max-video-preview': -1,
-      // 'max-image-preview': 'large',
-      // 'max-snippet': -1,
-    },
-  },
-  openGraph: {
-    type: "website",
-    url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "pensioners",
-    title: "Penaid Limited",
-    description:
-      "Penaid for pensioners | financial solution easily accessible for pensioners",
-    images: [
-      {
-        url:
-          process.env.NEXT_PUBLIC_SEO_BASE_URL! +
-          "assets/images/common/Padi.png",
-        width: 1200,
-        height: 630,
-        alt: "Text Image",
-      },
-    ],
-  },
-};
+// export const metadata: Metadata = {
+//   title: "Padi",
+//   description: "Pensioners Loans",
+//   keywords:
+//     "loans,pensioners,Retirement, pensioners loan, Best loan rates, Low interest loans, loan repayment options, Impact, consumer finance, pensions, retirees, fintech, sdg, tuition finance, specialty finance,",
+//   alternates: {
+//     canonical: process.env.NEXT_PUBLIC_SEO_BASE_URL! + `pensioners`,
+//     languages: {
+//       "en-US": `en-US`,
+//     },
+//   },
+//   verification: {
+//     google: "google-verification add your ID here",
+//   },
+//   robots: {
+//     index: true,
+//     follow: true,
+//     nocache: true,
+//     googleBot: {
+//       index: true,
+//       follow: true,
+//       // noimageindex: true,
+//       // 'max-video-preview': -1,
+//       // 'max-image-preview': 'large',
+//       // 'max-snippet': -1,
+//     },
+//   },
+//   openGraph: {
+//     type: "website",
+//     url: process.env.NEXT_PUBLIC_SEO_BASE_URL! + "pensioners",
+//     title: "Penaid Limited",
+//     description:
+//       "Penaid for pensioners | financial solution easily accessible for pensioners",
+//     images: [
+//       {
+//         url:
+//           process.env.NEXT_PUBLIC_SEO_BASE_URL! +
+//           "assets/images/common/Padi.png",
+//         width: 1200,
+//         height: 630,
+//         alt: "Text Image",
+//       },
+//     ],
+//   },
+// };
 
 const Pensioners = () => {
   const stepsData = [
